@@ -1,0 +1,156 @@
+{
+ "0.1": {
+  "h": [
+   "bfe7de0bca2fd197828e"
+  ],
+  "hints": [
+   "s.median() — медиана (пропуски не считаются).",
+   "s = s.fillna(s.median())"
+  ]
+ },
+ "0.2": {
+  "h": [
+   "38a5185646f26d7e9dd2",
+   "37193f897741f3daa252"
+  ],
+  "hints": [
+   "text.split('/') режет строку на части",
+   "Не забудь вариант без дроби: return float(text)"
+  ]
+ },
+ "0.3": {
+  "h": [
+   "5f6da37a10d7d7da57a7"
+  ],
+  "hints": [
+   ".isna().sum()"
+  ]
+ },
+ "1.1": {
+  "h": [
+   "62decf246b5549a02a3a"
+  ],
+  "hints": [
+   "df['decade'].value_counts() — первая строка и есть ответ"
+  ]
+ },
+ "1.2": {
+  "h": [
+   "db74f688e9dddbe3f172"
+  ],
+  "hints": [
+   "Та же формула, что в разминке урока 1, только со столбцом: (df['birth_year'] - 1) // 100 + 1"
+  ]
+ },
+ "1.3": {
+  "h": [
+   "f7594976c1cef947f665"
+  ],
+  "hints": [
+   "df['year'] % 10 — последняя цифра года",
+   "(df['year'] % 10 == 0).sum()"
+  ]
+ },
+ "1.4": {
+  "h": [
+   "96ea79c744898762379a"
+  ],
+  "hints": [
+   "df['death_year'] - df['birth_year']"
+  ]
+ },
+ "1.5": {
+  "h": [
+   "35046431fa33ce46acd0",
+   "2c588d1c46b715f85f6c"
+  ],
+  "hints": [
+   "mean() сам пропустит живых (у них lifespan пустой)."
+  ]
+ },
+ "1.6": {
+  "h": [
+   "7b1d255a4ac80decdf8c",
+   "c292ffe60975c4007147"
+  ],
+  "hints": [
+   "Условия проверяются сверху вниз: if year < 1945: ... — сюда попадут только годы 1914–1944.",
+   "ages['после 1991'] - ages['эпоха мировых войн']"
+  ]
+ },
+ "1.7": {
+  "h": [
+   "39b2f4984155275531a5"
+  ],
+  "hints": [
+   "Посмотри пример с toy выше: pd.cut(столбец, bins=[...], labels=[...], right=False)"
+  ]
+ },
+ "1.8": {
+  "h": [
+   "fb0d7015377d101a714e"
+  ],
+  "hints": [
+   "row['birth_country_now'] — значение столбца в этой строке",
+   "return row['birth_country_now'] != row['affiliation_country']"
+  ]
+ },
+ "1.9": {
+  "h": [
+   "7c4a66c72ec51edce911"
+  ],
+  "hints": [
+   "df['emigrant'] — уже столбец True/False, его можно сразу соединять через &",
+   "(df['emigrant'] & (df['affiliation_country'] == 'USA')).sum()"
+  ]
+ },
+ "2.1": {
+  "h": [
+   "29276cb4deae2e126320"
+  ],
+  "hints": [
+   "pd.get_dummies(base[['year', 'age', 'category']], columns=['category'])"
+  ]
+ },
+ "2.2": {
+  "h": [
+   "eaeabf133d2af0f21ae9"
+  ],
+  "hints": [
+   "base.drop(columns=[...]) — возвращает новую таблицу без этих столбцов"
+  ]
+ },
+ "2.3": {
+  "h": [
+   "797e354547e07d79d304"
+  ],
+  "hints": [
+   "Сравнение даёт столбец True/False. True считается как 1, False как 0 — поэтому mean() даёт долю."
+  ]
+ },
+ "2.4": {
+  "h": [
+   "f41761e97a4715c32d7e"
+  ],
+  "hints": [
+   "base['shared'] = base['share'] < 1",
+   "base.groupby('category')['shared'].mean().sort_values()"
+  ]
+ },
+ "2.5": {
+  "h": [
+   "10a8bbf7c08ba09e231a"
+  ],
+  "hints": [
+   "Столбец1.corr(столбец2) — одно число от -1 до 1."
+  ]
+ },
+ "2.6": {
+  "h": [
+   "d17d0d8031da446976ab"
+  ],
+  "hints": [
+   "base['share'].max() - base['share'].min()"
+  ]
+ }
+}

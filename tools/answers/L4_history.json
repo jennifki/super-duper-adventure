@@ -1,0 +1,168 @@
+{
+ "0.1": {
+  "h": [
+   "9da96a608c86eccc7d3f"
+  ],
+  "hints": [
+   "clean.groupby('category')['age'].mean()",
+   "Отсортируй результат: .sort_values()"
+  ]
+ },
+ "0.2": {
+  "h": [
+   "557a5b1e1568fdae9880"
+  ],
+  "hints": [
+   "normalize=True превращает количества в доли.",
+   "Достань нужную долю квадратными скобками: [...]"
+  ]
+ },
+ "0.3": {
+  "h": [
+   "9e008f1ba406db05b3fc"
+  ],
+  "hints": [
+   "clean.pivot_table(index='category', columns='gender', values='name', aggfunc='count')"
+  ]
+ },
+ "1.1": {
+  "h": [
+   "2ac0c5ff698517e544bd"
+  ],
+  "hints": [
+   "df.isna() — таблица из True/False. .sum() считает True в каждом столбце.",
+   "Первый .sum() даёт столбец с числами, второй складывает их в одно число: df.isna().sum().sum()"
+  ]
+ },
+ "1.2": {
+  "h": [
+   "d560a8330c8eb42e7a3f"
+  ],
+  "hints": [
+   "df.isna().sum() — пропуски по каждому столбцу.",
+   ".sort_values(ascending=False) поставит самый «дырявый» наверх."
+  ]
+ },
+ "1.3": {
+  "h": [
+   "60d77d88d8d8b28afc73"
+  ],
+  "hints": [
+   "df.duplicated() — столбец True/False: True, если такая строка уже встречалась выше."
+  ]
+ },
+ "1.4": {
+  "h": [
+   "fe8a9316c5f1a6639096"
+  ],
+  "hints": [
+   "df['name'].duplicated().sum()"
+  ]
+ },
+ "2.1": {
+  "h": [
+   "4b13025387d55c862d86"
+  ],
+  "hints": [
+   "df['category'].replace({'Physiology or Medicine': 'Medicine', 'Economic Sciences': 'Economics'})",
+   "Не забудь присвоить результат обратно: df[...] = ..."
+  ]
+ },
+ "3.1": {
+  "h": [
+   "82f637dbb8efdf0c4c3f"
+  ],
+  "hints": [
+   "df['birthdate'].str[:4] — первые 4 символа",
+   "pd.to_numeric(...) превращает текст в числа"
+  ]
+ },
+ "3.2": {
+  "h": [
+   "89866a98976df68d940a"
+  ],
+  "hints": [
+   "Условие: df['gender'] == 'org'",
+   "df.loc[df['gender'] == 'org', 'birth_year'] = None"
+  ]
+ },
+ "3.3": {
+  "h": [
+   "685a69fe9851c72a8222",
+   "4a755a3d77f13f95f54e"
+  ],
+  "hints": [
+   "Вычитание столбцов работает сразу для всех строк: df['year'] - df['birth_year']"
+  ]
+ },
+ "4.1": {
+  "h": [
+   "540e9d506cfad3c41388",
+   "3912260b5cc159c662f7"
+  ],
+  "hints": [
+   "bad_age = df['age'].fillna(-1)",
+   "df['age'].mean() - bad_age.mean()"
+  ]
+ },
+ "5.1": {
+  "h": [
+   "0c6c4a85fb760ae8d4c9"
+  ],
+  "hints": [
+   "top, bottom = text.split('/')",
+   "return int(top) / int(bottom)"
+  ]
+ },
+ "5.2": {
+  "h": [
+   "8d40c8b52231f186707b"
+  ],
+  "hints": [
+   ".ngroups — сколько групп получилось при группировке."
+  ]
+ },
+ "6.1": {
+  "h": [
+   "2b912ecb2e4c4f388fbf"
+  ],
+  "hints": [
+   "df['birthplace'].str.contains('Russian Empire', na=False) — столбец True/False",
+   "Сумма True — это количество."
+  ]
+ },
+ "6.2": {
+  "h": [
+   "972c96371af09e7fa419"
+  ],
+  "hints": [
+   "place.split('(now ')[1] — всё, что после '(now '",
+   ".replace(')', '') убирает скобку; place.split()[-1] — последнее слово"
+  ]
+ },
+ "6.3": {
+  "h": [
+   "219416b4135c53f56ead"
+  ],
+  "hints": [
+   "df['affiliations'].isna() — пусто",
+   "~df['category'].isin(['Peace', 'Literature']) — НЕ мир и НЕ литература; соедини через &"
+  ]
+ },
+ "9.1": {
+  "h": [
+   "07b0420f4956ef1cd244"
+  ],
+  "hints": [
+   "Посчитай пропуски в нужном столбце ai_df: .isna().sum()"
+  ]
+ },
+ "9.2": {
+  "h": [
+   "bafeb3f5c916bcc4758a"
+  ],
+  "hints": [
+   "Шаблон: ai_df['столбец'] = ai_df['столбец'].fillna(значение)"
+  ]
+ }
+}

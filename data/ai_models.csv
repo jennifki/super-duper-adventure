@@ -1,0 +1,1103 @@
+model,organization,date,year,domain,country,org_type,accessibility,parameters,training_compute,training_cost_usd,training_hours,hardware,citations,frontier
+Theseus,Bell Laboratories,1950-07-02,1950,Robotics,USA,Industry,,40.0,40.0,,,,,True
+SNARC,Harvard University,1952-01-08,1952,Robotics,USA,Academia,,40.0,,,,,33.0,False
+Genetic algorithm,Institute for Advanced Study,1954-07-02,1954,Mathematics,USA,Academia,,,,,,,266.0,False
+Self Organizing System,Massachusetts Institute of Technology (MIT),1955-03-01,1955,Other,USA,Academia,,225.0,,,,,93.0,False
+Sequence-based pattern recognition,Massachusetts Institute of Technology (MIT),1955-03-01,1955,Vision,USA,Academia,,,,,,,290.0,False
+Perceptron Mark I,"Cornell Aeronautical Laboratory,Cornell University",1957-01-01,1957,Other,USA,Academia,,1000.0,694894.9377361819,,,,1610.0,True
+Pandemonium (morse),Massachusetts Institute of Technology (MIT),1959-02-01,1959,Language,USA,Academia,,,600000000.0,,,,1453.0,True
+Samuel Neural Checkers,IBM,1959-07-01,1959,Games,USA,Industry,,16.0,428400000.0,,,,5063.0,True
+Pattern recognition and reading by machine,Sandia Corporation,1959-12-01,1959,Vision,USA,Industry,,2625.0,,,,,587.0,False
+Perceptron (1960),Cornell Aeronautical Laboratory,1960-03-30,1960,Vision,USA,Academia,,1000.0,720000000.0,,,,394.0,True
+ADALINE,Stanford University,1960-06-30,1960,Vision,USA,Academia,,17.0,6600.0,,,,6329.0,True
+Linear Decision Functions,Bell Laboratories,1962-06-01,1962,Mathematics,USA,Industry,,,1559250.0,,0.4375,,,True
+MADALINE I,Stanford University,1962-07-01,1962,Other,USA,Academia,,,,,,,75.0,False
+Print Recognition Logic,IBM,1963-01-01,1963,Vision,USA,Industry,,,22500000.0,,2.5,,,True
+Heuristic Reinforcement Learning,Purdue University,1965-10-01,1965,Robotics,USA,Academia,,,1080000.0,,3.0,,,False
+LTE speaker verification system,IBM,1966-11-01,1966,Speech,USA,Industry,,2061.0,105917060.0,,,,,True
+Boxes (pole),University of Edinburgh,1968-07-01,1968,Games,UK,Academia,,,,,,,590.0,False
+GLEE,University of Edinburgh,1968-07-01,1968,Games,UK,Academia,,,,,,,590.0,False
+Decision tree adaline,Tokyo Medical and Dental University,1969-05-01,1969,Medicine,Japan,Academia,,2450.0,,,,,,False
+Piecewise linear model,University of Kansas,1973-11-01,1973,Vision,USA,Academia,,357.0,,,,,,False
+Cognitron,Biological Cybernetics,1975-09-01,1975,Other,Japan,Industry,,21600.0,5184000.0,,,,791.0,False
+Transfer Learning,University of Zagreb,1976-07-01,1976,Vision,Croatia,Academia,Unreleased,,,,,,,False
+Neocognitron,NHK Broadcasting Science Research Laboratories,1980-04-01,1980,Vision,Japan,Industry,,1140576.0,273738240.0,,,,5782.0,True
+Kohonen network,Helsinki University of Technology,1981-07-25,1981,Mathematics,Finland,Academia,,4096.0,,,,,11841.0,False
+Hopfield network,California Institute of Technology,1982-04-01,1982,Other,USA,Academia,,9900.0,,,,,23315.0,False
+ASE+ACE,University of Massachusetts Amherst,1983-09-01,1983,Robotics,USA,Academia,,324.0,324000000.0,,2.8,,4296.0,True
+Hierarchical Cognitron,NHK Broadcasting Science Research Laboratories,1984-04-01,1984,Other,Japan,Industry,,9315.0,,,,,,False
+Error Propagation,"University of California San Diego,Carnegie Mellon University (CMU)",1986-01-03,1986,Other,USA,Academia,,,,,,,27322.0,False
+Distributed representation NN,Carnegie Mellon University (CMU),1986-08-15,1986,Other,USA,Academia,,432.0,388800000.0,,,,,True
+MLP with back-propagation,"University of California San Diego,Carnegie Mellon University (CMU)",1986-10-01,1986,Mathematics,USA,Academia,,720.0,673920000.0,,,,29621.0,True
+Optimized Multi-Scale Edge Detection,Massachusetts Institute of Technology (MIT),1986-11-01,1986,Vision,USA,Academia,,,,,,,37931.0,False
+NetTalk (dictionary),Princeton University,1987-06-06,1987,Speech,USA,Academia,,18629.0,27664065000.0,,,,2558.0,True
+NetTalk (transcription),Princeton University,1987-06-06,1987,Speech,USA,Academia,,18629.0,28328002560.0,,,,2558.0,True
+Translation-invariant MLP,Carnegie Mellon University (CMU),1987-06-15,1987,,USA,Academia,,816.0,18032947200.0,,,,,True
+Latent semantic analysis,"University of Chicago,Bell Laboratories,University of Western Ontario",1988-04-05,1988,Language,Multinational,Industry+Academia,Unreleased,,,,,,,False
+MLN-ASR,McGill University,1988-08-01,1988,Speech,Canada,Academia,,10000.0,296425000.0,,0.1,,,False
+MLP baggage detector,Science Applications International Corporation / SAIC,1989-01-01,1989,Vision,USA,Industry,,,,,,,,False
+Q-learning,University of London,1989-01-01,1989,Robotics,UK,Academia,,,,,,,8025.0,False
+Truck backer-upper,Stanford University,1989-06-18,1989,Driving,USA,Academia,,805.0,,,,,,False
+Invariant image recognition,Complutense University of Madrid,1989-06-18,1989,Vision,Spain,Academia,,,27000000000.0,,6.0,,,True
+Handwritten digit recognition network,AT&T,1989-11-27,1989,Vision,USA,Industry,,2578.0,181440000000.0,,72.0,,,True
+Speaker-independent vowel classification,University of Washington,1989-11-27,1989,Speech,USA,Academia,,3040.0,7485696000.0,,,,,False
+Zip CNN,"AT&T,Bell Laboratories",1989-12-01,1989,Vision,USA,Industry,,9760.0,1496338054440.0,,,,11725.0,True
+NETtalk reimplementation,Oregon State University,1990-06-01,1990,Speech,USA,Academia,,27480.0,35811936000.0,,,,,True
+Bankruptcy-NN,,1990-06-17,1990,Other,,,,36.0,3059337600.0,,24.0,,,False
+ISR network,Stanford University,1990-10-01,1990,Vision,USA,Academia,,,,,,,,False
+SexNet classification,,1990-10-01,1990,Vision,,,,1640.0,,,,,,False
+SexNet compression,,1990-10-01,1990,Vision,,,,72940.0,78775200000.0,,,,,True
+RAAM,,1990-11-01,1990,Other,,,,1536.0,,,,,,False
+Weight Decay,,1991-12-02,1991,Speech,,,,8386.0,75474000000.0,,,,,True
+TD-Gammon,IBM,1992-05-01,1992,Games,USA,Industry,,25000.0,18232157622832.703,,,,1344.0,True
+Golem,Alan Turing Institute,1992-10-01,1992,Biology,UK,Government,,,,,,,,False
+Cancer drug mechanism prediction,National Cancer Institute,1992-10-16,1992,Medicine,USA,Government,,594.0,53460000.0,,,,,False
+Boosting,Bell Laboratories,1992-11-30,1992,Vision,USA,Industry,,2578.0,,,,,,False
+IBM-5,IBM,1993-06-15,1993,Language,USA,Industry,,1658364.0,,,,,5752.0,False
+Siamese-TDNN,Bell Laboratories,1993-08-01,1993,Vision,USA,Industry,,744.0,12869570138112.0,,,,,True
+ANN Eye Tracker,,1993-11-29,1993,Vision,,,,5620.0,17534400000.0,,0.6,,,False
+Ceramic-MLP,Sapienza Università di Roma,1994-01-07,1994,Materials science,Italy,Academia,,1888.0,4531200000.0,,,,,False
+GroupLens,Massachusetts Institute of Technology (MIT),1994-10-22,1994,Recommendation,USA,Academia,,,,,,,7733.0,False
+JPMAX,,1994-12-02,1994,Vision,,,,4446.0,80828280.0,,,,,False
+Mixture of linear models,,1994-12-02,1994,Vision,,,,384000.0,453600000000.0,,12.0,,,False
+NeuroChess,,1994-12-02,1994,Games,,,,72251.0,858730812676.0,,,,,True
+Predictive Coding NN,Technical University of Munich,1994-12-02,1994,Language,Germany,Academia,,206910.0,18621900000000.0,,,,,True
+Support Vector Machines,"AT&T,Bell Laboratories",1995-09-01,1995,Vision,USA,Industry,,100000000.0,,,,,48968.0,False
+LISSOM,University of Texas at Austin,1995-11-27,1995,Vision,USA,Academia,,432800.0,195544800000.0,,,,,False
+MUSIC perceptron,,1996-06-03,1996,Vision,,,,13607.0,881733600000.0,,,,,True
+System 11,Carnegie Mellon University (CMU),1996-06-18,1996,Vision,USA,Academia,,6452.0,25859616000.0,,,,6011.0,False
+AdaBoost.M2 Digit Recognition,AT&T,1996-07-03,1996,Vision,USA,Industry,,,,,,,12977.0,False
+SOM-CNN,,1997-01-31,1997,Vision,,,,32015.0,31431600000.0,,,,,False
+Deep Blue,IBM,1997-05-01,1997,Games,USA,Industry,Unreleased,8000.0,,,,,1992.0,False
+Bidirectional RNN,Advanced Telecommunications Research Institute,1997-11-01,1997,Speech,Japan,Industry,,13000.0,,,,,7990.0,False
+LSTM,Technical University of Munich,1997-11-15,1997,Language,Germany,Academia,,10504.0,31512000000000.0,,,,98595.0,True
+LeNet-5,AT&T,1998-11-01,1998,Vision,USA,Industry,,60000.0,2810937600000.0,,,,57900.0,True
+LSTM with forget gates,IDSIA,1999-01-02,1999,Language,Switzerland,Academia,,276.0,,,,,6283.0,False
+RECONTRA-uncategorized,,1999-06-02,1999,Language,,,,112000.0,3864000000000.0,,,,,False
+RECONTRA-categorized,,1999-06-02,1999,Language,,,,66780.0,8013600000000.0,,,,,True
+IBM Model 4,"University of Southern California,IBM,University of Pennsylvania",1999-07-02,1999,Language,USA,Industry+Academia,,,,,,,1921.0,False
+Neural LM,University of Montreal / Université de Montréal,2000-11-28,2000,Language,Canada,Academia,,6906980.0,6339000000000000.0,,,,7637.0,True
+PoE MNIST,University College London (UCL),2000-11-28,2000,Vision,UK,Academia,,3925310.0,51810000000000.0,,,,,True
+Immediate trihead,Brown University,2001-07-06,2001,Language,USA,Academia,,,,,,,422.0,False
+Gradient Boosting Machine,Stanford University,2001-10-01,2001,Mathematics,USA,Academia,,,,,,,17891.0,False
+Decision tree (classification),"Mitsubishi Electric Research Labs,Compaq CRL",2001-12-08,2001,Vision,USA,Industry,,12000.0,63000000000000.0,,,,23449.0,True
+Thumbs Up?,"Cornell University,IBM",2002-05-28,2002,Language,USA,Industry+Academia,,,,,,,10656.0,False
+Statistical Shape Constellations,California Institute of Technology,2003-01-01,2003,Vision,USA,Academia,,,,,,,949.0,False
+LDA,Stanford University,2003-02-02,2003,Language,USA,Academia,,,,,,,38724.0,False
+NPLM (AP News),University of Montreal / Université de Montréal,2003-03-15,2003,Language,Canada,Academia,,11904264.0,1666869200000000.0,,,,7637.0,True
+NPLM (Brown),University of Montreal / Université de Montréal,2003-03-15,2003,Language,Canada,Academia,,4124233.0,132076260000000.0,,,,7637.0,True
+Invariant CNN,New York University (NYU),2004-06-27,2004,Vision,USA,Academia,,90575.0,974230000000.0,,,,,False
+LMICA,,2004-12-01,2004,Vision,,,,4096000.0,2782080000000000.0,,,,,True
+Hierarchical LM,,2005-01-06,2005,Language,,,,,115848000000000.0,,13.4,,,True
+Histograms of Oriented Gradients,INRIA,2005-06-25,2005,Vision,France,Academia,,,,,,,36578.0,False
+RankNet,"Microsoft Research,Microsoft",2005-08-07,2005,Search,USA,Industry,Unreleased,5711.0,3482081588304.0,,5.85,,,False
+TFE SVM,"Centre de Recherche en Automatique de Nancy (CRAN),CENPARMI",2006-02-02,2006,Vision,Multinational,Academia,,,,,,,365.0,False
+FAST,University of Cambridge,2006-05-07,2006,Video,UK,Academia,,,,,,,5419.0,False
+Crazy Stone,INRIA,2006-05-29,2006,Games,France,Academia,Unreleased,,,,,,,False
+Spatial Pyramid Matching,"INRIA,University of Illinois Urbana-Champaign (UIUC),Ecole Normale Supèrieure",2006-06-17,2006,Vision,Multinational,Academia,,,,,,,9807.0,False
+SVM-CNN,New York University (NYU),2006-06-17,2006,Vision,USA,Academia,Unreleased,90857.0,745200000000000.0,,,,,True
+Deep Belief Nets,"University of Toronto,National University of Singapore",2006-07-18,2006,Vision,Multinational,Academia,,1600000.0,,,168.0,,16071.0,False
+Dimensionality Reduction,University of Toronto,2006-07-18,2006,Vision,Canada,Academia,,3800000.0,,,,,15697.0,False
+Local Binary Patterns for facial recognition,"University of Oulu,IEEE",2006-12-01,2006,Vision,Multinational,Industry+Academia,,,,,,,5915.0,False
+Greedy layer-wise DNN training,University of Montreal / Université de Montréal,2006-12-04,2006,Other,Canada,Academia,,,,,,,5605.0,False
+λ-WASP,UT Austin,2007-06-01,2007,Language,USA,Academia,,,,,,,383.0,False
+KN-LM,Google,2007-06-22,2007,Language,USA,Industry,,21000000000.0,7.7303808e+17,,48.0,,,True
+SB-LM,Google,2007-06-22,2007,Language,USA,Industry,,300000000000.0,1.4494464e+18,,24.0,,,True
+BLSTM for handwriting (1),"University of Bern,IDSIA,Technical University of Munich",2007-09-23,2007,Vision,Multinational,Academia,,,,,,,287.0,False
+Enhanced Neighborhood-Based Filtering,AT&T,2007-10-28,2007,Recommendation,USA,Industry,,,,,,,687.0,False
+BLSTM for handwriting (2),"University of Bern,IDSIA,Technical University of Munich",2007-12-03,2007,Vision,Multinational,Academia,,100881.0,,,,,341.0,False
+Deep Multitask NLP Network,NEC Laboratories,2008-07-05,2008,Language,USA,Industry,,1500000.0,,,168.0,,7095.0,False
+Denoising Autoencoders,University of Montreal / Université de Montréal,2008-07-05,2008,Other,Canada,Academia,,,,,,,7894.0,False
+Sparse digit recognition SVM,University of Lubeck,2008-11-19,2008,Vision,Germany,Academia,,,,,,,124.0,False
+BigChaos 2008,AT&T,2008-11-25,2008,Recommendation,USA,Industry,,,,,,,35.0,False
+HLBL,University of Toronto,2008-12-08,2008,Language,Canada,Academia,,1846400.0,,,,,,False
+GNN,University of Siena,2008-12-09,2008,Other,Italy,Academia,Open weights,30.0,1614600000.0,,,,,False
+BP-DBN,University of Toronto,2009-01-01,2009,Speech,Canada,Academia,Unreleased,18030592.0,,,,NVIDIA Tesla S1070,,False
+RBM Image Classifier,University of Toronto,2009-04-08,2009,Vision,Canada,Academia,,80000000.0,,,,,39635.0,False
+GPU DBNs,Stanford University,2009-06-15,2009,Other,USA,Academia,,100000000.0,1000000000000000.0,,,,1032.0,False
+BellKor 2008,AT&T,2009-08-01,2009,Recommendation,USA,Industry,,,,,,,162.0,False
+BellKor 2009,AT&T,2009-08-01,2009,Recommendation,USA,Industry,,,,,,,513.0,False
+BigChaos OptiBlend,AT&T,2009-08-01,2009,Recommendation,USA,Industry,,,,,,,237.0,False
+Pragmatic Theory solution (Netflix 2009),Pragmatic Theory Inc.,2009-08-01,2009,Recommendation,Canada,Industry,,,,,,,111.0,False
+MatrixFac for Recommenders,"Yahoo Research,AT&T",2009-08-07,2009,Recommendation,USA,Industry,,,,,,,9234.0,False
+Two Stage Feature Extraction (MNIST),New York University (NYU),2009-09-01,2009,Vision,USA,Academia,Unreleased,258800.0,20754000000000.0,,,,,False
+BellKor 2007,AT&T,2009-09-21,2009,Recommendation,USA,Industry,,,,,,,241.0,False
+LCNP MNIST,,2009-11-22,2009,Vision,,,,11616256.0,4181852160000000.0,,,,,True
+LCNP NORB,,2009-11-22,2009,Vision,,,,16818176.0,2452090060800000.0,,,,,False
+LCNP LabelMe,University of Bonn,2009-11-22,2009,Vision,Germany,Academia,,13729792.0,3295150080000000.0,,,,,True
+Super-vector coding,"University of Illinois Urbana-Champaign (UIUC),NEC Laboratories,Rutgers University",2010-01-01,2010,Vision,USA,Industry+Academia,,1025.0,,,,,696.0,False
+Stacked Denoising Autoencoders,"University of Montreal / Université de Montréal,University of Toronto",2010-01-03,2010,Other,Canada,Academia,,,,,,,7411.0,False
+Feedforward NN,University of Montreal / Université de Montréal,2010-05-13,2010,Vision,Canada,Academia,,7082000.0,350000000000000.0,,,,18606.0,False
+iCCCP,Massachusetts Institute of Technology (MIT),2010-06-13,2010,Vision,USA,Academia,Unreleased,,1080000000000000.0,,25.0,,,False
+ReLU (LFW),University of Toronto,2010-06-15,2010,Vision,Canada,Academia,,,,,,,18270.0,False
+ReLU (NORB),University of Toronto,2010-06-15,2010,Vision,Canada,Academia,,16210006.0,,,,,18270.0,False
+Pooling CNN (Caltech 101),University of Bonn,2010-09-15,2010,Vision,Germany,Academia,Unreleased,294912.0,1221124128768000.0,,,,,False
+Pooling CNN (NORB),University of Bonn,2010-09-15,2010,Vision,Germany,Academia,Unreleased,268664.0,1456277227200000.0,,,,,False
+RNN LM,Johns Hopkins University,2010-09-26,2010,Language,USA,Academia,,70265000.0,5.396e+16,,504.0,,6038.0,True
+YouTube Video Recommendation System,Google,2010-09-26,2010,Recommendation,USA,Industry,,,,,,,1160.0,False
+Deep rectifier networks,University of Montreal / Université de Montréal,2011-04-13,2011,Vision,Canada,Academia,,,,,,,8616.0,False
+Deep Autoencoders,University of Toronto,2011-04-29,2011,Vision,Canada,Academia,,139808256.0,3.672864e+16,,48.0,NVIDIA GeForce GTX 285,,True
+Vector Space Model,Stanford University,2011-06-19,2011,Language,USA,Academia,,255000.0,,,,,,False
+Cross-Lingual POS Tagger,"Carnegie Mellon University (CMU),Google Research",2011-06-19,2011,Language,USA,Industry+Academia,,,,,,,318.0,False
+Recursive Neural Network,Stanford University,2011-06-28,2011,Multimodal,USA,Academia,,,,,,,,False
+High Performance CNN (NORB),"IDSIA,SUPSI",2011-07-16,2011,Vision,Switzerland,Academia,Unreleased,4878300.0,2.57985e+16,,4.0,NVIDIA GeForce GTX 480,,False
+CNN Committee (MNIST),IDSIA,2011-09-18,2011,Vision,Switzerland,Academia,Unreleased,120620.0,5.2e+16,,98.0,NVIDIA GeForce GTX 580,,True
+CNN Committee (NIST),IDSIA,2011-09-18,2011,Vision,Switzerland,Academia,Unreleased,128420.0,2.6e+16,,42.0,NVIDIA GeForce GTX 580,,False
+Adaptive Subgrad,"Technion - Israel Institute of Technology,Google,University of California (UC) Berkeley",2011-10-03,2011,Language,Multinational,Industry+Academia,,,,,,,11018.0,False
+CNN committee (traffic sign),IDSIA,2011-10-03,2011,Vision,Switzerland,Academia,Unreleased,1388800.0,991981425600000.0,,,NVIDIA GeForce GTX 580,,False
+NLP from scratch,"NEC Laboratories,Princeton University",2011-11-08,2011,Language,USA,Industry+Academia,,5000000.0,,,72.0,,7640.0,False
+Dropout (CIFAR),University of Toronto,2012-06-03,2012,Vision,Canada,Academia,Unreleased,,4268700000000000.0,,1.5,NVIDIA GeForce GTX 580,7999.0,False
+Dropout (ImageNet),University of Toronto,2012-06-03,2012,Vision,Canada,Academia,Unreleased,,2.731968e+17,8.0,96.0,NVIDIA GeForce GTX 580,7999.0,True
+Dropout (MNIST),University of Toronto,2012-06-03,2012,Vision,Canada,Academia,Unreleased,5594010.0,6039370800000000.0,,,NVIDIA GeForce GTX 580,7999.0,False
+Dropout (TIMIT),University of Toronto,2012-06-03,2012,Speech,Canada,Academia,Unreleased,48840185.0,,,,NVIDIA GeForce GTX 580,7999.0,False
+Unsupervised High-level Feature Learner,Google,2012-07-12,2012,Vision,USA,Industry,,1000000000.0,6e+17,16.0,72.0,,2909.0,True
+Context-dependent RNN,"Microsoft Research,Brno University of Technology",2012-07-27,2012,Language,Multinational,Industry+Academia,,,,,,,707.0,False
+LSTM LM,RWTH Aachen University,2012-09-09,2012,Language,Germany,Academia,,102720000.0,1.66e+16,,,,,False
+AlexNet,University of Toronto,2012-09-30,2012,Vision,Canada,Academia,,60000000.0,4.7e+17,16.0,132.0,NVIDIA GeForce GTX 580,125497.0,True
+RNN+LDA+KN5+cache,"Microsoft,Brno University of Technology",2012-12-01,2012,Language,Multinational,Industry+Academia,Unreleased,9000000.0,,,,,716.0,False
+Bayesian automated hyperparameter tuning,"University of Toronto,University of Sherbrooke,Harvard University",2012-12-02,2012,Other,Multinational,Academia,,,,,,,9316.0,False
+DNN EM segmentation,"IDSIA,SUPSI",2012-12-03,2012,Vision,Switzerland,Academia,Unreleased,218896.0,4.78e+17,4.0,17.0,NVIDIA GeForce GTX 580,,True
+DistBelief Speech,Google,2012-12-03,2012,Speech,USA,Industry,,47185920.0,3.114e+17,,120.0,,,False
+DistBelief Vision,Google,2012-12-03,2012,Vision,USA,Industry,,1700000000.0,,,,,,False
+DistBelief NNLM,Google,2013-01-16,2013,Language,USA,Industry,,,2.612736e+18,3255.0,336.0,,41000.0,True
+PreTrans-3L-250H,University of Toronto,2013-03-22,2013,Speech,Canada,Academia,,43000000.0,,,,,8965.0,False
+Selective Search,"University of Trento,University of Amsterdam",2013-04-02,2013,Vision,Multinational,Academia,,,,,,,5642.0,False
+Multilingual DNN,Google,2013-05-26,2013,Speech,USA,Industry,,206899200.0,,,672.0,,,False
+ReLU-Speech,"Google,University of Toronto,New York University (NYU)",2013-05-26,2013,Speech,Multinational,Industry+Academia,,101706240.0,1.2773376e+17,,168.0,,,False
+Hierarchical Scene Labeling (Stanford Background),New York University (NYU),2013-08-01,2013,Vision,USA,Academia,Unreleased,51609600.0,2.3774688e+17,,,,,False
+RNTN,Stanford University,2013-10-01,2013,Language,USA,Academia,Unreleased,,1.422e+16,,5.0,,,False
+RCTM,University of Oxford,2013-10-01,2013,Language,UK,Academia,,,9331200000000000.0,,15.0,,,False
+Word2Vec (large),Google,2013-10-16,2013,Language,USA,Industry,,692000000.0,3.888e+16,,24.0,,35201.0,False
+Word2Vec (small),Google,2013-10-16,2013,Language,USA,Industry,,207600000.0,,,,,35201.0,False
+R-CNN (T-net),University of California (UC) Berkeley,2013-11-11,2013,Vision,USA,Academia,,69003872.0,,,,,28903.0,False
+Visualizing CNNs,New York University (NYU),2013-11-12,2013,Vision,USA,Academia,,,5.32e+17,13.0,,NVIDIA GeForce GTX 580,17026.0,True
+DeViSE,Google,2013-12-05,2013,Vision,USA,Industry,,,,,,,,False
+TransE,"Universite de Technologie de Compiègne – CNRS,Google",2013-12-05,2013,Language,Multinational,Industry+Academia,,942000000.0,1.340928e+18,30.0,,,8347.0,True
+RNN for 1B words,Google,2013-12-11,2013,Language,USA,Industry,,20000000000.0,,,240.0,,1205.0,False
+Network in Network,National University of Singapore,2013-12-16,2013,Vision,Singapore,Academia,,,,,,,6686.0,False
+DQN,DeepMind,2013-12-19,2013,Games,UK,Industry,,836096.0,2846883840000000.0,,,,13665.0,False
+Image generation,University of Amsterdam,2013-12-20,2013,Vision,Netherlands,Academia,,784000.0,475200000000000.0,,,,21760.0,False
+OverFeat,New York University (NYU),2013-12-21,2013,Vision,USA,Academia,,144000000.0,,,,NVIDIA Tesla K20X,5148.0,False
+GloVe (6B),Stanford University,2014-01-01,2014,Language,USA,Academia,,120000000.0,,,,,30643.0,False
+GloVe (32B),Stanford University,2014-01-01,2014,Language,USA,Academia,,120000000.0,,,,,30643.0,False
+HyperNEAT,University of Texas at Austin,2014-03-05,2014,Games,USA,Academia,,239712.0,,,,,195.0,False
+Paragraph Vector,Google,2014-05-14,2014,Language,USA,Industry,,32000000.0,,,,,,False
+AdaRNN,Beihang University,2014-06-01,2014,Language,China,Academia,,13040.0,,,,,,False
+Dropout: SVHN,University of Toronto,2014-06-01,2014,Vision,Canada,Academia,Unreleased,47795232.0,,,,,41962.0,False
+GRUs,"University of Montreal / Université de Montréal,Jacobs University,University of Maine",2014-06-03,2014,Language,Multinational,Academia,,,,,,,26262.0,False
+Two-stream ConvNets for action recognition,University of Oxford,2014-06-09,2014,Video,UK,Academia,,,,,,,8181.0,False
+GANs,University of Montreal / Université de Montréal,2014-06-10,2014,Image generation,Canada,Academia,,,5.184e+17,,,,36870.0,False
+SPPNet,"Microsoft,Xi’an Jiaotong University,University of Science and Technology of China (USTC)",2014-06-18,2014,Vision,Multinational,Industry+Academia,,,3.411072e+18,52.0,672.0,NVIDIA GeForce GTX TITAN,12524.0,True
+Fragment embedding,Stanford University,2014-06-21,2014,Vision,USA,Academia,,144496000.0,,,,,,False
+RNN-WER,"DeepMind,University of Toronto",2014-06-22,2014,Speech,Multinational,Industry+Academia,,26500000.0,,,,,2805.0,False
+Multiresolution CNN,"Google,Stanford University",2014-06-23,2014,Video,USA,Industry+Academia,,126125568.0,,,,,6254.0,False
+DeepFace,"Tel Aviv University,Facebook",2014-06-23,2014,Vision,Multinational,Industry+Academia,,,,,,,6398.0,False
+SmooCT,University College London (UCL),2014-07-01,2014,Games,UK,Academia,,,6.9e+16,,48.0,,16.0,False
+ACF-WIDER,Chinese Academy of Sciences,2014-07-15,2014,Vision,China,Academia,Unreleased,6144.0,76380000000000.0,,,,,False
+NPD,IEEE,2014-08-06,2014,Vision,Multinational,Industry,Open weights,313856.0,,,,,,False
+RNNsearch-50*,"Jacobs University Bremen,University of Montreal / Université de Montréal",2014-09-01,2014,Language,Multinational,Academia,,,1.5552e+18,,,NVIDIA Quadro K6000,29415.0,True
+VGG16,University of Oxford,2014-09-04,2014,Vision,UK,Academia,,138000000.0,1.2291e+19,239.0,504.0,NVIDIA GeForce GTX Titan Black,111439.0,True
+VGG19,University of Oxford,2014-09-04,2014,Vision,UK,Academia,,144000000.0,1.1e+19,,,,111439.0,True
+Seq2Seq LSTM,Google,2014-09-10,2014,Language,USA,Industry,,1920000000.0,5.6e+19,,240.0,,22025.0,True
+SPN-4+KN5,"Singapore University of Technology & Design,DSO National Laboratories",2014-09-14,2014,Language,Singapore,Other,Unreleased,5000000.0,4.4e+16,,40.0,NVIDIA Tesla C2075,102.0,False
+GoogLeNet / InceptionV1,"Google,University of Michigan,University of North Carolina",2014-09-17,2014,Vision,USA,Industry+Academia,,6797700.0,1.51e+18,,,,47229.0,False
+Deeply-supervised nets,Microsoft Research,2014-09-18,2014,Vision,USA,Industry,,,,,,,2509.0,False
+Spatially-Sparse CNN,University of Warwick,2014-09-23,2014,Vision,UK,Academia,,,,,,,260.0,False
+LRCN,"UT Austin,University of Massachusetts Lowell,University of California (UC) Berkeley",2014-11-07,2014,Video,USA,Academia,,142552000.0,,,,,6380.0,False
+SC-NLM,University of Toronto,2014-11-10,2014,Multimodal,Canada,Academia,,,,,,,,False
+Fully Convolutional Networks,University of California (UC) Berkeley,2014-11-14,2014,Vision,USA,Academia,,,,,,,41855.0,False
+Cascaded LNet-ANet,Chinese University of Hong Kong (CUHK),2014-11-28,2014,Vision,Hong Kong,Academia,,,,,,,9584.0,False
+TA-CNN,Chinese University of Hong Kong (CUHK),2014-11-29,2014,Vision,Hong Kong,Academia,Unreleased,706048.0,1.0854e+16,,3.0,,,False
+SNM-skip,Google,2014-12-03,2014,Language,USA,Industry,,62000000000.0,2.97600000001e+20,,,,14.0,True
+Fractional Max-Pooling,University of Warwick,2014-12-18,2014,Vision,UK,Academia,,27000000.0,1e+17,,18.0,NVIDIA GeForce GTX 780,672.0,False
+ADAM (CIFAR-10),"University of Amsterdam,OpenAI,University of Toronto",2014-12-22,2014,Vision,Multinational,Industry+Academia,Unreleased,2370000.0,624979800000000.0,,,,166267.0,False
+VGG-Face,University of Oxford,2015-01-01,2015,Vision,UK,Academia,Unreleased,138000000.0,,,,NVIDIA GeForce GTX Titan Black,,False
+"MSRA (C, PReLU)",Microsoft Research,2015-02-06,2015,Vision,USA,Industry,,87048800.0,2.397403008e+19,1394.0,588.0,NVIDIA Tesla K40t,20475.0,True
+TRPO,University of California (UC) Berkeley,2015-02-19,2015,Games,USA,Academia,Unreleased,33500.0,,,30.0,,8305.0,False
+DQN-2015,Google,2015-02-25,2015,Games,USA,Industry,,1693362.0,,,,,25403.0,False
+genCNN + dyn eval,"Chinese Academy of Sciences,Huawei Noah's Ark Lab,Dublin City University",2015-03-17,2015,Language,Multinational,Industry+Academia,Unreleased,8000000.0,3.4153451e+16,,48.0,NVIDIA Tesla K40s,33.0,False
+TC-DNN-BLSTM-DNN,Carnegie Mellon University (CMU),2015-04-06,2015,Speech,USA,Academia,Unreleased,18413568.0,1.9410191999999997e+17,,51.0,NVIDIA Tesla K20m,,False
+Fast R-CNN,Microsoft Research,2015-04-30,2015,Vision,USA,Industry,,,,,,,28324.0,False
+U-Net,University of Freiburg,2015-05-18,2015,Vision,Germany,Academia,Open weights,37676160.0,5.0832252e+16,,10.0,,,False
+Faster R-CNN,Microsoft Research,2015-06-04,2015,Vision,USA,Industry,Open weights,,,,,,72570.0,False
+CFSS,"SenseTime,Chinese University of Hong Kong (CUHK),Shenzhen Institute of Advanced Technology",2015-06-07,2015,Vision,Multinational,Industry+Academia,Open weights,17408.0,,,,,,False
+YOLO,"University of Washington,Allen Institute for AI,Facebook AI Research",2015-06-08,2015,Vision,Multinational,Industry+Academia,,271684800.0,,,,,45325.0,False
+BatchNorm,Google,2015-06-15,2015,Vision,USA,Industry,,13600000.0,,,,,46718.0,False
+CompACT-Deep,University of California San Diego,2015-07-19,2015,Vision,USA,Academia,Unreleased,,,,,NVIDIA Tesla K40m,,False
+Deep CNN + COTS,IEEE,2015-07-26,2015,Vision,Multinational,Industry,Unreleased,5006000.0,,,,NVIDIA Tesla K40c,,False
+DCNN,"University of Maryland,Rutgers University",2015-08-07,2015,Vision,USA,Academia,Unreleased,5006000.0,4.8098691e+17,,216.0,NVIDIA Tesla K40c,,False
+BPE,University of Edinburgh,2015-08-31,2015,Language,UK,Academia,,,,,,,8685.0,False
+Deep Deterministic Policy Gradients,Google DeepMind,2015-09-09,2015,Robotics,USA,Industry,,,,,,,15374.0,False
+AlphaGo Fan,DeepMind,2015-10-01,2015,Games,UK,Industry,Unreleased,8209984.0,3.8e+20,4828.0,,,18175.0,True
+SAF R-CNN,"Beijing Institute of Technology,Sun Yat-sen University,Panasonic R&D,National University of Singapore",2015-10-28,2015,Vision,Multinational,Industry+Academia,Unreleased,138000000.0,1.2311081250000001e+19,,,NVIDIA GeForce GTX TITAN X,,True
+3DDFA,"Chinese Academy of Sciences,Michigan State University",2015-11-23,2015,Vision,Multinational,Academia,Unreleased,5355584.0,,,,,,False
+Multi-scale Dilated CNN,"Princeton University,Intel Labs",2015-11-23,2015,Vision,USA,Industry+Academia,,,,,,,9368.0,False
+Netflix Recommender System,Netflix,2015-12-01,2015,Recommendation,USA,Industry,,,,,,,1092.0,False
+Inception v3,"Google,University College London (UCL)",2015-12-02,2015,Vision,Multinational,Industry+Academia,,23626728.0,1e+20,1218.0,,,30915.0,True
+SSD,,2015-12-08,2015,Vision,,,Open weights,,,,,NVIDIA GeForce GTX TITAN X,39468.0,False
+ResNet-101 (ImageNet),Microsoft,2015-12-10,2015,Vision,USA,Industry,Open weights,44500000.0,7.004e+18,,,,228517.0,False
+ResNet-110 (CIFAR-10),Microsoft,2015-12-10,2015,Vision,USA,Industry,,1700000.0,,,,,228517.0,False
+ResNet-152 (ImageNet),Microsoft,2015-12-10,2015,Vision,USA,Industry,,60200000.0,1.041408e+19,,,,228517.0,False
+Advantage Learning,Google DeepMind,2015-12-15,2015,Games,USA,Industry,,,,,,,166.0,False
+"Variational (untied weights, MC) LSTM (Large)",University of Cambridge,2015-12-16,2015,Language,UK,Academia,Unreleased,66000000.0,5886144000000000.0,,,,1838.0,False
+AlphaGo Lee,DeepMind,2016-01-27,2016,Games,UK,Industry,Unreleased,,1.9e+21,22207.0,696.0,,18175.0,True
+A3C FF hs,"Google,University of Montreal / Université de Montréal",2016-02-04,2016,Games,Multinational,Industry+Academia,,,,,,,9971.0,False
+Inceptionv4,Google,2016-02-23,2016,Vision,USA,Industry,,43000000.0,,,,,15506.0,False
+Inception-ResNet-V2,Google,2016-02-23,2016,Vision,USA,Industry,,56000000.0,,,,,15506.0,False
+SqueezeNet,"DeepScale,University of California (UC) Berkeley,Stanford University",2016-02-24,2016,Vision,USA,Academia,,1200000.0,,,,,8366.0,False
+Double DQN,Google DeepMind,2016-03-02,2016,Games,USA,Industry,Unreleased,1500000.0,,,,,,False
+Named Entity Recognition model,Carnegie Mellon University (CMU),2016-03-04,2016,Language,USA,Academia,,,9.69408e+16,,8.0,NVIDIA GeForce GTX TITAN X,3100.0,False
+Template Adaptation,University of Oxford,2016-03-12,2016,Vision,UK,Academia,Unreleased,138000000.0,,,,,,False
+Dueling DQN,Google DeepMind,2016-04-05,2016,Games,USA,Industry,Unreleased,1700000.0,,,,,,False
+Gated HORNN (3rd order),York University,2016-04-30,2016,Language,Canada,Academia,Unreleased,8970000.0,,,,,77.0,False
+LRR-4X,UC Irvine,2016-05-08,2016,Vision,USA,Academia,Open weights,138000000.0,,,,,,False
+PixelCNN,Google DeepMind,2016-06-16,2016,Vision,USA,Industry,,,,,60.0,,3079.0,False
+CMS-RCNN,IEEE,2016-06-17,2016,Vision,Multinational,Industry,Unreleased,138000000.0,,,,,,False
+Segmental RNN,"University of Edinburgh,Carnegie Mellon University (CMU),University of Washington",2016-06-20,2016,Speech,Multinational,Academia,Unreleased,,,,,,,False
+R-FCN,"Tsinghua University,Microsoft Research",2016-06-21,2016,Vision,Multinational,Industry+Academia,,,7.1935776e+17,,,,6003.0,False
+CCL,"SenseTime,Chinese University of Hong Kong (CUHK),Chinese Academy of Sciences",2016-06-27,2016,Vision,Multinational,Industry+Academia,Unreleased,,,,,,,False
+Character-enriched word2vec,Facebook AI Research,2016-07-15,2016,Language,Multinational,Industry,,,,,,,10744.0,False
+SimpleNet,"Sensifai,Islamic Azad University,Technicolor R&I,Institute for Research in Fundamental Sciences (IPM)",2016-08-22,2016,Vision,Multinational,Industry+Academia,,5480000.0,,,,NVIDIA GeForce GTX 980,128.0,False
+DenseNet-264,"Tsinghua University,Facebook AI Research,Cornell University",2016-08-25,2016,Vision,Multinational,Industry+Academia,Open weights,34000000.0,,,,,43094.0,False
+LF-MMI,"Johns Hopkins University,Cornell University",2016-09-08,2016,Speech,USA,Academia,Unreleased,16600000.0,,,,,,False
+WaveNet,Google DeepMind,2016-09-12,2016,Speech,USA,Industry,,,,,,,8196.0,False
+MS-ensemble-speech-recognition,Microsoft,2016-09-12,2016,Speech,USA,Industry,Unreleased,3172117056.0,,,,,,False
+Youtube recommendation model,Google,2016-09-15,2016,Recommendation,USA,Industry,,,,,,,3531.0,False
+ResNet-200,Microsoft Research Asia,2016-09-17,2016,Vision,China,Industry,Unreleased,,2.9741645e+19,,500.0,,10822.0,False
+ResNet-1001,Microsoft,2016-09-17,2016,Vision,USA,Industry,,10200000.0,,,,,10822.0,False
+Wide Residual Network,Université Paris-Est,2016-09-19,2016,Vision,France,Academia,,,,,,,8849.0,False
+GNMT,Google,2016-09-26,2016,Language,USA,Industry,Hosted,278000000.0,6.620000000001e+21,201332.0,,NVIDIA Tesla K80,7254.0,True
+Pointer Sentinel-LSTM (medium),"MetaMind Inc,Salesforce",2016-09-26,2016,Language,USA,Industry,Unreleased,21000000.0,7490000000000000.0,,,,4010.0,False
+Xception,Google,2016-10-07,2016,Vision,USA,Industry,,22855952.0,4.36e+20,13109.0,720.0,NVIDIA Tesla K80,17674.0,True
+GAWWN,"University of Michigan,Max Planck Institute for Informatics",2016-10-08,2016,Vision,Multinational,Academia,Unreleased,,,,,,,False
+SPIDER2,"Griffith University,University of Iowa,Dezhou University",2016-10-28,2016,Biology,Multinational,Academia,Open weights,409536.0,1.822e+16,,,,,False
+VD-LSTM+REAL Large,"Salesforce Research,Stanford University",2016-11-04,2016,Language,USA,Industry+Academia,Unreleased,51000000.0,2.13e+16,,,,404.0,False
+BIDAF,"University of Washington,Allen Institute for AI",2016-11-05,2016,Language,USA,Other,Open weights,2600000.0,3.4686144e+18,41.0,60.0,NVIDIA GeForce GTX TITAN X,2246.0,False
+NAS with base 8 and shared embeddings,Google Brain,2016-11-05,2016,Language,USA,Industry,Unreleased,54000000.0,1.05e+16,,,,5894.0,False
+NASv3 (CIFAR-10),Google Brain,2016-11-05,2016,Vision,USA,Industry,,37400000.0,2.2e+21,21184.0,,,5894.0,True
+DLDL (PASCAL),University of Oxford,2016-11-06,2016,Vision,UK,Academia,Open weights,564000000.0,,,,NVIDIA Tesla K40c,,False
+DTN (Domain Transfer Network),Facebook AI Research,2016-11-07,2016,Vision,Multinational,Industry,Unreleased,,,,,,,False
+ResNeXt-101 (64×4d),"University of California San Diego,Facebook",2016-11-16,2016,Vision,USA,Industry+Academia,Open weights,83000000.0,1.2e+19,,,,11620.0,False
+DAC-CSR,"Jiangnan University,University of Surrey",2016-11-16,2016,Vision,Multinational,Academia,Unreleased,,,,,,,False
+ResNeXt-50,"University of California San Diego,Facebook",2016-11-16,2016,Vision,USA,Industry+Academia,Open weights,25000000.0,,,,,11620.0,False
+PolyNet,Chinese University of Hong Kong (CUHK),2016-11-17,2016,Vision,Hong Kong,Academia,,92000000.0,6.4e+19,617.0,,NVIDIA GeForce GTX TITAN X,282.0,False
+Image-to-image cGAN,University of California (UC) Berkeley,2016-11-21,2016,Vision,USA,Academia,,,,,,,22297.0,False
+Elastic weight consolidation,DeepMind,2016-12-02,2016,Vision,UK,Industry,,,,,,,9809.0,False
+PointNet,Stanford University,2016-12-02,2016,3D modeling,USA,Academia,,,,,,,17492.0,False
+GAN-Advancer,OpenAI,2016-12-05,2016,Vision,USA,Industry,Unreleased,,,,,,9798.0,False
+HR-ResNet101,Carnegie Mellon University (CMU),2016-12-13,2016,Vision,USA,Academia,Open weights,44500000.0,7.077e+18,,,,,False
+3DMM-CNN,University of Southern California,2016-12-15,2016,Vision,USA,Academia,Open weights,44500000.0,,,,NVIDIA GeForce GTX 590,,False
+EnhanceNet,Max Planck Institute for Intelligent Systems,2016-12-23,2016,Vision,Germany,Academia,Open weights,814464.0,1.3079231999999998e+17,,24.0,NVIDIA Tesla K40c,,False
+YOLOv2,"University of Washington,Allen Institute for AI",2016-12-25,2016,Vision,USA,Other,Open weights,51000000.0,,,,,17523.0,False
+DeepStack,"University of Alberta,Charles University,Czech Technical University",2017-01-06,2017,Games,Multinational,Academia,,2500000.0,1.446336e+19,,218.0,,998.0,False
+OR-WideResNet,"Duke University,University of Chinese Academy of Sciences",2017-01-07,2017,Vision,Multinational,Academia,,18200000.0,,,,NVIDIA Tesla K80,285.0,False
+MoE-Multi,"Jagiellonian University,Google Brain",2017-01-23,2017,Language,Multinational,Industry+Academia,Unreleased,8700000000.0,9.393905664e+19,3874.0,288.0,NVIDIA Tesla K40t,4587.0,False
+DnCNN,"Harbin Institute of Technology,Hong Kong Polytechnic University,ULSee Inc.,Xi’an Jiaotong University",2017-02-01,2017,Vision,Multinational,Industry+Academia,,,,,,,7779.0,False
+Prototypical networks,"University of Toronto,Twitter",2017-03-15,2017,Vision,Multinational,Industry+Academia,,,,,,,9877.0,False
+Mask R-CNN,Facebook AI Research,2017-03-30,2017,Vision,Multinational,Industry,,,,,,,31837.0,False
+WGAN-GP,"Courant Institute of Mathematical Sciences,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2017-03-31,2017,Image generation,Multinational,Academia,Unreleased,,,,,,10824.0,False
+MobileNet,Google,2017-04-17,2017,Vision,USA,Industry,,4200000.0,,,,,24853.0,False
+DeepLab (2017),"Johns Hopkins University,Google,University College London (UCL)",2017-04-27,2017,Vision,Multinational,Industry+Academia,,,,,,,20019.0,False
+Mnemonic Reader,"Fudan University,Microsoft Research",2017-05-08,2017,Language,Multinational,Industry+Academia,,,,,,,217.0,False
+SRGAN,Twitter,2017-05-25,2017,Vision,USA,Industry,Unreleased,,,,,,11592.0,False
+Inflated 3D ConvNet,"DeepMind,University of Oxford",2017-06-01,2017,3D modeling,UK,Industry+Academia,,,,,,,9494.0,False
+PointNet++,Stanford University,2017-06-07,2017,3D modeling,USA,Academia,,,,,,,14031.0,False
+Reading Twice for NLU,DeepMind,2017-06-08,2017,Language,UK,Industry,,,,,,,62.0,False
+EDSR,Seoul National University,2017-06-10,2017,Vision,South Korea,Academia,,,,,,,7151.0,False
+Transformer,"Google Research,Google Brain",2017-06-12,2017,Language,USA,Industry,Unreleased,213000000.0,7.4245248e+18,438.0,84.0,NVIDIA P100,159251.0,False
+HRA,"Maluuba,Microsoft",2017-06-13,2017,Games,Multinational,Industry,,,,,,,285.0,False
+DeepLabV3,Google,2017-06-17,2017,Vision,USA,Industry,,,,,,,9873.0,False
+NoisyNet-Dueling,DeepMind,2017-06-30,2017,Games,UK,Industry,Unreleased,,,,,,1007.0,False
+ShuffleNet v1,Megvii Inc,2017-07-03,2017,Vision,China,Industry,,2430000.0,,,,,8325.0,False
+DeepLoc,"Technical University of Denmark,University of Copenhagen",2017-07-07,2017,Biology,Denmark,Academia,Hosted,,5.781024e+17,,80.0,NVIDIA GeForce GTX TITAN X,,False
+JFT,"Google Research,Carnegie Mellon University (CMU)",2017-07-10,2017,Vision,USA,Industry+Academia,,44654504.0,8.43e+20,17911.0,1440.0,NVIDIA Tesla K80,2712.0,True
+AWD-LSTM,"DeepMind,University of Oxford",2017-07-18,2017,Language,UK,Industry+Academia,Unreleased,24000000.0,,,,,555.0,False
+PSPNet,Chinese University of Hong Kong (CUHK),2017-07-21,2017,Vision,Hong Kong,Academia,,,,,,,13377.0,False
+NASNet-A,Google Brain,2017-07-21,2017,Vision,USA,Industry,,89000000.0,,,,,6151.0,False
+ConvS2S (ensemble of 8 models),Meta AI,2017-07-25,2017,Language,USA,Industry,,,5.64e+19,,,NVIDIA M40,,False
+GSM,"Peking University,Microsoft Research",2017-07-30,2017,Language,Multinational,Industry+Academia,,,,,,,806.0,False
+AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (WT2),Salesforce Research,2017-08-07,2017,Language,USA,Industry,Unreleased,33000000.0,2.97e+17,,,,1176.0,False
+RetinaNet-R50,Facebook AI Research,2017-08-07,2017,Vision,Multinational,Industry,,34000000.0,,,,,16437.0,False
+RetinaNet-R101,Facebook AI Research,2017-08-07,2017,Vision,Multinational,Industry,,53000000.0,2.065392e+18,,35.0,NVIDIA M40,16437.0,False
+OpenAI TI7 DOTA 1v1,OpenAI,2017-08-11,2017,Games,USA,Industry,,,6.046095222592002e+20,,,,,True
+EI-REHN-1000D,Korea Advanced Institute of Science and Technology (KAIST),2017-08-14,2017,Language,South Korea,Academia,Unreleased,19000000.0,1.06e+16,,,,6.0,False
+NeuMF (Pinterest),"Shandong University,Texas A&M,National University of Singapore,Columbia University",2017-08-16,2017,Recommendation,Multinational,Academia,,,,,,,7004.0,False
+Libratus,Carnegie Mellon University (CMU),2017-08-19,2017,Games,USA,Academia,Unreleased,,5.51e+20,,,,104.0,False
+GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (WT2),Ben-Gurion University of the Negev,2017-08-29,2017,Language,Israel,Academia,Unreleased,38000000.0,4.56e+17,,,,4.0,False
+SENet (ImageNet),"Chinese Academy of Sciences,University of Oxford",2017-09-05,2017,Vision,Multinational,Academia,,28100000.0,,,,,33922.0,False
+PyramidNet,Korea Advanced Institute of Science and Technology (KAIST),2017-09-06,2017,Vision,South Korea,Academia,Open weights,26000000.0,2340000000000000.0,,,,750.0,False
+ISS,"Duke University,Microsoft",2017-09-15,2017,Language,USA,Industry+Academia,Unreleased,11100000.000000002,3400000000000000.0,,,,146.0,False
+LSTM + dynamic eval,University of Edinburgh,2017-09-21,2017,Language,UK,Academia,Unreleased,50000000.0,,,,,147.0,False
+AWD-LSTM+WT+Cache+IOG (WT2),NTT Communication Science Laboratories,2017-09-26,2017,Language,Japan,Industry,Unreleased,53000000.0,3180000000000000.0,,,,7.0,False
+Rainbow DQN,DeepMind,2017-10-06,2017,Games,UK,Industry,Unreleased,,,,240.0,,,False
+AlphaGo Zero,DeepMind,2017-10-18,2017,Games,UK,Industry,Unreleased,46400244.0,6.49439910290227e+20,1214.0,480.0,Google TPU v1,10021.0,True
+AlphaGo Master,DeepMind,2017-10-19,2017,Games,UK,Industry,Unreleased,,3.4100000001e+20,471445.0,72.0,Google TPU v1,10021.0,False
+ProgressiveGAN,Nvidia,2017-10-27,2017,Vision,USA,Industry,,,,,,,8487.0,False
+PhraseCond,"Carnegie Mellon University (CMU),University of Pittsburgh",2017-10-28,2017,Language,USA,Academia,,,,,,,22.0,False
+S-Norm,"University of Washington,Allen Institute for AI",2017-10-29,2017,Language,USA,Other,,,,,,,483.0,False
+DCN+,Salesforce Research,2017-10-31,2017,Language,USA,Industry,Unreleased,,,,,,121.0,False
+Fraternal dropout + AWD-LSTM 3-layer (WT2),"Jagiellonian University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal",2017-10-31,2017,Language,Multinational,Academia,Unreleased,34000000.0,3.06e+17,,,,55.0,False
+VQ-VAE,DeepMind,2017-11-02,2017,Vision,UK,Industry,Unreleased,,,,,,,False
+"AWD-LSTM-MoS + dynamic evaluation (WT2, 2017)",Carnegie Mellon University (CMU),2017-11-10,2017,Language,USA,Academia,Unreleased,35000000.0,3.36e+18,,,,416.0,False
+TriNet,"Visual Computing Institute,RWTH Aachen University",2017-11-21,2017,Video,Germany,Academia,,,,,,,3553.0,False
+DL scaling Image,Baidu,2017-12-01,2017,Vision,China,Industry,Unreleased,121000000.0,,,,,,False
+DL scaling LM,Baidu,2017-12-01,2017,Language,China,Industry,Unreleased,177000000.0,,,,,,False
+DL scaling speech,Baidu,2017-12-01,2017,Speech,China,Industry,Unreleased,193000000.0,,,,,,False
+AlphaZero,DeepMind,2017-12-05,2017,Games,UK,Industry,Unreleased,,1.0600000001e+20,229919.0,24.0,Google TPU v2,2071.0,False
+T-DMCA,Google Brain,2018-01-30,2018,Language,USA,Industry,Unreleased,,,,,NVIDIA P100 PCIe 16GB,,False
+QRNN,Salesforce Research,2018-02-01,2018,Language,USA,Industry,Unreleased,135000000.0,6.8866472e+17,,12.0,NVIDIA V100,5.0,False
+ELMo,"University of Washington,Allen Institute for AI",2018-02-01,2018,Language,USA,Other,,94000000.0,3300100000000010.0,,,,12156.0,False
+IMPALA,DeepMind,2018-02-05,2018,Games,UK,Industry,Unreleased,1600000.0,1.68e+20,53.0,100.0,NVIDIA P100,1829.0,False
+DeepLabV3+,Google,2018-02-07,2018,Vision,USA,Industry,,,,,,,16559.0,False
+TCN (P-MNIST),"Carnegie Mellon University (CMU),Intel Labs",2018-02-15,2018,Vision,USA,Industry+Academia,,42000.0,,,,,6496.0,False
+Chinese - English translation,Microsoft,2018-03-01,2018,Language,USA,Industry,,,,,,,623.0,False
+4 layer QRNN (h=2500),Salesforce Research,2018-03-22,2018,Language,USA,Industry,Unreleased,151000000.0,5.9158815e+17,,12.0,NVIDIA Quadro GP100,183.0,False
+YOLOv3,University of Washington,2018-04-08,2018,Vision,USA,Academia,Unreleased,56933216.0,1.3416380824e+19,,,NVIDIA M40,25147.0,False
+ResNeXt-101 32x48d,Facebook,2018-05-02,2018,Vision,USA,Industry,Open weights,829000000.0,8.74395e+21,134077.0,496.0,NVIDIA V100,1462.0,True
+Dropout-LSTM+Noise(Bernoulli) (WT2),"Columbia University,New York University (NYU),Princeton University",2018-05-03,2018,Language,USA,Academia,Unreleased,51000000.0,1.27e+17,,,,27.0,False
+aLSTM(depth-2)+RecurrentPolicy (WT2),"University of Manchester,Alan Turing Institute",2018-05-22,2018,Language,UK,Other,Unreleased,32000000.0,7.296e+16,,,,12.0,False
+GPT-1,OpenAI,2018-06-01,2018,Language,USA,Industry,Open weights,117000000.0,1.7578125e+19,,720.0,NVIDIA Quadro P600,13799.0,False
+Relational Memory Core,"DeepMind,University College London (UCL)",2018-06-05,2018,Language,UK,Industry+Academia,Unreleased,,,,,,235.0,False
+MobileNetV2,Google,2018-06-18,2018,Vision,USA,Industry,,3400000.0,,,,,16899.0,False
+FTW (For The Win),DeepMind,2018-07-03,2018,Games,UK,Industry,Unreleased,126001330.0,3.49e+19,,,,802.0,False
+Big-Little Net,IBM,2018-07-10,2018,Vision,USA,Industry,Open weights,77360000.0,2.46048e+17,,,NVIDIA Tesla K80,101.0,False
+Big-Little Net (speech),IBM,2018-07-10,2018,Speech,USA,Industry,Open weights,3320000.0,4.290048e+17,,,,101.0,False
+AWD-LSTM-MoS+PDR + dynamic evaluation (WT2),IBM,2018-08-14,2018,Language,USA,Industry,Unreleased,35000000.0,,,,,6.0,False
+Big Transformer for Back-Translation,"Facebook AI Research,Google Brain",2018-08-28,2018,Language,Multinational,Industry,Open weights,,4.7808e+20,2442.0,27.666,NVIDIA Tesla V100 DGXS 16 GB,1155.0,False
+(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2),"NTT Communication Science Laboratories,Tohoku University",2018-08-30,2018,Language,Japan,Industry+Academia,Open weights,185000000.0,6.66e+17,,,,37.0,False
+NetSurfP-2.0,"Technical University of Denmark,University of Copenhagen,Universidad Nacional de San Martín,AIMST University",2018-09-10,2018,Biology,Multinational,Academia,Hosted,,,,,,,False
+Transformer + Simple Recurrent Unit,"ASAPP,Cornell University,Google,Princeton University",2018-09-17,2018,Language,USA,Industry+Academia,Unreleased,90000000.0,1.1e+19,45.0,,NVIDIA V100,306.0,False
+"AWD-LSTM-MoS + dynamic evaluation (WT2, 2018)","Peking University,Microsoft Research Asia",2018-09-18,2018,Language,China,Industry+Academia,Unreleased,35000000.0,,,,,152.0,False
+LSTM+NeuralCache,"KU Leuven,ESAT - PSI,Apple",2018-09-24,2018,Language,Multinational,Industry+Academia,Unreleased,2100000.0,982800000000000.0,,,,3.0,False
+Transformer (Adaptive Input Embeddings) WT103,Facebook AI Research,2018-09-28,2018,Language,Multinational,Industry,Open weights,247000000.0,4.47e+19,2881.0,67.0,NVIDIA V100,433.0,False
+BERT-Large,Google,2018-10-11,2018,Language,USA,Industry,Open weights,340000000.0,2.85e+20,1751.0,96.0,Google TPU v2,114811.0,False
+MetaMimic,Google,2018-10-11,2018,Robotics,USA,Industry,,22000000.0,,,,,26.0,False
+TrellisNet,"Carnegie Mellon University (CMU),Bosch Center for Artificial Intelligence,Intel Labs",2018-10-15,2018,Language,Multinational,Industry+Academia,Unreleased,180000000.0,2.78e+18,,,,164.0,False
+MemoReader,"Samsung,Korea University",2018-10-31,2018,Language,South Korea,Industry+Academia,Unreleased,,,,,NVIDIA M40,17.0,False
+Mesh-TensorFlow Transformer 2.9B (translation),Google Brain,2018-11-05,2018,Language,USA,Industry,Unreleased,2900000000.0,6.84288e+19,396.0,22.0,Google TPU v2,437.0,False
+Mesh-TensorFlow Transformer 4.9B (language),Google Brain,2018-11-05,2018,Language,USA,Industry,Unreleased,4900000000.0,1.617408e+20,935.0,13.0,Google TPU v2,437.0,False
+Fine-tuned-AWD-LSTM-DOC (fin),Samsung R&D Institute Russia,2018-11-12,2018,Language,Russia,Industry,Unreleased,46000000.0,5.188e+16,,,,2.0,False
+Multi-cell LSTM,University of Hyderabad,2018-11-15,2018,Language,India,Academia,Unreleased,7200000.0,2006640000000000.0,,,,6.0,False
+GPipe (Transformer),Google,2018-11-16,2018,Language,USA,Industry,,6000000000.0,,,,,1218.0,False
+SPN (ImageNet 128),"Google Brain,DeepMind",2018-12-04,2018,Image generation,Multinational,Industry,Unreleased,250000000.0,,,,Google TPU v3,,False
+StyleGAN,Nvidia,2018-12-12,2018,Image generation,USA,Industry,Open weights,26200000.0,3.93e+16,,168.0,NVIDIA V100,14496.0,False
+Transformer ELMo,"Allen Institute for AI,University of Washington",2019-01-01,2019,Language,USA,Other,Unreleased,56000000.0,,,,,459.0,False
+Transformer-XL (257M),"Carnegie Mellon University (CMU),Google Brain",2019-01-09,2019,Language,USA,Industry+Academia,Open weights,256999999.99999997,3.7832771e+20,,,Google TPU v3,4320.0,False
+MT-DNN,Microsoft,2019-01-31,2019,Language,USA,Industry,Open weights,330000000.0,,,,,1350.0,False
+Hanabi 4 player,"DeepMind,University of Oxford,Carnegie Mellon University (CMU),Google Brain",2019-02-01,2019,Games,Multinational,Industry+Academia,Unreleased,764000.0,4.3e+18,,,NVIDIA V100,229.0,False
+SDE,"Carnegie Mellon University (CMU),Google Brain,Monash University",2019-02-09,2019,Language,Multinational,Industry+Academia,Unreleased,,,,,,,False
+GPT-2 (1.5B),OpenAI,2019-02-14,2019,Language,USA,Industry,Open weights,1500000000.0,1.920000000001e+21,4348.0,,Google TPU v3,26463.0,False
+KataGo,Jane Street,2019-02-27,2019,Games,USA,Industry,Open weights,2500000.0,2.32e+19,105.0,456.0,NVIDIA Tesla V100 DGXS 16 GB,111.0,False
+NMT Transformer 437M,"Google,Bar-Ilan University",2019-02-28,2019,Language,Multinational,Industry+Academia,Unreleased,437700000.0,,,,,539.0,False
+SciBERT,Allen Institute for AI,2019-03-26,2019,Language,USA,Research collective,Open weights,110000000.0,8.926848e+19,247.0,168.0,Google TPU v3,3705.0,False
+Cross-lingual alignment,"Tel Aviv University,Massachusetts Institute of Technology (MIT)",2019-04-04,2019,Language,Multinational,Academia,Open weights,,2.56e+18,,,NVIDIA GeForce GTX 1080 Ti,221.0,False
+True-Regularization+Finetune+Dynamic-Eval,"Mobvoi,Williams College",2019-04-08,2019,Language,Multinational,Industry+Academia,Unreleased,7000000.0,,,,,26.0,False
+WeNet (Penn Treebank),Amazon,2019-04-08,2019,Language,USA,Industry,Unreleased,23000000.0,7.30000001e+17,,24.0,NVIDIA V100,5.0,False
+Transformer-XL + RMS dynamic eval,University of Edinburgh,2019-04-17,2019,Language,UK,Academia,Unreleased,256999999.99999997,,,,,47.0,False
+BERT-Large-CAS (PTB+WT2+WT103),Amazon,2019-04-20,2019,Language,USA,Industry,Unreleased,395000000.0,1.5405e+20,,,,139.0,False
+MuseNet,OpenAI,2019-04-25,2019,Audio,USA,Industry,Unreleased,2038431744.0,2.208301056e+20,,,,,False
+Neuro-Symbolic Concept Learner,"Massachusetts Institute of Technology (MIT),Tsinghua University,MIT-IBM Watson AI Lab,DeepMind",2019-04-26,2019,Multimodal,Multinational,Industry+Academia,Unreleased,,,,,,837.0,False
+ResNeXt-101 Billion-scale,Facebook AI,2019-05-02,2019,Vision,USA,Industry,Open weights,193000000.0,,,,,490.0,False
+RaptorX-Contact,Toyota Technological Institute at Chicago,2019-05-02,2019,Biology,USA,Academia,Unreleased,,,,,,,False
+AWD-LSTM-DRILL + dynamic evaluation† (WT2),IDIAP,2019-05-14,2019,Language,Switzerland,Academia,Open weights,34000000.0,4.08e+17,,29.0,,7.0,False
+CPC v2,"DeepMind,University of California (UC) Berkeley",2019-05-22,2019,Vision,Multinational,Industry+Academia,Unreleased,303000000.0,,,,,1556.0,False
+EfficientNet-L2,Google,2019-05-28,2019,Vision,USA,Industry,Open weights,480000000.0,,,,,23945.0,False
+DLRM-2020,Facebook AI,2019-05-31,2019,Recommendation,USA,Industry,Unreleased,100000000000.0,4e+18,,,,908.0,False
+XLM,Facebook,2019-06-01,2019,Language,USA,Industry,Open weights,665000000.0,,,,,2986.0,False
+XLNet,"Carnegie Mellon University (CMU),Google Brain",2019-06-01,2019,Language,USA,Industry+Academia,Open weights,340000000.0,6.19e+21,13645.0,,Google TPU v3,9353.0,True
+Transformer-XL Large + Phrase Induction,"Massachusetts Institute of Technology (MIT),University of Illinois Urbana-Champaign (UIUC)",2019-06-04,2019,Language,USA,Academia,Unreleased,256999999.99999997,3.7848651e+20,,,,14.0,False
+AWD-LSTM + MoS + Partial Shuffled,University of Texas at Austin,2019-06-10,2019,Language,USA,Academia,Open weights,35000000.0,3.15e+17,,,,126.0,False
+Char-CNN-BiLSTM,Capital One,2019-06-13,2019,Language,USA,Industry,Unreleased,,,,,,2.0,False
+FixRes ResNeXt-101 WSL,Facebook AI,2019-06-14,2019,Vision,USA,Industry,Open weights,829000000.0,,,,,477.0,False
+PG-SWGAN,ETH Zurich,2019-06-15,2019,Image generation,Switzerland,Academia,Unreleased,,,,,,136.0,False
+LaNet-L (CIFAR-10),"Brown University,Facebook",2019-06-17,2019,Vision,USA,Industry+Academia,Open weights,44100000.0,,,,,48.0,False
+Walking Minotaur robot,"University of California (UC) Berkeley,Google Brain",2019-06-19,2019,Robotics,USA,Industry+Academia,Unreleased,,,,,,493.0,False
+RoBERTa Large,"Facebook,University of Washington",2019-07-01,2019,Language,USA,Industry+Academia,Open weights,355000000.0,8.5067e+21,85350.0,120.0,NVIDIA Tesla V100 DGXS 32 GB,29641.0,True
+BigBiGAN,Google,2019-07-04,2019,Vision,USA,Industry,Open weights,86000000.0,,,,,576.0,False
+Pluribus,Facebook AI Research,2019-07-11,2019,Games,Multinational,Industry,Unreleased,,6.6e+16,,,,797.0,False
+EN^2AS with performance reward,"Beijing Institute of Technology,University of Technology Sydney,Monash University",2019-07-22,2019,Language,Multinational,Academia,Unreleased,23000000.0,,,,,1.0,False
+trRosetta,"Nankai University,University of Washington,Tianjin University,Harvard University",2019-08-22,2019,Biology,Multinational,Academia,Open weights,,3.8047968e+19,,1080.0,NVIDIA TITAN RTX,,False
+"Mogrifier (d2, MoS2, MC) + dynamic eval","DeepMind,University of Oxford",2019-09-04,2019,Language,UK,Industry+Academia,Unreleased,35000000.0,,,,,109.0,False
+UDSMProt,Fraunhofer Heinrich Hertz Institute,2019-09-04,2019,Biology,Germany,Research collective,Open weights,28303800.0,6.37e+17,,,,,False
+Megatron-BERT,Nvidia,2019-09-17,2019,Language,USA,Industry,Unreleased,3900000000.0,2.2e+22,171819.0,374.0,NVIDIA Tesla V100S PCIe 32 GB,2766.0,True
+Megatron-LM (1.2B),Nvidia,2019-09-17,2019,Language,USA,Industry,Unreleased,1200000000.0,1.1304e+21,,,NVIDIA Tesla V100 SXM3 32 GB,2766.0,False
+Megatron-LM (8.3B),Nvidia,2019-09-17,2019,Language,USA,Industry,Unreleased,8300000000.0,9.1e+21,109288.0,327.0,NVIDIA Tesla V100 DGXS 32 GB,2766.0,True
+Adaptive Inputs + LayerDrop,"Facebook AI Research,LORIA",2019-09-25,2019,Language,Multinational,Industry+Academia,Open weights,423000000.00000006,,,,,702.0,False
+ALBERT,"Toyota Technological Institute at Chicago,Google Research",2019-09-26,2019,Language,USA,Industry+Academia,Open weights,18000000.0,,,,Google TPU v3,7447.0,False
+AlphaX-1,"Facebook AI Research,Brown University",2019-10-02,2019,Vision,Multinational,Industry+Academia,Unreleased,5400000.0,8.89344e+17,,,NVIDIA GeForce GTX 1080 Ti,100.0,False
+DistilBERT,Hugging Face,2019-10-02,2019,Language,USA,Industry,Open weights,66000000.0,1.24416e+19,,,NVIDIA Tesla V100 DGXS 16 GB,9714.0,False
+M4-50B,Google,2019-10-11,2019,Language,USA,Industry,Unreleased,50000000000.0,,,,,,False
+T5-3B,Google,2019-10-23,2019,Language,USA,Industry,Open weights,2800000000.0,9.0000000001e+21,17421.0,,Google TPU v3,25683.0,True
+T5-11B,Google,2019-10-23,2019,Language,USA,Industry,Open weights,11000000000.0,3.3e+22,78465.0,481.9,Google TPU v3,25683.0,True
+BART-large,Facebook AI,2019-10-29,2019,Language,USA,Industry,Open weights,406291456.0,,,,,12770.0,False
+AlphaStar,DeepMind,2019-10-30,2019,Games,UK,Industry,Unreleased,139000000.0,1.0773400001e+23,130654.0,1056.0,Google TPU v3,4093.0,True
+Base LM + kNN LM + Continuous Cache,"Stanford University,Facebook AI Research",2019-11-01,2019,Language,Multinational,Industry+Academia,Unreleased,247000000.00000003,3.05292e+19,,,,1049.0,False
+XLM-RoBERTa,Facebook AI,2019-11-05,2019,Language,USA,Industry,Open weights,550000000.0,2.076e+22,77861.0,,NVIDIA Tesla V100 DGXS 32 GB,8373.0,True
+Sandwich Transformer,"Allen Institute for AI,Facebook AI Research",2019-11-10,2019,Language,Multinational,Other,Unreleased,209000000.0,2.3504093e+19,,,,97.0,False
+CamemBERT,"Facebook,INRIA,Sorbonne University",2019-11-10,2019,Language,Multinational,Industry+Academia,Open weights,335000000.0,8.3e+20,2320.0,24.0,NVIDIA V100,1083.0,False
+Noisy Student (L2),"Carnegie Mellon University (CMU),Google",2019-11-11,2019,Vision,USA,Industry+Academia,Unreleased,480000000.0,2.612e+22,45610.0,144.0,Google TPU v3,2743.0,True
+MoCo,Facebook AI,2019-11-13,2019,Vision,USA,Industry,Open weights,375000000.0,,,,,14915.0,False
+MuZero,DeepMind,2019-11-19,2019,Games,UK,Industry,Unreleased,36864000.0,4.8e+19,,,,2491.0,False
+Transformer - LibriVox + Decoding/Rescoring,Facebook,2019-11-19,2019,Speech,USA,Industry,Open weights,296000000.0,,,,,263.0,False
+Photo-Geometric Autoencoder,University of Oxford,2019-11-25,2019,3D modeling,UK,Academia,Open weights,,,,,,338.0,False
+Transformer-XL DeFINE (141M),"University of Washington,Allen Institute for AI",2019-11-27,2019,Language,USA,Other,Unreleased,141000000.0,1.74276e+18,,,,29.0,False
+StyleGAN2,"Nvidia,Aalto University",2019-12-03,2019,Image generation,Multinational,Industry+Academia,Open weights,30000000.0,,,2016.0,NVIDIA V100,7908.0,False
+StarGAN v2,"NAVER,Yonsei University,Swiss Federal Institute of Technology",2019-12-04,2019,Vision,Multinational,Industry+Academia,Open weights,,,,,,2072.0,False
+MMLSTM (PTB),"Beijing University of Posts and Telecommunications,University of West London",2019-12-05,2019,Language,Multinational,Academia,Unreleased,21300000.0,5.8298782e+16,,,,19.0,False
+MMLSTM (WT-2),"Beijing University of Posts and Telecommunications,University of West London",2019-12-05,2019,Language,Multinational,Academia,Unreleased,32300000.0,1.938e+17,,,,19.0,False
+OpenAI Five,OpenAI,2019-12-13,2019,Games,USA,Industry,Unreleased,159000000.0,6.7e+22,4328311.0,7104.0,NVIDIA P100,2137.0,True
+OpenAI Five Rerun,OpenAI,2019-12-13,2019,Games,USA,Industry,Unreleased,159000000.0,1.3e+22,321106.0,,NVIDIA P100,2137.0,False
+DD-PPO,"Georgia Institute of Technology,Facebook AI Research,Oregon State University,Simon Fraser University",2019-12-19,2019,Robotics,Multinational,Industry+Academia,Unreleased,,7.8e+20,1927.0,66.0,NVIDIA V100,611.0,False
+Big Transfer (BiT-L),Google Brain,2019-12-24,2019,Vision,USA,Industry,Unreleased,928000000.0,,,,Google TPU v3,1361.0,False
+AlphaFold,DeepMind,2020-01-15,2020,Biology,UK,Industry,Unreleased,16340840.0,1e+20,,120.0,,2773.0,False
+ContextNet + Noisy Student,Google,2020-01-19,2020,Speech,USA,Industry,Unreleased,,8.16e+21,14226.0,1440.0,Google TPU v3,264.0,False
+Meena,Google Brain,2020-01-28,2020,Language,USA,Industry,Unreleased,2600000000.0,1.12e+23,214810.0,720.0,Google TPU v3,1020.0,True
+Theseus 6/768,"University of California San Diego,Beihang University,Microsoft",2020-02-07,2020,Language,Multinational,Industry+Academia,Open weights,66000000.0,,,,NVIDIA V100,224.0,False
+Perceiver IO (optical flow),DeepMind,2020-02-08,2020,Multimodal,UK,Industry,Unreleased,27900000.0,,,,,816.0,False
+TaLK Convolution,Carleton University,2020-02-08,2020,Language,Canada,Academia,Unreleased,240000000.0,2.6990346e+19,,,NVIDIA GeForce RTX 2080 Ti 11GB,30.0,False
+ALBERT-xxlarge,"Toyota Technological Institute at Chicago,Google",2020-02-09,2020,Language,USA,Industry+Academia,Open weights,235000000.0,2.39e+21,4440.0,32.0,Google TPU v3,7447.0,False
+SimCLR,Google Brain,2020-02-13,2020,Vision,USA,Industry,Open weights,375000000.0,,,,Google TPU v3,24316.0,False
+Turing-NLG,Microsoft,2020-02-13,2020,Language,USA,Industry,Unreleased,17000000000.0,1.57e+22,51660.0,,NVIDIA Tesla V100 DGXS 32 GB,114.0,False
+FFN SwiGLU,Google,2020-02-14,2020,Language,USA,Industry,Unreleased,220000000.0,3.3687317e+19,,21.85,Google TPU v2,,False
+Feedback Transformer,"LORIA,University of Lorraine,Facebook AI Research",2020-02-21,2020,Language,Multinational,Industry+Academia,Unreleased,126000000.0,7.690547e+18,,84.0,,41.0,False
+TCAN (WT2),"Nanjing University,Ant Group",2020-02-28,2020,Language,China,Industry+Academia,Unreleased,33000000.0,,,,,47.0,False
+TransformerXL + spectrum control,"University of California Los Angeles (UCLA),JD.com",2020-03-11,2020,Language,Multinational,Industry+Academia,Unreleased,151000000.0,2.6289761e+19,,219.0,NVIDIA V100,90.0,False
+Routing Transformer (WT-103),Google Research,2020-03-12,2020,Language,USA,Industry,Open weights,79500000.0,,,,,754.0,False
+Tensor-Transformer(1core)+PN (WT103),University of California (UC) Berkeley,2020-03-17,2020,Language,USA,Academia,Open weights,85300000.0,1.58e+18,,,,60.0,False
+ELECTRA,"Stanford University,Google,Google Brain",2020-03-23,2020,Language,USA,Industry+Academia,Open weights,335000000.0,3.1e+21,,,,2968.0,False
+MetNet,Google,2020-03-24,2020,Earth science,USA,Industry,Unreleased,225000000.0,9.510912e+18,,,Google TPU v3,345.0,False
+Agent57,DeepMind,2020-03-30,2020,Games,UK,Industry,Unreleased,,,,,,587.0,False
+CURL,University of California (UC) Berkeley,2020-04-08,2020,Games,USA,Academia,Open weights,907264.0,,,,,1280.0,False
+Go-explore,"Uber AI,OpenAI",2020-04-27,2020,Games,USA,Industry,Unreleased,,,,,,436.0,False
+Once for All,"MIT-IBM Watson AI Lab,Massachusetts Institute of Technology (MIT),IBM",2020-04-29,2020,Vision,USA,Industry+Academia,Open weights,7700000.0,6.237e+20,1754.0,,NVIDIA V100,1536.0,False
+UnifiedQA,"Allen Institute for AI,University of Washington",2020-05-02,2020,Language,USA,Other,Open weights,11000000000.0,1.65e+19,59.0,36.0,Google TPU v3,816.0,False
+NAS+ESS (23M),"Northeastern University (China),NiuTrans Research,Kingsoft",2020-05-06,2020,Language,China,Industry+Academia,Unreleased,23000000.0,,,,NVIDIA GeForce GTX 1080 Ti,,False
+ContextNet,Google,2020-05-07,2020,Speech,USA,Industry,Unreleased,112700000.0,,,,,302.0,False
+Conformer,Google,2020-05-16,2020,Speech,USA,Industry,Unreleased,118800000.0,,,,,4054.0,False
+Retrieval-Augmented Generator,"Facebook,New York University (NYU),University College London (UCL)",2020-05-22,2020,Language,Multinational,Industry+Academia,Open weights,626000000.0,,,,NVIDIA Tesla V100 PCIe 32 GB,13907.0,False
+DETR,Facebook,2020-05-26,2020,Vision,USA,Industry,Open weights,60000000.0,4e+20,960.0,,NVIDIA V100,18148.0,False
+GPT-3 175B (davinci),OpenAI,2020-05-28,2020,Language,USA,Industry,API,174600000000.0,3.14e+23,2116866.0,355.2,NVIDIA Tesla V100 DGXS 32 GB,58240.0,True
+GShard (dense),Google,2020-06-30,2020,Language,USA,Industry,Unreleased,2300000000.0,4.765e+22,266200.0,1008.0,Google TPU v3,1992.0,True
+SemExp,"Carnegie Mellon University (CMU),Facebook AI Research",2020-07-02,2020,Robotics,Multinational,Industry+Academia,Open weights,,,,,,723.0,False
+Hopfield Networks (2020),"Johannes Kepler University Linz,Institute of Advanced Research in Artificial Intelligence,University of Oslo",2020-07-16,2020,Multimodal,Multinational,Academia,Open weights,,,,,,634.0,False
+EfficientDet,Google Brain,2020-07-27,2020,Vision,USA,Industry,Open weights,77000000.0,,,,,6849.0,False
+DeLighT,"University of Washington,Allen Institute for AI,Facebook AI Research",2020-08-03,2020,Language,Multinational,Industry+Academia,Unreleased,99000000.0,3.8016e+18,,30.0,NVIDIA V100,98.0,False
+ERNIE-GEN (large),Baidu,2020-08-06,2020,Language,China,Industry,Open weights,340000000.0,2e+20,,,,133.0,False
+ProBERTa,"University of Illinois Urbana-Champaign (UIUC),Reed College",2020-09-01,2020,Biology,USA,Academia,Open weights,44000000.0,9.72e+18,26.0,18.0,NVIDIA V100,97.0,False
+LUKE,"University of Washington,National Institute of Informatics",2020-10-02,2020,Language,Multinational,Academia,Open weights,483000000.0,1.8144e+22,4186.0,720.0,NVIDIA V100,766.0,False
+mT5-XXL,"Google,Google Research",2020-10-20,2020,Language,USA,Industry,Open weights,13000000000.0,8.2e+22,179442.0,,,2892.0,True
+Conformer + Wav2vec 2.0 + Noisy Student,"Google,Google Research,Google Brain",2020-10-20,2020,Speech,USA,Industry,Unreleased,1000000000.0,7.6e+21,9450.0,168.0,Google TPU v3,332.0,False
+German ELECTRA Large,"deepset,Bayerische Staatsbibliothek Muenchen",2020-10-21,2020,Language,Germany,Other,Open weights,335000000.0,1.42829568e+21,2392.0,168.0,Google TPU v3,333.0,False
+ViT-Base/32,Google Brain,2020-10-22,2020,Vision,USA,Industry,Open weights,86000000.0,,,,,62651.0,False
+ViT-Huge/14,"Google Brain,Google Research",2020-10-22,2020,Vision,USA,Industry,Open weights,632000000.0,4.262e+21,6724.0,,Google TPU v3,62651.0,False
+wave2vec 2.0 LARGE,Facebook,2020-10-22,2020,Speech,USA,Industry,Open weights,317000000.0,3.87072e+21,5021.0,,NVIDIA Tesla V100 DGXS 32 GB,8294.0,False
+KEPLER,"Tsinghua University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),HEC,CIFAR AI Research,Princeton University,University of Montreal / Université de Montréal",2020-11-23,2020,Language,Multinational,Other,Unreleased,125000000.0,1.66e+21,,,,819.0,False
+AlphaFold 2,DeepMind,2020-11-30,2020,Biology,UK,Industry,Open weights,93000000.0,2.99e+21,3842.0,264.0,Google TPU v3,31909.0,False
+CPM-Large,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",2020-12-01,2020,Language,China,Academia,Open weights,2600000000.0,2.6052e+20,7340.0,336.0,NVIDIA V100,129.0,False
+ESM1b,"Facebook AI Research,New York University (NYU)",2020-12-15,2020,Biology,Multinational,Industry+Academia,Open weights,652400000.0,5.1e+21,924.0,,NVIDIA V100,2637.0,False
+VQGAN + CLIP,Heidelberg University,2020-12-17,2020,Image generation,Germany,Academia,Open weights,,,,,,4226.0,False
+DensePhrases,"Korea University,Princeton University",2020-12-23,2020,Language,Multinational,Academia,Open weights,,2.09952e+18,,20.0,NVIDIA TITAN Xp,128.0,False
+CT-MoS (WT2),"Google,National Tsing Hua University",2020-12-25,2020,Language,Multinational,Industry+Academia,Unreleased,45000000.0,5.4e+17,,,NVIDIA GeForce GTX 1080 Ti,36.0,False
+ERNIE-Doc (247M),Baidu,2020-12-31,2020,Language,China,Industry,Open weights,247000000.00000003,3.0302798e+19,,,,64.0,False
+DALL-E,OpenAI,2021-01-05,2021,Image generation,USA,Industry,API,12000000000.0,4.7e+22,125819.0,,NVIDIA Tesla V100 DGXS 16 GB,6403.0,False
+CLIP (ResNet-50),OpenAI,2021-01-05,2021,Multimodal,USA,Industry,Open weights,88600000.0,,,,,48743.0,False
+CLIP (ViT L/14@336px),OpenAI,2021-01-05,2021,Multimodal,USA,Industry,Open weights,370000000.0,1.05e+22,24639.0,288.0,NVIDIA V100,48743.0,False
+BigSSL,"Google,Apple",2021-01-10,2021,Speech,USA,Industry,Unreleased,8000000000.0,,,,,204.0,False
+Switch,Google,2021-01-11,2021,Language,USA,Industry,Open weights,1571000000000.0,8.22e+22,145101.0,648.0,Google TPU v3,3888.0,True
+DeiT-B,"Meta AI,Sorbonne University",2021-01-15,2021,Vision,Multinational,Industry+Academia,Open weights,86000000.0,7.884e+19,,53.0,NVIDIA V100,9077.0,False
+DLWP,"University of Washington,Microsoft Research",2021-02-09,2021,Earth science,USA,Industry+Academia,Unreleased,2676376.0,5.6845152e+18,,168.0,NVIDIA Tesla V100 DGXS 32 GB,,False
+top-down frozen classifier,"University of Edinburgh,Toshiba Cambridge Research Laboratory",2021-02-09,2021,Speech,UK,Industry+Academia,Unreleased,,,,,,2.0,False
+MSA Transformer,"Facebook AI Research,University of California (UC) Berkeley,New York University (NYU)",2021-02-13,2021,Biology,Multinational,Industry+Academia,Open weights,100000000.0,5.49e+21,13257.0,,NVIDIA Tesla V100 DGXS 32 GB,644.0,False
+Rational DQN Average,TU Darmstadt,2021-02-18,2021,Games,Germany,Academia,Unreleased,1683456.0,,,,,26.0,False
+SRU++ Large,ASAPP,2021-02-24,2021,Language,USA,Industry,Open weights,234000000.0,2.1173704e+19,,,NVIDIA V100,54.0,False
+Meta Pseudo Labels,"Google Brain,Google AI",2021-03-01,2021,Vision,USA,Industry,Unreleased,480000000.0,4.79e+22,53844.0,264.0,Google TPU v3,766.0,False
+Generative BST,Facebook AI Research,2021-03-05,2021,Language,Multinational,Industry,Open weights,9431810048.0,1.449e+22,,,,1123.0,False
+M6-T,Alibaba,2021-03-05,2021,Multimodal,China,Industry,Unreleased,1002700000000.0,5.5e+21,13157.0,,NVIDIA Tesla V100 DGXS 32 GB,76.0,False
+Unicorn,Allen Institute for AI,2021-03-24,2021,Language,USA,Research collective,Open weights,11000000000.0,,,3.0,,,False
+PLUG,Alibaba,2021-04-19,2021,Language,China,Industry,Hosted,27000000000.0,3.5997696e+22,108673.0,840.0,NVIDIA A100,,False
+ProtT5-XL-U50,"Technical University of Munich,Med AI Technology,Nvidia,Oak Ridge National Laboratory,Google,Seoul National University",2021-05-04,2021,Biology,Multinational,Industry+Academia,Open weights,3000000000.0,1.8704498688e+22,,,,,False
+ProtBERT-BFD,"Technical University of Munich,Nvidia,Seoul National University,Google,Oak Ridge National Laboratory,Med AI Technology",2021-05-04,2021,Biology,Multinational,Industry+Academia,Open weights,420000000.0,3.9e+22,45351.0,,Google TPU v3,,False
+ADM,OpenAI,2021-05-11,2021,Image generation,USA,Industry,Open weights,559000000.0,6.2e+21,11274.0,,NVIDIA V100,11766.0,False
+MedBERT,"Peng Cheng Laboratory,University of Texas at Houston",2021-05-20,2021,Medicine,Multinational,Academia,Unreleased,17000000.0,9.47e+18,62.0,168.0,NVIDIA Tesla V100 DGXS 32 GB,835.0,False
+CogView,"Tsinghua University,Alibaba DAMO Academy",2021-05-26,2021,Image generation,China,Industry+Academia,Open weights,4000000000.0,2.68e+22,60072.0,,NVIDIA Tesla V100 DGXS 16 GB,979.0,False
+Transformer local-attention (NesT-B),"Google Cloud,Google Research",2021-05-26,2021,Vision,USA,Industry,Open weights,90100000.0,2.40576e+19,,,,5734.0,False
+ByT5-XXL,"Google,Google Research",2021-05-28,2021,Language,USA,Industry,Open weights,12900000000.0,8.1e+22,92453.0,,Google TPU v3,688.0,False
+ViT-G/14,"Google Brain,Google Research",2021-06-08,2021,Vision,USA,Industry,Unreleased,1843000000.0,5.85e+22,3848.0,,Google TPU v3,1393.0,False
+CoAtNet,"Google,Google Research,Google Brain",2021-06-09,2021,Vision,USA,Industry,Unreleased,2440000000.0,4.27e+22,1887.0,,Google TPU v3,1589.0,False
+EMDR,"Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),McGill University,DeepMind",2021-06-09,2021,Language,Multinational,Industry+Academia,Open weights,440000000.0,1.91e+21,2773.0,355.0,NVIDIA A100,191.0,False
+DeBERTa,Microsoft,2021-06-10,2021,Language,USA,Industry,Open weights,1500000000.0,2.588e+22,6682.0,720.0,NVIDIA V100,3764.0,False
+ALIGN,Google Research,2021-06-11,2021,Multimodal,USA,Industry,Unreleased,820000000.0,2.598670000001e+22,32853.0,347.3,Google TPU v3,5463.0,False
+Denoising Diffusion Probabilistic Models (LSUN Bedroom),University of California (UC) Berkeley,2021-06-11,2021,Vision,USA,Academia,Open weights,256000000.0,7.840125000000001e+19,436.0,,Google TPU v3,30642.0,False
+StyleGAN3-R,"Nvidia,Aalto University",2021-06-21,2021,Image generation,Multinational,Industry+Academia,Open weights,1580000.0,2.42784e+21,,2248.0,NVIDIA V100,2031.0,False
+StyleGAN3-T,"Nvidia,Aalto University",2021-06-21,2021,Image generation,Multinational,Industry+Academia,Open weights,2230000.0,1.70208e+21,,1576.0,NVIDIA V100,2031.0,False
+EfficientNetV2-XL,"Google,Google Brain",2021-06-23,2021,Vision,USA,Industry,Open weights,208000000.0,9.56e+19,104.0,45.0,Google TPU v3,4324.0,False
+Fold2Seq,"IBM,Texas A&M",2021-06-24,2021,Biology,USA,Industry+Academia,Unreleased,12427904.0,1.4e+17,,,NVIDIA Tesla K80,56.0,False
+Adaptive Input Transformer + RD,"Microsoft Research Asia,Soochow University",2021-06-28,2021,Language,Multinational,Industry+Academia,Unreleased,247000000.00000003,8.58e+19,,79.4,NVIDIA V100,538.0,False
+ERNIE 3.0,Baidu,2021-07-05,2021,Language,China,Industry,Open weights,10000000000.0,2.25e+22,39104.0,,NVIDIA V100,590.0,False
+Codex,OpenAI,2021-07-07,2021,Language,USA,Industry,API,12000000000.0,7.344e+22,,,,9577.0,False
+HuBERT,Facebook AI Research,2021-07-27,2021,Speech,Multinational,Industry,Open weights,1000000000.0,5.54e+21,,,,4518.0,False
+GOAT,DeepMind,2021-07-27,2021,Games,UK,Industry,Unreleased,3472816.0,2.412e+22,84800.0,,Google TPU v3,228.0,False
+SEER,"Facebook AI Research,INRIA",2021-07-29,2021,Vision,Multinational,Industry+Academia,Open weights,1300000000.0,1.8e+22,34114.0,195.5,NVIDIA V100,301.0,False
+6-Act Tether,"Facebook AI Research,Georgia Institute of Technology",2021-08-03,2021,Robotics,Multinational,Industry+Academia,Open weights,5000000.0,,,,,140.0,False
+YOLOX-X,Megvii Inc,2021-08-06,2021,Vision,China,Industry,Open weights,99100000.0,6.34275e+20,,,NVIDIA V100,5755.0,False
+W2v-BERT,"Google Brain,Massachusetts Institute of Technology (MIT)",2021-08-07,2021,Speech,USA,Industry+Academia,Unreleased,1000000000.0,,,,,534.0,False
+Jurassic-1-Jumbo,AI21 Labs,2021-08-11,2021,Language,Israel,Industry,API,178000000000.0,3.7e+23,836700.0,,NVIDIA A100,55.0,True
+Zidong Taichu,"Chinese Academy of Sciences,Wuhan AI Computing Center",2021-08-11,2021,Multimodal,China,Other,Open weights,3200000000.0,8.016e+20,,,,,False
+DNABERT,Northeastern University,2021-08-15,2021,Biology,USA,Academia,Open weights,110000000.0,1.07e+20,,600.0,NVIDIA GeForce RTX 2080 Ti 11GB,958.0,False
+XLMR-XXL,Facebook AI Research,2021-08-17,2021,Language,Multinational,Industry,Open weights,10700000000.0,3.366e+22,,,,159.0,False
+FLAN 137B,Google Research,2021-09-03,2021,Language,USA,Industry,Unreleased,137000000000.0,2.047e+24,,,Google TPU v3,5011.0,True
+MEB,Microsoft,2021-09-04,2021,Search,USA,Industry,Hosted,135000000000.0,,,,,26.0,False
+PermuteFormer,Peking University,2021-09-06,2021,Language,China,Academia,Unreleased,149697024.0,2.775e+18,,,NVIDIA V100,23.0,False
+HyperCLOVA 204B,NAVER,2021-09-10,2021,Language,South Korea,Industry,Hosted,204000000000.0,2.0000000001e+23,441770.0,,NVIDIA A100,92.0,True
+PLATO-XL,Baidu,2021-09-20,2021,Language,China,Industry,Open weights,11000000000.0,9.9e+21,,,NVIDIA V100,69.0,False
+TrOCR,"Beihang University,Microsoft Research Asia",2021-09-21,2021,Vision,China,Industry+Academia,Open weights,558000000.0,,,,NVIDIA V100,616.0,False
+Turing ULRv5,Microsoft,2021-09-28,2021,Language,USA,Industry,Hosted,2200000000.0,2.8983951e+22,,336.0,NVIDIA A100,,False
+AlphaFold-Multimer,"Google DeepMind,DeepMind",2021-10-04,2021,Biology,Multinational,Industry,Open weights,,4.35e+21,7966.0,384.0,Google TPU v3,2694.0,False
+Megatron-Turing NLG 530B,"Microsoft,Nvidia",2021-10-11,2021,Language,USA,Industry,Unreleased,530000000000.0,8.586e+23,3848506.0,770.0,NVIDIA A100 SXM4 80 GB,847.0,True
+Yuan 1.0,Inspur,2021-10-12,2021,Language,China,Industry,API,245730000000.0,3.5380000000001e+23,591665.0,,,69.0,True
+base LM+GNN+kNN,"Shannon.AI,Nanjing University,Nanyang Technological University,Zhejiang University (ZJU)",2021-10-17,2021,Language,Multinational,Industry+Academia,Open weights,274000000.0,5.2587456e+19,,,,46.0,False
+Eve,"Harvard Medical School,University of Oxford",2021-10-27,2021,Biology,Multinational,Academia,Unreleased,15010300.0,,,,,631.0,False
+EfficientZero,"Tsinghua University,University of California (UC) Berkeley,Shanghai Qi Zhi institute",2021-10-30,2021,Games,Multinational,Academia,Unreleased,,,,,,324.0,False
+S4,Stanford University,2021-10-31,2021,Language,USA,Academia,Open weights,249000000.00000003,7.8328627e+19,,,NVIDIA A100,3576.0,False
+Projected GAN,Heidelberg University,2021-11-01,2021,Image generation,Germany,Academia,Open weights,,1.05e+19,,,NVIDIA V100,280.0,False
+CodeT5-base,"Salesforce,Nanyang Technological University",2021-11-01,2021,Language,Multinational,Industry+Academia,Open weights,220000000.0,1.56e+21,3115.0,288.0,NVIDIA A100,1964.0,False
+Masked Autoencoders ViT-H,Facebook AI Research,2021-11-11,2021,Vision,Multinational,Industry,Open weights,632000000.0,4.6e+20,,69.0,,11449.0,False
+ViT-G/14 (LiT),Google Research,2021-11-15,2021,Vision,USA,Industry,Unreleased,3005000000.0,,,,Google TPU v3,723.0,False
+AliceMind-MMU,Alibaba,2021-11-17,2021,,China,Industry,Unreleased,,,,,NVIDIA A100,,False
+Swin Transformer V2 (SwinV2-G),Microsoft Research Asia,2021-11-18,2021,Vision,China,Industry,Open weights,3000000000.0,1.1e+21,2327.0,,NVIDIA A100 SXM4 40 GB,2736.0,False
+BASIC-L,Google,2021-11-19,2021,Vision,USA,Industry,Unreleased,3070000000.0,4.12e+22,1685.0,,Google TPU v4,241.0,False
+Florence,Microsoft,2021-11-22,2021,Vision,USA,Industry,Unreleased,893000000.0,4.831e+22,106951.0,240.0,NVIDIA A100 SXM4 40 GB,1122.0,False
+NÜWA,"Microsoft Research,Peking University",2021-11-24,2021,Multimodal,Multinational,Industry+Academia,Unreleased,870000000.0,7.24598784e+21,,,NVIDIA A100,340.0,False
+T-NLRv5 XXL,Microsoft,2021-12-03,2021,Language,USA,Industry,Unreleased,5400000000.0,,,,,,False
+Student of Games,DeepMind,2021-12-06,2021,Games,UK,Industry,Unreleased,,3.6679273004682866e+22,,,,32.0,False
+Gopher (280B),DeepMind,2021-12-08,2021,Language,UK,Industry,Unreleased,280000000000.0,6.31e+23,640617.0,920.0,Google TPU v3,1605.0,True
+GLaM,Google,2021-12-13,2021,Language,USA,Industry,Unreleased,1200000000000.0,3.6363112434e+23,541437.0,1366.0,Google TPU v4,1198.0,False
+LongT5,Google Research,2021-12-15,2021,Language,USA,Industry,Open weights,3000000000.0,,,,Google TPU v3,400.0,False
+Contriever,"Meta AI,University College London (UCL),PSL University,Université Grenoble Alpes",2021-12-16,2021,Language,Multinational,Industry+Academia,Open weights,110000000.0,1.57e+20,,,,1477.0,False
+XGLM-7.5B,"Meta AI,Facebook AI Research",2021-12-20,2021,Language,Multinational,Industry,Open weights,7500000000.0,2.25e+22,104152.0,504.0,NVIDIA A100,381.0,False
+LDM-1.45B,"Heidelberg University,Runway",2021-12-20,2021,Image generation,Multinational,Industry+Academia,Open weights,1450000000.0,,,,NVIDIA A100,24523.0,False
+ERNIE 3.0 Titan,"Baidu,Peng Cheng Laboratory",2021-12-23,2021,Language,China,Industry+Academia,Hosted,260000000000.0,1.0421e+24,,,NVIDIA Tesla V100 DGXS 32 GB,87.0,True
+ERNIE-ViLG,Baidu,2021-12-31,2021,Multimodal,China,Industry,Unreleased,10000000000.0,,,,,70.0,False
+Detic,"Meta AI,University of Texas at Austin",2022-01-07,2022,Vision,USA,Industry+Academia,Open weights,88000000.0,2.34399744e+19,191.0,24.0,NVIDIA V100,841.0,False
+data2vec (language),Meta AI,2022-01-20,2022,Language,USA,Industry,Open weights,705134592.0,,,,,1021.0,False
+data2vec (speech),Meta AI,2022-01-20,2022,Speech,USA,Industry,Open weights,705134592.0,,,,,1021.0,False
+data2vec (vision),Meta AI,2022-01-20,2022,Vision,USA,Industry,Open weights,705134592.0,,,,,1021.0,False
+AbLang (heavy sequences),University of Oxford,2022-01-22,2022,Biology,UK,Academia,Open weights,355000000.0,,,,,176.0,False
+OntoProtein,Zhejiang University (ZJU),2022-01-23,2022,Biology,China,Academia,Open weights,420000000.0,,,,,,False
+InstructGPT 1.3B,OpenAI,2022-01-27,2022,Language,USA,Industry,API,1300000000.0,,,,,20786.0,False
+InstructGPT 6B,OpenAI,2022-01-27,2022,Language,USA,Industry,API,6000000000.0,,,,,20786.0,False
+InstructGPT 175B,OpenAI,2022-01-27,2022,Language,USA,Industry,API,175000000000.0,3.19181e+23,,,,20786.0,False
+AlphaCode,DeepMind,2022-02-02,2022,Language,UK,Industry,Unreleased,41100000000.0,2.38010000000001e+23,,147.2,Google TPU v4,2162.0,False
+RETRO-7B,DeepMind,2022-02-07,2022,Language,UK,Industry,Unreleased,7500000000.0,1.68e+22,,,,1665.0,False
+MaskGIT (ImageNet),Google Research,2022-02-08,2022,Image generation,USA,Industry,,227000000.0,,,,,,False
+GPT-NeoX-20B,EleutherAI,2022-02-09,2022,Language,USA,Research collective,Open weights,20000000000.0,9.31627008e+22,184273.0,2160.0,NVIDIA A100 SXM4 40 GB,998.0,False
+ProteinBERT,"Hebrew University of Jerusalem,Ben-Gurion University of the Negev,Deep Trading",2022-02-10,2022,Biology,Multinational,Industry+Academia,Open weights,16000000.0,6.5e+19,,672.0,NVIDIA Quadro RTX 5000,775.0,False
+LaMDA,Google,2022-02-10,2022,Language,USA,Industry,Unreleased,137000000000.0,3.55e+23,229950.0,1385.0,Google TPU v3,1863.0,False
+Midjourney V1,Midjourney,2022-02-15,2022,Image generation,USA,Industry,Hosted,,,,,,,False
+ST-MoE,"Google,Google Brain,Google Research",2022-02-17,2022,Language,USA,Industry,Unreleased,269000000000.0,2.9e+23,,,,375.0,False
+FourCastNet,"Nvidia,NERSC, Lawrence Berkeley National Laboratory,University of Michigan,Rice University,California Institute of Technology,Purdue University",2022-02-22,2022,Earth science,USA,Industry+Academia,Unreleased,,3.4504704e+20,,16.0,NVIDIA A100,,False
+PolyCoder,Carnegie Mellon University (CMU),2022-02-26,2022,Language,USA,Academia,Open weights,2700000000.0,1.1e+21,,1000.0,NVIDIA Quadro RTX 8000,860.0,False
+DeepNet,Microsoft Research,2022-03-01,2022,Language,USA,Industry,Unreleased,3200000000.0,,,,,244.0,False
+Statement Curriculum Learning,OpenAI,2022-03-02,2022,Language,USA,Industry,API,774000000.0,1.7901648e+22,,,NVIDIA A100,161.0,False
+MegaSyn,Collaborations Pharmaceuticals,2022-03-07,2022,Medicine,USA,Industry,Hosted,,,,,,148.0,False
+ViT-G (model soup),"University of Washington,Columbia University,Google,Meta AI,Tel Aviv University",2022-03-10,2022,Vision,Multinational,Industry+Academia,Open weights,1843000000.0,3.4e+21,,,,1499.0,False
+GPT-3.5 (davinci-002),OpenAI,2022-03-15,2022,Language,USA,Industry,API,,2.578e+24,4897552.0,,NVIDIA A100 SXM4 40 GB,,True
+"Segatron-XL large, M=384 + HCP","Microsoft Research,University of Waterloo",2022-03-21,2022,Language,Multinational,Industry+Academia,Unreleased,256999999.99999997,2.65e+19,,,,17.0,False
+Make-A-Scene,Meta AI,2022-03-24,2022,Image generation,USA,Industry,Unreleased,4000000000.0,6.4172851e+21,,,,,False
+Chinchilla,DeepMind,2022-03-29,2022,Language,UK,Industry,Unreleased,70000000000.0,5.76e+23,,,Google TPU v4,3188.0,False
+PaLM (540B),Google Research,2022-04-04,2022,Language,USA,Industry,Unreleased,540350000000.0,2.5272e+24,3060365.0,1536.0,Google TPU v4,7999.0,True
+DALL·E 2,OpenAI,2022-04-06,2022,Image generation,USA,Industry,API,3500000000.0,3.3695784e+23,,,,8200.0,False
+BERT-RBP,Waseda University,2022-04-07,2022,Biology,Japan,Academia,Open weights,110000000.0,1.4e+20,,,,68.0,False
+Stable Diffusion (LDM-KL-8-G),"Runway,Ludwig Maximilian University of Munich,Heidelberg University",2022-04-13,2022,Image generation,Multinational,Industry+Academia,Open weights,1450000000.0,5.0000000000000004e+22,111248.0,585.9375,NVIDIA A100,24523.0,False
+Sparse all-MLP,Meta AI,2022-04-14,2022,Language,USA,Industry,Unreleased,9410000000.0,5.32224e+20,,112.0,NVIDIA V100,16.0,False
+XMC-GAN,Google Research,2022-04-14,2022,Image generation,USA,Industry,Unreleased,,,,,,,False
+Flamingo,DeepMind,2022-04-29,2022,Multimodal,UK,Industry,Unreleased,80000000000.0,2.18972000000001e+23,183423.0,360.0,Google TPU v4,5793.0,False
+OPT-175B,Meta AI,2022-05-02,2022,Language,USA,Industry,Open weights,175000000000.0,4.3e+23,733635.0,793.5,NVIDIA A100 SXM4 80 GB,4716.0,False
+DeBERTaV3large + KEAR,Microsoft,2022-05-04,2022,Language,USA,Industry,Unreleased,418000000.0,,,,,63.0,False
+UL2,"Google Research,Google Brain",2022-05-10,2022,Language,USA,Industry,Open weights,20000000000.0,1.2e+23,126786.0,744.0,Google TPU v4,387.0,False
+Gato,DeepMind,2022-05-12,2022,Multimodal,UK,Industry,Unreleased,1180000000.0,4.02e+21,3523.0,96.0,Google TPU v3,1064.0,False
+SimCSE,"Princeton University,Tsinghua University",2022-05-18,2022,Language,Multinational,Academia,Open weights,,,,,,4419.0,False
+Imagen,Google Brain,2022-05-23,2022,Image generation,USA,Industry,API,7762000000.0,1.46e+22,7916.0,96.0,Google TPU v4,8259.0,False
+GPT-2 Medium (FlashAttention),"Stanford University,University at Buffalo",2022-05-27,2022,Language,USA,Academia,Open weights,355000000.0,8.9280922e+20,,165.6,NVIDIA A100 SXM4 40 GB,4295.0,False
+Tranception,"University of Oxford,Harvard Medical School,Cohere",2022-05-27,2022,Biology,Multinational,Industry+Academia,Open weights,700000000.0,7.24e+21,15247.0,336.0,NVIDIA A100,243.0,False
+CogVideo,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",2022-05-29,2022,Video,China,Academia,Open weights,9400000000.0,,,,,1058.0,False
+Diffusion-GAN,"UT Austin,Microsoft",2022-06-05,2022,Image generation,USA,Industry+Academia,Open weights,,,,,NVIDIA V100,327.0,False
+DITTO,"Tsinghua University,Apple,Westlake University,Chinese University of Hong Kong (CUHK)",2022-06-06,2022,Language,Multinational,Industry+Academia,Unreleased,750000000.0,3.31776e+18,,,NVIDIA V100,109.0,False
+MetaLM,Microsoft Research,2022-06-13,2022,Multimodal,USA,Industry,Unreleased,,,,,,110.0,False
+CoCa,Google Research,2022-06-14,2022,Vision,USA,Industry,Unreleased,2100000000.0,7.3e+22,78043.0,120.0,Google TPU v4,1719.0,False
+Parti,Google Research,2022-06-22,2022,Image generation,USA,Industry,Unreleased,20000000000.0,5.09607936e+23,427179.0,,Google TPU v4,1476.0,False
+ProGen2-xlarge,"Salesforce Research,Columbia University,Johns Hopkins University",2022-06-27,2022,Biology,USA,Industry+Academia,Open weights,6400000000.0,1.35e+22,11850.0,,Google TPU v3,507.0,False
+Minerva (540B),Google,2022-06-29,2022,Language,USA,Industry,Unreleased,540350000000.0,2.7415e+24,,696.0,Google TPU v4,1673.0,True
+CodeT5-large,Salesforce,2022-07-05,2022,Language,USA,Industry,Open weights,770000000.0,2.72e+21,4478.0,504.0,NVIDIA A100,465.0,False
+NLLB,Meta AI,2022-07-06,2022,Language,USA,Industry,Open weights,54500000000.0,1.751113728e+22,50667.0,,NVIDIA A100 SXM4 80 GB,1569.0,False
+BLOOM-176B,"Hugging Face,BigScience",2022-07-11,2022,Language,Multinational,Other,Open weights,176247271424.0,3.65664e+23,995819.0,2808.0,NVIDIA A100 SXM4 80 GB,2917.0,False
+ESM2-15B,"Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",2022-07-21,2022,Biology,USA,Industry+Academia,Open weights,15000000000.0,7.35000000001e+22,163468.0,1440.0,NVIDIA V100,636.0,False
+OmegaPLM,"Massachusetts Institute of Technology (MIT),Westlake University",2022-07-22,2022,Biology,Multinational,Academia,Unreleased,670000000.0,1.03514112e+22,52400.0,,NVIDIA A100 SXM4 80 GB,445.0,False
+AlexaTM 20B,Amazon,2022-08-02,2022,Language,USA,Industry,API,19750000000.0,2.04374016e+23,267943.0,2880.0,NVIDIA A100,90.0,False
+GLM-130B,Tsinghua University,2022-08-04,2022,Language,China,Academia,Open weights,130000000000.0,3.5490054945e+23,820297.0,1440.0,NVIDIA A100 SXM4 40 GB,1264.0,False
+BlenderBot 3,"McGill University,Meta AI,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2022-08-10,2022,Language,Multinational,Industry+Academia,Open weights,175000000000.0,4.3e+23,,,NVIDIA A100 SXM4 40 GB,290.0,False
+BEIT-3,Microsoft,2022-08-22,2022,Multimodal,USA,Industry,Open weights,1900000000.0,7e+19,,,,721.0,False
+PaLI,Google,2022-09-14,2022,Multimodal,USA,Industry,Unreleased,16900000000.0,1.69e+23,50878.0,240.0,Google TPU v4,983.0,False
+SauTech,"Saudi Data and Artificial Intelligence Authority,Saudi Company for Artificial Intelligence",2022-09-14,2022,Speech,Saudi Arabia,Other,Hosted,,,,720.0,NVIDIA A100,,False
+Whisper,OpenAI,2022-09-21,2022,Speech,USA,Industry,Open weights,1550000000.0,4.2072663e+21,,,,7066.0,False
+Make-A-Video,Meta AI,2022-09-29,2022,Video,USA,Industry,Hosted,,,,,,2005.0,False
+DiffDock,Massachusetts Institute of Technology (MIT),2022-10-04,2022,Biology,USA,Academia,Open weights,20240000.0,7.2e+19,,432.0,NVIDIA RTX A6000,731.0,False
+AlphaTensor,DeepMind,2022-10-05,2022,Other,UK,Industry,Unreleased,,7.1414784e+20,,168.0,Google TPU v3,,False
+Phenaki,"University College London (UCL),University of Michigan,Google Brain",2022-10-05,2022,Video,Multinational,Industry+Academia,Unreleased,1800000000.0,,,,,545.0,False
+Diplodocus,"Meta AI,Massachusetts Institute of Technology (MIT)",2022-10-11,2022,Games,USA,Industry+Academia,Open weights,,,,,,65.0,False
+GenSLM,"University of Chicago,Nvidia,Harvard University,Cerebras Systems,Technical University of Munich,California Institute of Technology",2022-10-11,2022,Biology,Multinational,Industry+Academia,Open weights,25000000000.0,1.42e+21,,,,114.0,False
+Flan-PaLM 540B,Google,2022-10-20,2022,Language,USA,Industry,Unreleased,540000000000.0,2.540000000001e+24,,37.0,Google TPU v4,4129.0,True
+LMSI-Palm,"Google,University of Illinois Urbana-Champaign (UIUC)",2022-10-20,2022,Language,USA,Industry+Academia,Unreleased,540000000000.0,,,,,851.0,False
+U-PaLM (540B),Google,2022-10-20,2022,Language,USA,Industry,Unreleased,540000000000.0,2.53e+24,,120.0,Google TPU v4,76.0,True
+EnCodec,Meta AI,2022-10-24,2022,Audio,USA,Industry,Open weights,,,,,NVIDIA A100,1151.0,False
+eDiff-I,Nvidia,2022-11-02,2022,Image generation,USA,Industry,Unreleased,9100000000.0,5.46e+19,,,NVIDIA A100,1046.0,False
+Mogrifier RLSTM (WT2),DeepMind,2022-11-03,2022,Language,UK,Industry,Unreleased,35000000.0,1.4e+17,,,,0.0,False
+mT0-13B,"Hugging Face,BigScience",2022-11-03,2022,Language,Multinational,Other,Open weights,13000000000.0,,,,,242.0,False
+InternImage,"Shanghai AI Lab,Tsinghua University,Nanjing University,SenseTime,Chinese University of Hong Kong (CUHK)",2022-11-10,2022,Vision,Multinational,Industry+Academia,Open weights,1080000000.0,2.408e+21,,,,1087.0,False
+AltCLIP_M9,Beijing Academy of Artificial Intelligence / BAAI,2022-11-12,2022,Multimodal,China,Academia,Open weights,,,,,,113.0,False
+EVA-01,"Beijing Academy of Artificial Intelligence / BAAI,Huazhong University of Science and Technology,Zhejiang University (ZJU),Beijing Institute of Technology",2022-11-14,2022,Vision,China,Academia,Open weights,1011000000.0,1.501e+22,29374.0,348.0,NVIDIA A100 SXM4 40 GB,982.0,False
+Galactica,Meta AI,2022-11-16,2022,Language,USA,Industry,Open weights,120000000000.0,3.24e+23,591077.0,,NVIDIA A100 SXM4 80 GB,1017.0,False
+Fusion in Encoder,Samsung,2022-11-18,2022,Language,South Korea,Industry,Unreleased,330000000.0,1.3e+20,233.0,48.0,NVIDIA A100 SXM4 80 GB,12.0,False
+AR-LDM,"Alibaba,University of Waterloo,Vector Institute",2022-11-20,2022,Image generation,Multinational,Industry+Academia,Unreleased,1500000000.0,5.1e+20,746.0,194.0,NVIDIA A100,86.0,False
+CICERO,Meta AI,2022-11-22,2022,Games,USA,Industry,Open weights,,,,,,459.0,False
+ALM 1.0,Beijing Academy of Artificial Intelligence / BAAI,2022-11-28,2022,Language,China,Academia,Hosted,335000000.0,,,,,,False
+Discriminator Guidance,"Korea Advanced Institute of Science and Technology (KAIST),NAVER",2022-11-28,2022,Image generation,South Korea,Industry+Academia,Open weights,,2.1570000001e+20,338.0,481.0,NVIDIA A100 PCIe,110.0,False
+DiT-XL/2 + Discriminator Guidance,"Korea Advanced Institute of Science and Technology (KAIST),NAVER",2022-11-28,2022,Image generation,South Korea,Industry+Academia,Unreleased,,,,,NVIDIA A100,110.0,False
+DeepNash,DeepMind,2022-12-01,2022,Games,UK,Industry,Unreleased,,,,,,245.0,False
+Vega v2,"Wuhan University,JD Explore Academy,Shanghai AI Lab,Nanyang Technological University,Washington University in St Louis,Chongqing University of Posts and Telecommunications,University of Sydney",2022-12-04,2022,Language,Multinational,Academia,Unreleased,6000000000.0,7.76e+22,,720.0,NVIDIA A100,42.0,False
+TranceptEve,"University of Oxford,Harvard Medical School",2022-12-10,2022,Biology,Multinational,Academia,Unreleased,,,,,,,False
+RT-1,Google,2022-12-13,2022,Robotics,USA,Industry,Open weights,35000000.0,,,,,2174.0,False
+CaLM,University of Oxford,2022-12-19,2022,Biology,UK,Academia,Unreleased,86000000.0,2.9e+19,,960.0,NVIDIA Quadro RTX 4000,34.0,False
+Hybrid H3-2.7B,"Stanford University,University at Buffalo",2022-12-28,2022,Language,USA,Academia,Open weights,2700000000.0,6.48e+21,,,NVIDIA A100 SXM4 80 GB,636.0,False
+VALL-E,Microsoft,2023-01-05,2023,Audio,USA,Industry,Unreleased,353000000.0,1.01e+19,11.0,,NVIDIA V100,1180.0,False
+DreamerV3,"DeepMind,University of Toronto",2023-01-10,2023,Games,Multinational,Industry+Academia,Unreleased,200000000.0,2.2032e+20,,6528.0,NVIDIA V100,1073.0,False
+Nucleotide Transformer,"Nvidia,Technical University of Munich,InstaDeep",2023-01-15,2023,Biology,Multinational,Industry+Academia,Open weights,2500000000.0,8.08e+21,51065.0,672.0,NVIDIA A100,22.0,False
+Ankh_large,"Technical University of Munich,Columbia University",2023-01-16,2023,Biology,Multinational,Academia,Open weights,1900000000.0,6.5e+21,4802.0,,Google TPU v4,159.0,False
+MusicLM,Google,2023-01-26,2023,Audio,USA,Industry,Unreleased,860000000.0,,,,,671.0,False
+DDPM-IP (CelebA),Utrecht University,2023-01-27,2023,Image generation,Netherlands,Academia,Open weights,295000000.0,3.5e+20,390.0,120.0,NVIDIA V100,102.0,False
+BLIP-2 (Q-Former),Salesforce Research,2023-01-30,2023,Multimodal,USA,Industry,Open weights,1480000000.0,1.20000000001e+21,1961.0,200.0,NVIDIA A100 SXM4 40 GB,8019.0,False
+Gen-1,Runway,2023-02-06,2023,Video,USA,Industry,API,,,,,,734.0,False
+ProteinDT,"University of California (UC) Berkeley,California Institute of Technology,University of Toronto,University of Wisconsin Madison,Texas A&M,Nvidia,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2023-02-09,2023,Biology,Multinational,Industry+Academia,Open weights,,,,,,,False
+ViT-22B,Google,2023-02-10,2023,Vision,USA,Industry,Unreleased,21743000000.0,1.93248e+23,285556.0,347.4,Google TPU v4,862.0,False
+BASIC-L + Lion,"Google,University of California Los Angeles (UCLA)",2023-02-13,2023,Vision,USA,Industry+Academia,Unreleased,3070000000.0,,,,,626.0,False
+LLaMA-65B,Meta AI,2023-02-24,2023,Language,USA,Industry,Open weights,65200000000.0,5.5e+23,578026.0,500.0,NVIDIA A100,19926.0,False
+DiT-XL/2,"New York University (NYU),University of California (UC) Berkeley",2023-03-02,2023,Image generation,USA,Academia,Open weights,675000000.0,6e+20,111048.0,,Google TPU v3,5753.0,False
+AudioGen,"Meta AI,Hebrew University of Jerusalem",2023-03-05,2023,Audio,Multinational,Industry+Academia,Open weights,1000000000.0,9.5e+21,9430.0,168.0,NVIDIA A100,436.0,False
+PaLM-E,"Google,TU Berlin",2023-03-06,2023,Multimodal,Multinational,Industry+Academia,Unreleased,562000000000.0,,,,,2645.0,False
+Claude,Anthropic,2023-03-14,2023,Language,USA,Industry,API,,,,,,,False
+Falcon-40B,Technology Innovation Institute,2023-03-15,2023,Language,United Arab Emirates,Government,Open weights,40000000000.0,2.4e+23,319783.0,1440.0,NVIDIA A100,0.0,False
+GPT-4 (Mar 2023),OpenAI,2023-03-15,2023,Multimodal,USA,Industry,API,1800000000000.0,2.1e+25,37334305.0,2280.0,NVIDIA A100 SXM4 40 GB,24490.0,True
+LEP-AD,"King Abdullah University of Science and Technology (KAUST),Karolinska Institute",2023-03-15,2023,Biology,Multinational,Academia,Unreleased,3007381000.0,,,,,1.0,False
+PanGu-Σ,Huawei Noah's Ark Lab,2023-03-20,2023,Language,China,Industry,Unreleased,1085000000000.0,4.67e+23,,2400.0,Huawei Ascend 910,78.0,False
+Gen-2,Runway,2023-03-20,2023,Video,USA,Industry,API,,,,,,,False
+Firefly,Adobe,2023-03-21,2023,Image generation,USA,Industry,Hosted,,,,,,,False
+SigLIP 400M,Google DeepMind,2023-03-27,2023,Vision,USA,Industry,Open weights,400000000.0,4.9467301e+21,,120.0,Google TPU v4,,False
+VideoMAE V2,"Nanjing University,Shenzhen Institute of Advanced Technology,Shanghai AI Lab",2023-03-29,2023,Video,China,Academia,Open weights,1000000000.0,9.7e+21,18340.0,336.0,NVIDIA A100 SXM4 80 GB,664.0,False
+BloombergGPT,"Bloomberg,Johns Hopkins University",2023-03-30,2023,Language,USA,Industry+Academia,Unreleased,50558868480.0,2.36e+23,369586.0,1270.0,NVIDIA A100,1299.0,False
+Segment Anything Model,Meta AI,2023-04-05,2023,Vision,USA,Industry,Open weights,636000000.0,7.8e+21,15888.0,68.0,NVIDIA A100,13486.0,False
+Incoder-6.7B,"Facebook AI Research,University of Washington,University of California (UC) Berkeley,Carnegie Mellon University (CMU),Toyota Technological Institute at Chicago",2023-04-09,2023,Language,Multinational,Industry+Academia,Open weights,6700000000.0,3.00001e+21,3129.0,576.0,NVIDIA V100,864.0,False
+DINOv2,"Facebook AI Research,INRIA",2023-04-14,2023,Vision,Multinational,Industry+Academia,Open weights,1140000000.0,7.41851136e+21,10204.0,,NVIDIA A100 SXM4 40 GB,8133.0,False
+LLaVA,"University of Wisconsin Madison,Microsoft Research,Columbia University",2023-04-17,2023,Multimodal,USA,Industry+Academia,Open weights,13000000000.0,7.8049e+22,42.0,10.0,NVIDIA A100,9391.0,False
+Agile Soccer Robot,Google DeepMind,2023-04-26,2023,Robotics,USA,Industry,Unreleased,,,,240.0,,262.0,False
+ImageBind,Meta AI,2023-05-09,2023,Multimodal,USA,Industry,Open weights,932000000.0,,,,NVIDIA V100,1515.0,False
+StarCoder,"Hugging Face,ServiceNow,Northeastern University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Carnegie Mellon University (CMU),Johns Hopkins University,Leipzig University,ScaDS.AI,Queen Mary University of London,Roblox,Sea AI Lab,Technion - Israel Institute of Technology,Monash University,CSIRO,Data61,McGill University,Saama,University of British Columbia (UBC),Massachusetts Institute of Technology (MIT),Technical University of Munich,IBM,University of Vermont,UnfoldML,SAP,University of Notre Dame,Columbia University,New York University (NYU),University of Allahabad,Discover Dollar,Toloka,Telefonica,Stanford University,Weizmann Institute of Science,Alan Turing Institute,Wellesley College,EleutherAI,Forschungszentrum Julich",2023-05-09,2023,Language,Multinational,Industry+Academia,Open weights,15500000000.0,8.46e+22,212218.0,625.5,NVIDIA A100 SXM4 80 GB,1181.0,False
+PaLM 2,Google,2023-05-10,2023,Language,USA,Industry,API,340000000000.0,7.34e+24,5014267.0,,Google TPU v4,1734.0,True
+InstructBLIP,"Salesforce Research,Hong Kong University of Science and Technology (HKUST),Nanyang Technological University",2023-05-11,2023,Multimodal,Multinational,Industry+Academia,Open weights,13000000000.0,1.94e+20,,36.0,NVIDIA A100 SXM4 40 GB,3418.0,False
+Med-PaLM 2,"Google Research,DeepMind",2023-05-16,2023,Medicine,Multinational,Industry,Unreleased,340000000000.0,,,,,,False
+CoEdiT-xxl,"University of Minnesota,Grammarly",2023-05-17,2023,Language,USA,Industry+Academia,Open weights,11000000000.0,,,,NVIDIA A100,79.0,False
+ONE-PEACE,"Alibaba,Huazhong University of Science and Technology",2023-05-18,2023,Multimodal,China,Industry+Academia,Open weights,4000000000.0,1.8e+20,,,,160.0,False
+CodeT5+,Salesforce,2023-05-20,2023,Language,USA,Industry,Open weights,16000000000.0,,,,NVIDIA A100,699.0,False
+Goat-7B,National University of Singapore,2023-05-23,2023,Language,Singapore,Academia,Open weights,7000000000.0,,,,NVIDIA A10 PCIe,107.0,False
+PaLI-X,Google Research,2023-05-29,2023,Multimodal,USA,Industry,Unreleased,55000000000.0,5.6e+23,,,,282.0,False
+DPO on Pythia-2.8B,"Stanford University,CZ Biohub Network",2023-05-29,2023,Language,USA,Academia,Unreleased,2800000000.0,,,,,,False
+LTM-1,Magic,2023-06-06,2023,Language,USA,Industry,Unreleased,,,,,,,False
+MusicGen,Meta AI,2023-06-08,2023,Audio,USA,Industry,Open weights,3359000000.0,,,,,665.0,False
+GPT-3.5 Turbo,OpenAI,2023-06-13,2023,Language,USA,Industry,API,,,,,,,False
+GPT-4 (Jun 2023),OpenAI,2023-06-13,2023,Multimodal,USA,Industry,API,1800000000000.0,2.1e+25,,2280.0,NVIDIA A100 SXM4 40 GB,24490.0,True
+ERNIE 3.5,Baidu,2023-06-27,2023,Language,China,Industry,Hosted,,,,,,,False
+HyenaDNA,"Stanford University,Harvard University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal",2023-06-27,2023,Biology,Multinational,Academia,Open weights,6600000.0,1.811e+21,5000.0,672.0,NVIDIA A100,477.0,False
+Stable Diffusion XL (SDXL),Stability AI,2023-07-04,2023,Image generation,UK,Industry,Open weights,3400000000.0,,,,,4666.0,False
+Pangu-Weather,Huawei,2023-07-05,2023,Earth science,China,Industry,Open weights,256000000.0,3.98e+22,51279.0,1536.0,NVIDIA V100,197.0,False
+InternLM,"Shanghai AI Lab,SenseTime",2023-07-06,2023,Language,Multinational,Industry+Academia,Unreleased,104000000000.0,9.984e+23,1505257.0,,NVIDIA A100 SXM4 80 GB,,False
+xTrimoPGLM -100B,"Tsinghua University,BioMap Research",2023-07-06,2023,Biology,China,Industry+Academia,Unreleased,100000000000.0,6.2e+23,1823415.0,3912.0,NVIDIA A100 SXM4 40 GB,135.0,False
+Claude 2,Anthropic,2023-07-11,2023,Language,USA,Industry,API,,3.866e+24,4902644.0,,,,True
+GPT3-2.7B (FlashAttention-2),"Stanford University,Princeton University",2023-07-18,2023,Language,USA,Academia,Unreleased,2700000000.0,,,,NVIDIA A100 SXM4 80 GB,2682.0,False
+Llama 2-7B,Meta AI,2023-07-18,2023,Language,USA,Industry,Open weights,7000000000.0,8.4e+22,114259.0,,NVIDIA A100 SXM4 80 GB,16911.0,False
+Llama 2-70B,Meta AI,2023-07-18,2023,Language,USA,Industry,Open weights,70000000000.0,8.1e+23,1102561.0,1728.0,NVIDIA A100 SXM4 80 GB,16911.0,False
+AudioLM,Google Research,2023-07-26,2023,Audio,USA,Industry,Unreleased,1500000000.0,3.9e+18,,,Google TPU v4,917.0,False
+RT-2,Google DeepMind,2023-07-28,2023,Robotics,USA,Industry,Unreleased,55000000000.0,,,,,3009.0,False
+GGNN,"Westlake University,Tsinghua University,Toyota Technological Institute at Chicago",2023-08-05,2023,Biology,Multinational,Academia,Unreleased,,7.56e+21,,,NVIDIA A100 SXM4 80 GB,43.0,False
+Qwen-VL,Alibaba,2023-08-24,2023,Multimodal,China,Industry,Open weights,9600000000.0,,,,,1998.0,False
+PeptideBERT,Carnegie Mellon University (CMU),2023-08-28,2023,Biology,USA,Academia,Open weights,,4.9e+16,,4.067,NVIDIA GeForce GTX 1080 Ti,,False
+Jais,"Cerebras Systems,Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Inception G42",2023-08-29,2023,Language,Multinational,Industry+Academia,Open weights,13000000000.0,4.8946763e+22,,600.0,Cerebras CS-2,74.0,False
+Swift,Intel Labs,2023-08-30,2023,Robotics,USA,Industry,Unreleased,56804.0,5.337e+16,,0.833,NVIDIA GeForce RTX 3090,101.0,False
+Falcon-180B,Technology Innovation Institute,2023-09-06,2023,Language,United Arab Emirates,Government,Open weights,180000000000.0,3.76e+24,10743501.0,4320.0,NVIDIA A100 SXM4 40 GB,691.0,True
+Robot Parkour,"Shanghai Qi Zhi institute,Stanford University,Carnegie Mellon University (CMU),Tsinghua University",2023-09-12,2023,Robotics,Multinational,Academia,Unreleased,500000.0,,,,NVIDIA GeForce RTX 3090,274.0,False
+AlphaMissense,Google DeepMind,2023-09-22,2023,Biology,USA,Industry,Unreleased,93000000.0,,,,,1226.0,False
+GPT-4V,OpenAI,2023-09-25,2023,Multimodal,USA,Industry,API,,,,,,,False
+Show-1,National University of Singapore,2023-09-27,2023,Video,Singapore,Academia,Open weights,,,,,NVIDIA A100,,False
+Amazon Titan,Amazon,2023-09-28,2023,Language,USA,Industry,API,200000000000.0,4.8e+24,7933465.0,1152.0,NVIDIA A100,,True
+GPT-3.5 Turbo Instruct,OpenAI,2023-09-28,2023,Language,USA,Industry,API,,,,,,,False
+CTM (CIFAR-10),"Stanford University,Sony",2023-10-01,2023,Image generation,Multinational,Industry+Academia,Open weights,,,,,NVIDIA V100,387.0,False
+FinGPT-13B,"University of California Los Angeles (UCLA),Columbia University,New York University (NYU)",2023-10-07,2023,Language,USA,Academia,Open weights,13000000000.0,1.6e+23,,17.25,NVIDIA GeForce RTX 3090,113.0,False
+RoseTTAFold All-Atom (RFAA),"University of Washington,Seoul National University,University of Sheffield",2023-10-09,2023,Biology,Multinational,Academia,Open weights,,2.14e+20,,,NVIDIA RTX A6000,,False
+Ferret (13B),"Columbia University,Apple",2023-10-11,2023,Multimodal,USA,Industry+Academia,Open weights,13000000000.0,,,120.0,NVIDIA A100,524.0,False
+RT-2-X,Google DeepMind,2023-10-13,2023,Robotics,USA,Industry,Unreleased,55000000000.0,,,,,951.0,False
+PaLI-3,"Google DeepMind,Google Research,Google Cloud",2023-10-17,2023,Multimodal,USA,Industry,Unreleased,5000000000.0,,,,,,False
+ERNIE 4.0,Baidu,2023-10-17,2023,Multimodal,China,Industry,API,,,,,,,False
+DALL·E 3,OpenAI,2023-10-19,2023,Image generation,USA,Industry,API,,,,,,1448.0,False
+CODEFUSION (Python),"Microsoft,Microsoft Research",2023-10-26,2023,Language,USA,Industry,Unreleased,75000000.0,7.92e+18,9.0,11.0,NVIDIA V100,57.0,False
+DiT-XL/2 + CADS,"ETH Zurich,Disney Research",2023-10-26,2023,Image generation,Multinational,Industry+Academia,Unreleased,675000000.0,,,,,,False
+ChatGLM3-6B,Z.ai (Zhipu AI),2023-10-27,2023,Multimodal,China,Industry,Open weights,6000000000.0,5.04e+22,,,,,False
+Skywork-13B,Kunlun Inc.,2023-10-30,2023,Language,China,Industry,Open weights,13000000000.0,2.5e+23,,940.0,NVIDIA A800 PCIe 40 GB,129.0,False
+Cohere Embed,Cohere,2023-11-02,2023,Language,Canada,Industry,API,,,,,,,False
+Yi-34B,01.AI,2023-11-02,2023,Language,China,Industry,Open weights,34000000000.0,6.1e+23,,,NVIDIA A100,,False
+BLUUMI,"University of Turku,Hugging Face",2023-11-03,2023,Language,Multinational,Industry+Academia,Open weights,176000000000.0,,,,AMD Radeon Instinct MI250X,70.0,False
+RT-Trajectory,"Google DeepMind,University of California San Diego,Stanford University",2023-11-03,2023,Robotics,USA,Industry+Academia,Unreleased,,,,,,138.0,False
+Grok-1,xAI,2023-11-04,2023,Language,USA,Industry,Open weights,314000000000.0,2.90000000001e+24,,,,,False
+LLaVA 1.5,"University of Wisconsin Madison,Microsoft Research",2023-11-05,2023,Multimodal,USA,Industry+Academia,Open weights,13000000000.0,7.807e+22,,24.0,NVIDIA A100,5077.0,False
+CogVLM-17B,"Tsinghua University,Z.ai (Zhipu AI),Beihang University",2023-11-06,2023,Multimodal,China,Industry+Academia,Open weights,17000000000.0,6.331e+22,,,,794.0,False
+GPT-4 Turbo (Nov 2023),OpenAI,2023-11-06,2023,Multimodal,USA,Industry,API,,,,,,,True
+OmniVec,TensorTour,2023-11-07,2023,Multimodal,USA,Industry,Unreleased,,,,,,89.0,False
+mPLUG-Owl2,Alibaba,2023-11-07,2023,Multimodal,China,Industry,Open weights,7120000000.0,,,,,,False
+MultiBand Diffusion,"Meta AI,Hebrew University of Jerusalem,LORIA",2023-11-08,2023,Audio,Multinational,Industry+Academia,Open weights,,2.6e+19,23.0,48.0,NVIDIA V100,43.0,False
+RoFormer,Zhuiyi Technology,2023-11-08,2023,Language,China,Industry,Unreleased,110000000.0,2.162688e+18,,,NVIDIA V100,,False
+SPHINX (Llama 2 13B),"Shanghai AI Lab,Chinese University of Hong Kong (CUHK),ShanghaiTech University",2023-11-13,2023,Multimodal,Multinational,Academia,Open weights,19900000000.0,3.04e+22,239189.0,290.0,NVIDIA A100 SXM4 40 GB,,False
+Volcano 13B,"Korea University,Korea Advanced Institute of Science and Technology (KAIST),LG",2023-11-13,2023,Multimodal,South Korea,Industry+Academia,Open weights,13000000000.0,4.56e+22,,30.0,NVIDIA A100 SXM4 80 GB,103.0,False
+GraphCast,Google DeepMind,2023-11-14,2023,Earth science,USA,Industry,Open weights,,2.1000000000000002e+22,,,,,False
+Qwen-Audio-Chat,Alibaba,2023-11-14,2023,Language,China,Industry,Open weights,8460000000.0,,,,,743.0,False
+Nemotron-3-8B,Nvidia,2023-11-15,2023,Language,USA,Industry,Open weights,8000000000.0,1.8e+23,214467.0,456.0,NVIDIA A100,,False
+AndesGPT,Oppo Mobile Telecommunications,2023-11-16,2023,Language,China,Industry,Hosted,,,,,,,False
+Claude 2.1,Anthropic,2023-11-21,2023,Language,USA,Industry,API,,,,,,,False
+Inflection-2,Inflection AI,2023-11-22,2023,Language,USA,Industry,Hosted,,1.001e+25,13459784.0,,NVIDIA H100 SXM5 80GB,,True
+GNoME for crystal discovery,Google DeepMind,2023-11-29,2023,Materials science,USA,Industry,Unreleased,16240000.0,,,,Google TPU v4,,False
+PPLX-70B-Online,Perplexity,2023-11-29,2023,Language,USA,Industry,API,70000000000.0,,,,,,False
+Qwen-72B,Alibaba,2023-11-30,2023,Language,China,Industry,Open weights,72000000000.0,1.3e+24,,,,,False
+Mamba-24M (SC09),"Carnegie Mellon University (CMU),Princeton University",2023-12-01,2023,Speech,USA,Academia,Unreleased,23400000.0,,,,,7063.0,False
+Gemini 1.0 Pro,Google DeepMind,2023-12-06,2023,Multimodal,USA,Industry,API,,,,,Google TPU v4,633.0,False
+Gemini 1.0 Ultra,Google DeepMind,2023-12-06,2023,Multimodal,USA,Industry,API,,5.0000000001e+25,30719420.0,2400.0,Google TPU v4,633.0,True
+Llama Guard,Meta AI,2023-12-07,2023,Language,USA,Industry,Open weights,7000000000.0,1.6e+23,,,NVIDIA A100 SXM4 80 GB,987.0,False
+SeamlessM4T,"Facebook,INRIA,University of California (UC) Berkeley",2023-12-08,2023,Speech,Multinational,Industry+Academia,Open weights,2300000000.0,,,,NVIDIA V100,265.0,False
+W.A.L.T,"Stanford University,Google Research,Georgia Institute of Technology",2023-12-11,2023,Video,USA,Industry+Academia,Unreleased,4719000000.0,,,,,,False
+Mixtral 8x7B,Mistral AI,2023-12-11,2023,Language,France,Industry,Open weights,46700000000.0,7.74e+23,,,,,False
+VILA-13B,"Nvidia,Massachusetts Institute of Technology (MIT)",2023-12-12,2023,Multimodal,USA,Industry+Academia,Open weights,13350839296.0,2.3003136e+21,,,NVIDIA A100 SXM4 80 GB,827.0,False
+CogAgent,"Tsinghua University,Z.ai (Zhipu AI)",2023-12-14,2023,Multimodal,China,Industry+Academia,Open weights,18000000000.0,6.707e+22,,,,731.0,False
+FunSearch,Google DeepMind,2023-12-14,2023,Language,USA,Industry,Open weights,15000000000.0,3.87e+23,,48.0,,593.0,False
+Gemini Nano-1,Google DeepMind,2023-12-19,2023,Multimodal,USA,Industry,API,1800000000.0,,,,Google TPU v5e,633.0,False
+Gemini Nano-2,Google DeepMind,2023-12-19,2023,Multimodal,USA,Industry,Unreleased,3250000000.0,,,,Google TPU v5e,633.0,False
+nekomata-14b,rinna,2023-12-21,2023,Language,Japan,Industry,Open weights,14200000000.0,2.5562e+23,,168.0,Amazon Trainium1,35.0,False
+GQA-8-XXL,Google Research,2023-12-23,2023,Language,USA,Industry,Unreleased,11000000000.0,3.4912896e+22,,,Google TPU v3,,False
+CoRe,Tsinghua University,2023-12-29,2023,Mathematics,China,Academia,Unreleased,12400000000.0,,,,NVIDIA A100 SXM4 40 GB,109.0,False
+Kimi Explorer,Moonshot,2024-01-01,2024,Language,China,Industry,Hosted,,,,,,,False
+Palmyra X 003,Writer,2024-01-01,2024,Language,USA,Industry,API,72000000000.0,,,,,,False
+AlphaGeometry,"Google DeepMind,New York University (NYU)",2024-01-17,2024,Mathematics,USA,Industry+Academia,Open weights,151000000.0,,,,Google TPU v3,574.0,False
+Qwen-VL-Max,Alibaba,2024-01-25,2024,Multimodal,China,Industry,API,7000000000.0,,,,,,False
+Qwen1.5-72B,Alibaba,2024-02-04,2024,Language,China,Industry,Open weights,72000000000.0,1.3e+24,,,,,False
+Aya,"Cohere Labs (formerly Cohere for AI),Brown University,Cohere,Carnegie Mellon University (CMU),Massachusetts Institute of Technology (MIT)",2024-02-12,2024,Language,Multinational,Industry+Academia,Open weights,13000000000.0,,,,Google TPU v4,368.0,False
+Sora,OpenAI,2024-02-15,2024,Video,USA,Industry,Hosted,,,,,,,False
+Gemini 1.5 Pro,Google DeepMind,2024-02-15,2024,Multimodal,USA,Industry,API,,,,,Google TPU v4,,True
+Stable Diffusion 3,Stability AI,2024-02-22,2024,Image generation,UK,Industry,API,8000000000.0,5.0000000000000004e+22,,,,,False
+MegaScale (Production),"ByteDance,Peking University",2024-02-23,2024,Language,China,Industry+Academia,Unreleased,530000000000.0,3.9e+24,2614019.0,504.0,NVIDIA A100,302.0,False
+Mistral Large,Mistral AI,2024-02-26,2024,Language,France,Industry,API,,,14110112.0,2500.0,NVIDIA H100 SXM5 80GB,,False
+Aramco Metabrain AI,Saudi Aramco,2024-03-04,2024,Language,Saudi Arabia,Other,Unreleased,250000000000.0,1.05e+25,,,,,False
+Claude 3 Opus,Anthropic,2024-03-04,2024,Multimodal,USA,Industry,API,,,,,,,True
+Claude 3 Sonnet,Anthropic,2024-03-04,2024,Multimodal,USA,Industry,API,,,,,,,False
+Inflection-2.5,Inflection AI,2024-03-07,2024,Language,USA,Industry,Hosted,,8.000001e+24,11804593.0,,NVIDIA H100 SXM5 80GB,,False
+ManiGaussian,"Tsinghua University,Nanyang Technological University,Carnegie Mellon University (CMU)",2024-03-13,2024,Robotics,Multinational,Academia,Open weights,,,,,NVIDIA GeForce RTX 4090,129.0,False
+MM1-30B,Apple,2024-03-14,2024,Multimodal,USA,Industry,Unreleased,30000000000.0,4.86e+23,,,,266.0,False
+DBRX,Databricks,2024-03-27,2024,Language,USA,Industry,Open weights,132000000000.0,2.6e+24,,,NVIDIA H100 SXM5 80GB,,False
+ReALM,Apple,2024-03-29,2024,Language,USA,Industry,Unreleased,3000000000.0,,,,,,False
+GPT-4 Turbo (Apr 2024),OpenAI,2024-04-09,2024,Multimodal,USA,Industry,API,,,,,,,True
+Reka Core,Reka AI,2024-04-15,2024,Multimodal,USA,Industry,API,67000000000.0,8.400010000000001e+24,,,NVIDIA A100,,False
+Llama 3-70B,Meta AI,2024-04-18,2024,Language,USA,Industry,Open weights,70000000000.0,7.861e+24,,,NVIDIA H100 SXM5 80GB,,False
+GenCast,Google DeepMind,2024-05-01,2024,Earth science,USA,Industry,Open weights,,8.169984e+20,,,Google TPU v5e,,False
+VILA1.5-13B,"Nvidia,Massachusetts Institute of Technology (MIT)",2024-05-03,2024,Multimodal,USA,Industry+Academia,Open weights,13493916736.0,2.3003136e+21,,,NVIDIA A100,827.0,False
+AlphaFold 3,"Google DeepMind,Isomorphic Labs",2024-05-08,2024,Biology,Multinational,Industry,Open weights,,4.1405645e+22,,480.0,NVIDIA A100,,False
+GPT-4o,OpenAI,2024-05-13,2024,Multimodal,USA,Industry,API,,,,,,,True
+Yi-Large,01.AI,2024-05-13,2024,Language,China,Industry,API,100000000000.0,1.8e+24,,,,,False
+GLM-4 (0520),Z.ai (Zhipu AI),2024-05-20,2024,Language,China,Industry,API,,,,,,,False
+Octo-Base,"University of California (UC) Berkeley,Stanford University,Carnegie Mellon University (CMU),DeepMind",2024-05-20,2024,Robotics,Multinational,Industry+Academia,Open weights,93000000.0,5.85e+20,,14.0,Google TPU v4,1244.0,False
+ALLaM adapted 70B,Saudi Data and Artificial Intelligence Authority,2024-05-21,2024,Language,Saudi Arabia,Other,Unreleased,70000000000.0,1.062e+24,,,NVIDIA A100,69.0,False
+Qwen2-72B,Alibaba,2024-06-07,2024,Language,China,Industry,Open weights,72710000000.0,3.02e+24,,,,,False
+OpenVLA,"Stanford University,University of California (UC) Berkeley,Toyota Research Institute,Google DeepMind,Massachusetts Institute of Technology (MIT),Physical Intelligence",2024-06-13,2024,Multimodal,USA,Industry+Academia,Open weights,7188100000.0,1.1e+23,,336.0,NVIDIA A100,2123.0,False
+Nemotron-4 340B,Nvidia,2024-06-14,2024,Language,USA,Industry,Open weights,340000000000.0,1.8e+25,21271018.0,2200.0,NVIDIA H100 SXM5 80GB,,True
+DeepSeek-Coder-V2 236B,DeepSeek,2024-06-17,2024,Language,China,Industry,Open weights,236000000000.0,1.2852e+24,,,,,False
+Claude 3.5 Sonnet,Anthropic,2024-06-20,2024,Multimodal,USA,Industry,API,,2.700000000000001e+25,25870993.0,,,,True
+Cambrian-1-34B,New York University (NYU),2024-06-24,2024,Multimodal,USA,Academia,Open weights,34000000000.0,,,,Google TPU v4,802.0,False
+ESM3 (98B),"EvolutionaryScale,University of California (UC) Berkeley",2024-06-25,2024,Biology,USA,Industry+Academia,Unreleased,98500000000.0,1.07e+24,,,,,False
+Ernie 4.0 Turbo,Baidu,2024-06-28,2024,Multimodal,China,Industry,API,,,,,,,False
+SenseChat 5.5,SenseTime,2024-07-06,2024,Multimodal,Hong Kong,Industry,Hosted,600000000000.0,,,,,,False
+Mathstral,Mistral AI,2024-07-16,2024,Mathematics,France,Industry,Open weights,7000000000.0,,,,,,False
+DeepL LLM,DeepL,2024-07-16,2024,Language,Germany,Industry,Hosted,,,,,,,False
+GPT-4o mini,OpenAI,2024-07-18,2024,Multimodal,USA,Industry,API,,,,,,,False
+Llama 3.1-405B,Meta AI,2024-07-23,2024,Language,USA,Industry,Open weights,405000000000.0,3.8e+25,52885434.0,2142.0,NVIDIA H100 SXM5 80GB,,True
+Mistral Large 2,Mistral AI,2024-07-24,2024,Language,France,Industry,Open weights,123000000000.0,,,,,,False
+AFM-on-device,Apple,2024-07-29,2024,Language,USA,Industry,Hosted,2730000000.0,4.5126e+23,,,Google TPU v5p,,False
+AFM-server,Apple,2024-07-29,2024,Language,USA,Industry,Hosted,,4.3e+24,,,Google TPU v4,,False
+GPT-4o (Aug 2024),OpenAI,2024-08-06,2024,Multimodal,USA,Industry,API,,,,,,,True
+LLaVA-OV-72B,"ByteDance,Nanyang Technological University,Chinese University of Hong Kong (CUHK),Hong Kong University of Science and Technology (HKUST)",2024-08-06,2024,Multimodal,Multinational,Industry+Academia,Open weights,72000000000.0,3.036551985824e+24,,,,2428.0,False
+Table Tennis Agent,Google DeepMind,2024-08-07,2024,Robotics,USA,Industry,Unreleased,185000.0,,,,,,False
+Grok-2,xAI,2024-08-13,2024,Multimodal,USA,Industry,API,,2.96e+25,31599117.0,,NVIDIA H100 SXM5 80GB,,True
+Jamba 1.5-Large,AI21 Labs,2024-08-22,2024,Language,Israel,Industry,Open weights,398000000000.0,,,,NVIDIA H100 SXM5 80GB,,False
+GLM-4-Plus,Z.ai (Zhipu AI),2024-08-29,2024,Language,China,Industry,API,,,,,,,True
+Hairuo,Inspur,2024-08-29,2024,Language,China,Industry,Hosted,,,,,,,False
+AlphaProteo,Google DeepMind,2024-09-05,2024,Biology,USA,Industry,Unreleased,,,,,,,False
+Harrison.rad.1,Harrison.ai,2024-09-05,2024,Multimodal,Australia,Industry,Unreleased,,,,,,,False
+Hunyuan Turbo,Tencent,2024-09-05,2024,Language,China,Industry,API,,,,,,,False
+DeepSeek-V2.5,DeepSeek,2024-09-06,2024,Language,China,Industry,Open weights,236000000000.0,1.7892e+24,,,,,False
+o1-preview,OpenAI,2024-09-12,2024,Language,USA,Industry,API,,,,,,,False
+o1-mini,OpenAI,2024-09-12,2024,Language,USA,Industry,API,,,,,,,False
+Qwen2.5-32B,Alibaba,2024-09-17,2024,Language,China,Industry,Open weights,32500000000.0,3.51e+24,,,,,False
+Oryx 34B,"Tsinghua University,Tencent,Nanyang Technological University",2024-09-19,2024,Multimodal,Multinational,Industry+Academia,Open weights,34000000000.0,,,,NVIDIA A800 SXM,161.0,False
+Qwen2.5 Instruct (72B),Alibaba,2024-09-19,2024,Language,China,Industry,Open weights,72700000000.0,7.8516e+24,,,,,False
+Qwen2.5-72B,Alibaba,2024-09-19,2024,Language,China,Industry,Open weights,72700000000.0,7.8e+24,,,,,False
+Telechat2-115B,China Telecom,2024-09-20,2024,Language,China,Industry,Open weights,115000000000.0,6.9e+24,,,,,False
+Llama 3.2 11B,Meta AI,2024-09-24,2024,Multimodal,USA,Industry,Open weights,10600000000.0,5.79e+23,,,NVIDIA H100 SXM5 80GB,,False
+PixelDance,ByteDance,2024-09-24,2024,Video,China,Industry,Hosted,,,,,,,False
+Movie Gen Video,Meta AI,2024-10-04,2024,Video,USA,Industry,Unreleased,30000000000.0,1.65e+24,,331.0,NVIDIA H100 SXM5 80GB,,False
+GR-2,ByteDance,2024-10-08,2024,Robotics,China,Industry,Unreleased,230000000.0,,,,,224.0,False
+Palmyra X 004,Writer,2024-10-09,2024,Language,USA,Industry,API,150000000000.0,,,,,,False
+RDT-1B,Tsinghua University,2024-10-10,2024,Robotics,China,Academia,Open weights,1200000000.0,4.06e+22,,720.0,NVIDIA H100 PCIe,579.0,False
+Llama-3.1-Nemotron-70B-Instruct,"Nvidia,Meta AI",2024-10-12,2024,Language,USA,Industry,Open weights,,7.929e+24,,96.0,,,False
+CHAI-1,Chai discovery,2024-10-15,2024,Biology,USA,Industry,Open weights,,7.7605724e+21,,720.0,NVIDIA A100,0.0,False
+Yi-Lightning,01.AI,2024-10-16,2024,Language,China,Industry,API,,1.5e+24,,720.0,NVIDIA H100 SXM5 80GB,,False
+NVLM-X 72B,Nvidia,2024-10-22,2024,Multimodal,USA,Industry,Unreleased,72000000000.0,3.0398181e+24,,,NVIDIA H100 SXM5 80GB,,False
+NVLM-H 72B,Nvidia,2024-10-22,2024,Multimodal,USA,Industry,Unreleased,72000000000.0,3.02e+24,,,NVIDIA H100 SXM5 80GB,,False
+NVLM-D 72B,Nvidia,2024-10-22,2024,Multimodal,USA,Industry,Open weights,72000000000.0,3.02e+24,,,NVIDIA H100 SXM5 80GB,,False
+Claude 3.5 Sonnet (October 2024),Anthropic,2024-10-22,2024,Multimodal,USA,Industry,API,,,,,,,False
+Doubao-pro,ByteDance,2024-10-28,2024,Language,China,Industry,API,500000000000.0,2.505e+25,,,,,False
+Hunyuan-Large,Tencent,2024-11-06,2024,Language,China,Industry,Open weights,389000000000.0,3.49237e+24,,,,,False
+SeedEdit,ByteDance,2024-11-11,2024,Vision,China,Industry,API,,,,,,,False
+Gemini-Exp-1114,Google DeepMind,2024-11-15,2024,Language,USA,Industry,Hosted,,,,,,,False
+k0-math,Moonshot,2024-11-16,2024,Mathematics,China,Industry,Unreleased,,,,,,,False
+Pixtral Large,Mistral AI,2024-11-18,2024,Multimodal,France,Industry,Open weights,124000000000.0,,,,,,False
+Suno v4,Suno,2024-11-19,2024,Audio,USA,Industry,Hosted,,,,,,,False
+GPT-4o (Nov 2024),OpenAI,2024-11-20,2024,Multimodal,USA,Industry,API,,,,,,,True
+Fugatto 1,Nvidia,2024-11-25,2024,Multimodal,USA,Industry,Unreleased,2500000000.0,,,,NVIDIA A100,,False
+Amazon Nova Pro,Amazon,2024-12-03,2024,Multimodal,USA,Industry,API,,6.000010000000001e+24,,,Amazon Trainium1,,False
+Infinity,ByteDance,2024-12-05,2024,Image generation,China,Industry,Open weights,2000000000.0,,,,,170.0,False
+NVILA 15B,"Nvidia,Massachusetts Institute of Technology (MIT),University of California (UC) Berkeley,University of California San Diego,University of Washington,Tsinghua University",2024-12-05,2024,Multimodal,Multinational,Industry+Academia,Open weights,15000000000.0,,,,NVIDIA H100 SXM5 80GB,,False
+o1,OpenAI,2024-12-05,2024,Multimodal,USA,Industry,API,,,,,,,False
+Llama 3.3 70B,Meta AI,2024-12-06,2024,Language,USA,Industry,Open weights,70000000000.0,6.8649768e+24,,,NVIDIA H100 SXM5 80GB,,False
+EXAONE 3.5 32B,LG AI Research,2024-12-09,2024,Language,South Korea,Industry,Open weights,32000000000.0,1.25e+24,,,,,False
+Sora Turbo,OpenAI,2024-12-09,2024,Video,USA,Industry,Hosted,,,,,,,False
+Gemini 2.0 Pro,Google DeepMind,2024-12-11,2024,Multimodal,USA,Industry,Hosted,,,,,,,False
+Apollo 7B,"Meta AI,Stanford University",2024-12-13,2024,Multimodal,USA,Industry+Academia,Unreleased,7000000000.0,,,,NVIDIA A100,75.0,False
+Veo 2,Google DeepMind,2024-12-16,2024,Video,USA,Industry,API,,,,,,,False
+o3,OpenAI,2024-12-20,2024,Multimodal,USA,Industry,API,,,,,,,False
+DeepSeek-V3,DeepSeek,2024-12-24,2024,Language,China,Industry,Open weights,671000000000.0,3.3e+24,5390000.0,,NVIDIA H800 SXM5,,False
+STORM-B/8,"University of Southern California,Georgia Institute of Technology,Stanford University,Nvidia",2024-12-31,2024,3D modeling,USA,Industry+Academia,Open weights,100598707.0,,,,NVIDIA A100,38.0,False
+Eurus-2-7B-PRIME,"Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",2025-01-02,2025,Mathematics,Multinational,Academia,Open weights,7000000000.0,4.01915904e+20,,,,333.0,False
+Stable Point Aware 3D (SPAR3D),"Stability AI,University of Illinois Urbana-Champaign (UIUC)",2025-01-08,2025,3D modeling,Multinational,Industry+Academia,Open weights,,,,,,,False
+INTELLECT-MATH,Prime Intellect,2025-01-17,2025,Mathematics,USA,Industry,Open weights,7000000000.0,,,,,,False
+DeepSeek-R1,DeepSeek,2025-01-20,2025,Language,China,Industry,Open weights,671000000000.0,3.3e+24,6770000.0,,,,False
+Eagle 2,"Nvidia,Nanjing University,Tsinghua University,Hong Kong Polytechnic University,Johns Hopkins University,New York University (NYU)",2025-01-20,2025,Multimodal,Multinational,Industry+Academia,Open weights,8930000000.0,4.7156e+22,,130.5,NVIDIA H100 SXM5 80GB,57.0,False
+Doubao-1.5-pro,ByteDance,2025-01-22,2025,Language,China,Industry,Hosted,,,,,,,False
+Kimi k1.5,Moonshot,2025-01-22,2025,Multimodal,China,Industry,API,,,,,,913.0,False
+Computer-Using Agent (CUA),OpenAI,2025-01-23,2025,Multimodal,USA,Industry,Hosted,,,,,,,False
+GPT-4o (Jan 2025),OpenAI,2025-01-29,2025,Multimodal,USA,Industry,API,,,,,,,True
+o3-mini,OpenAI,2025-01-31,2025,Language,USA,Industry,API,,,,,,,False
+Grok 3,xAI,2025-02-17,2025,Multimodal,USA,Industry,API,3000000000000.0,3.5e+26,217835546.0,2160.0,NVIDIA H100 SXM5 80GB,,True
+Claude 3.7 Sonnet,Anthropic,2025-02-24,2025,Multimodal,USA,Industry,API,,3.35e+25,,,,,False
+Mercury,Inception Labs,2025-02-27,2025,Language,USA,Industry,API,,,,,,,False
+GPT-4.5,OpenAI,2025-02-27,2025,Multimodal,USA,Industry,API,,3.8e+26,365973638.0,3000.0,,,True
+QwQ-32B,Alibaba,2025-03-06,2025,Language,China,Industry,Open weights,32500000000.0,3.51e+24,,,,,False
+Mistral OCR,Mistral AI,2025-03-06,2025,Multimodal,France,Industry,API,,,,,,,False
+Hunyuan-TurboS,Tencent,2025-03-11,2025,Language,China,Industry,API,560000000000.0,5.4e+24,,,,,False
+Cohere Command A,Cohere,2025-03-13,2025,Language,Canada,Industry,Open weights,111000000000.0,,,,,,False
+ERNIE-4.5-VL-424B-A47B (文心大模型4.5),Baidu,2025-03-16,2025,Multimodal,China,Industry,Open weights,424000000000.0,,,,,,False
+EXAONE Deep 32B,LG AI Research,2025-03-16,2025,Language,South Korea,Industry,Open weights,32000000000.0,1.26e+24,,2160.0,NVIDIA H100 SXM5 80GB,,False
+o1-pro,OpenAI,2025-03-19,2025,Multimodal,USA,Industry,API,,,,,,,False
+Diffusion Renderer,"Nvidia,University of Toronto,Vector Institute,University of Illinois Urbana-Champaign (UIUC)",2025-03-22,2025,Video,Multinational,Industry+Academia,Open weights,1100000000.0,,,48.0,NVIDIA A100,,False
+DeepSeek-V3 (Mar 2025),DeepSeek,2025-03-24,2025,Language,China,Industry,Open weights,671000000000.0,3.3e+24,5390000.0,,NVIDIA H800 SXM5,,False
+Gemini 2.5 Pro (Mar 2025),Google DeepMind,2025-03-25,2025,Multimodal,USA,Industry,API,,,,,,,False
+GPT-4o (Mar 2025),OpenAI,2025-03-27,2025,Multimodal,USA,Industry,API,,,,,,,True
+Llama 4 Behemoth (preview),Meta AI,2025-04-05,2025,Multimodal,USA,Industry,Unreleased,2000000000000.0,5.18400000000001e+25,44584457.0,,NVIDIA H100 SXM5 80GB,,True
+Llama 4 Maverick,Meta AI,2025-04-05,2025,Multimodal,USA,Industry,Open weights,400000000000.0,2.244000000001e+24,,,,,False
+Llama 4 Scout,Meta AI,2025-04-05,2025,Multimodal,USA,Industry,Open weights,109000000000.0,4.08e+24,,,,,False
+Pangu Ultra,Huawei,2025-04-10,2025,Language,China,Industry,Hosted,135000000000.0,1.0692e+25,,,Huawei Ascend 910B,16.0,False
+π0.5 (pi-0.5),Physical Intelligence,2025-04-22,2025,Robotics,USA,Industry,Unreleased,3300000000.0,,,,,337.0,False
+gpt-image-1,OpenAI,2025-04-23,2025,Image generation,USA,Industry,API,,,,,,,False
+Qwen3-235B-A22B,Alibaba,2025-04-29,2025,Language,China,Industry,Open weights,235000000000.0,4.752e+24,,,,,False
+Gemini 2.5 Pro (May 2025),Google DeepMind,2025-05-06,2025,Multimodal,USA,Industry,API,,,,,,,False
+Seed1.5-VL,ByteDance,2025-05-11,2025,Multimodal,China,Industry,API,,1.388556e+24,,,NVIDIA H800 SXM5,,False
+Imagen 4,Google,2025-05-20,2025,Image generation,USA,Industry,API,,,,,,,False
+Veo 3,Google DeepMind,2025-05-21,2025,Video,USA,Industry,API,,,,,,,False
+Claude Opus 4,Anthropic,2025-05-22,2025,Multimodal,USA,Industry,API,,,,,,,False
+Claude Sonnet 4,Anthropic,2025-05-22,2025,Multimodal,USA,Industry,API,,,,,,,False
+DeepSeek-R1 (May 2025),DeepSeek,2025-05-28,2025,Language,China,Industry,Open weights,671000000000.0,3.3e+24,6770000.0,,,,False
+Gemini 2.5 Pro (Jun 2025),Google DeepMind,2025-06-05,2025,Multimodal,USA,Industry,API,,,,,,,False
+Qwen3 Embedding,Alibaba,2025-06-05,2025,Language,China,Industry,Open weights,8000000000.0,,,,,,False
+Seed-1.6-Thinking,ByteDance,2025-06-11,2025,Multimodal,China,Industry,API,230000000000.0,,,,,,False
+FGN,Google DeepMind,2025-06-12,2025,Earth science,USA,Industry,Unreleased,720000000.0,9.618950880000001e+21,,72.0,Google TPU v5p,,False
+Grok 4,xAI,2025-07-09,2025,Multimodal,USA,Industry,API,3000000000000.0,5.0000000000001e+26,387803482.0,,,,True
+EXAONE Path 2.0,LG AI Research,2025-07-09,2025,Vision,South Korea,Industry,Open weights,175000000.0,,,,,,False
+Grok 4 Heavy,xAI,2025-07-10,2025,Language,USA,Industry,Unreleased,,,,,,,False
+Kimi K2,Moonshot,2025-07-11,2025,Language,China,Industry,Open weights,1000000000000.0,2.976e+24,,,NVIDIA H800 SXM5,,False
+Gemini Embedding,Google DeepMind,2025-07-14,2025,Language,USA,Industry,API,,,,,,,False
+EXAONE 4.0 (32B),LG AI Research,2025-07-15,2025,Language,South Korea,Industry,Open weights,32000000000.0,2.69000000000001e+24,,3192.0,NVIDIA H200 SXM,,False
+Qwen3-Coder-480B-A35B,Alibaba,2025-07-22,2025,Language,China,Industry,Open weights,480000000000.0,1.575e+24,,,,,False
+Qwen3-235B-A22B (Jul 2025),Alibaba,2025-07-25,2025,Language,China,Industry,Open weights,235000000000.0,4.752e+24,,,,,False
+Qwen3-235B-A22B-Thinking (Jul 2025),Alibaba,2025-07-25,2025,Language,China,Industry,Open weights,235000000000.0,4.752e+24,,,,,False
+GLM-4.5,"Z.ai (Zhipu AI),Tsinghua University",2025-07-28,2025,Language,China,Industry+Academia,Open weights,355000000000.0,4.42e+24,,,,,False
+Gemini 2.5 Deep Think,"Google,Google DeepMind",2025-08-01,2025,Multimodal,USA,Industry,Hosted,,,,,,,False
+MindLink-72B,Kunlun Inc.,2025-08-01,2025,Language,China,Industry,Open weights,72000000000.0,,,,NVIDIA A800 PCIe 80 GB,,False
+Hierarchical Reasoning Model (HPM),Sapient Intelligence,2025-08-04,2025,Multimodal,Singapore,,Unreleased,27000000.0,,,,,,False
+Qwen Image,Alibaba,2025-08-04,2025,Image generation,China,Industry,Open weights,27000000000.0,,,,,,False
+Claude Opus 4.1,Anthropic,2025-08-05,2025,Multimodal,USA,Industry,API,,,,,,,False
+gpt-oss-20b,OpenAI,2025-08-05,2025,Language,USA,Industry,Open weights,20910000000.0,5.49e+23,,,NVIDIA H100 SXM5 80GB,,False
+gpt-oss-120b,OpenAI,2025-08-05,2025,Language,USA,Industry,Open weights,116830000000.0,4.94e+24,,,NVIDIA H100 SXM5 80GB,,False
+GPT-5 nano,OpenAI,2025-08-07,2025,Multimodal,USA,Industry,API,,,,,,,False
+GPT-5,OpenAI,2025-08-07,2025,Multimodal,USA,Industry,API,,6.6e+25,,,,,False
+GPT-5 mini,OpenAI,2025-08-07,2025,Multimodal,USA,Industry,API,,,,,,,False
+Gemini 2.5 Flash Image (Nano Banana),Google,2025-08-26,2025,Image generation,USA,Industry,API,,,,,,,False
+LongCat-Flash,Meituan Inc,2025-09-01,2025,Language,China,Industry,Open weights,560000000000.0,3.726e+24,,720.0,,,False
+Qwen3-Max,Alibaba,2025-09-05,2025,Language,China,Industry,API,1000000000000.0,1.512e+25,,,,,False
+AgentFounder-30B,Alibaba,2025-09-16,2025,Language,China,Industry,Open weights,30000000000.0,6.5367e+23,,,,,False
+Qwen3-Omni-30B-A3B,Alibaba,2025-09-22,2025,Multimodal,China,Industry,Open weights,35300000000.0,3.6e+22,,,,,False
+Qwen3-VL-235B-A22B,Alibaba,2025-09-23,2025,Multimodal,China,Industry,Open weights,235000000000.0,5.038044e+24,,,,,False
+Gemini Robotics-ER 1.5,Google DeepMind,2025-09-25,2025,Multimodal,USA,Industry,API,,,,,Google TPU v4,,False
+Claude Sonnet 4.5,Anthropic,2025-09-29,2025,Multimodal,USA,Industry,API,,,,,,,False
+GLM-4.6,"Z.ai (Zhipu AI),Tsinghua University",2025-09-30,2025,Language,China,Industry+Academia,Open weights,357000000000.0,4.42e+24,,2880.0,,,False
+Sora 2.0,OpenAI,2025-09-30,2025,Video,USA,Industry,Hosted,,,,,,,False
+GPT-5 Pro,OpenAI,2025-10-07,2025,Multimodal,USA,Industry,API,,,,,,,False
+Ling-1T,Ant Group,2025-10-10,2025,Language,China,Industry,Open weights,1000000000000.0,6.000001e+24,,,,,False
+Claude Haiku 4.5,Anthropic,2025-10-15,2025,Language,USA,Industry,API,,,,,,,False
+Veo 3.1,Google DeepMind,2025-10-15,2025,Video,USA,Industry,API,,,,,,,False
+MiniMax-M2,MiniMax,2025-10-27,2025,Language,China,Industry,Open weights,229000000000.0,,,,,,False
+Tongyi DeepResearch,Alibaba,2025-10-28,2025,Language,China,Industry,Open weights,30500000000.0,,,,,,False
+Kimi K2 Thinking,Moonshot,2025-11-06,2025,Language,China,Industry,Open weights,1000000000000.0,4.2e+24,,,,,False
+Kaiju Medium,Character.ai,2025-11-07,2025,Language,USA,Industry,Hosted,34000000000.0,,,,,,False
+Kaiju Large,Character.ai,2025-11-07,2025,Language,USA,Industry,Hosted,110000000000.0,,,,,,False
+Kaiju Small,Character.ai,2025-11-07,2025,Language,USA,Industry,Hosted,13000000000.0,,,,,,False
+Meta's Generative Ads Model (GEM),Meta AI,2025-11-10,2025,Recommendation,USA,Industry,Unreleased,,,,,,,False
+GPT-5.1-Codex,OpenAI,2025-11-12,2025,Language,USA,Industry,API,,,,,,,False
+GPT-5.1,OpenAI,2025-11-13,2025,Multimodal,USA,Industry,API,,,,,,,False
+GPT-5.1 Instant,OpenAI,2025-11-13,2025,Multimodal,USA,Industry,API,,,,,,,False
+Grok 4.1,xAI,2025-11-17,2025,Language,USA,Industry,API,,,,,,,False
+P1-235B-A22B,Shanghai AI Lab,2025-11-17,2025,Language,China,Academia,Open weights,235000000000.0,,,,,,False
+π0.6 (pi-0.6),Physical Intelligence,2025-11-17,2025,Robotics,USA,Industry,Unreleased,5260000000.0,,,,,,False
+Gemini 3 Deep Think,Google DeepMind,2025-11-18,2025,Language,USA,Industry,Hosted,,,,,,,False
+Gemini 3 Pro,Google DeepMind,2025-11-18,2025,Multimodal,USA,Industry,API,,,,,Google TPU v7 Ironwood,,False
+GPT-5.1-Codex-Max,OpenAI,2025-11-19,2025,Language,USA,Industry,API,,,,,,,False
+Grok 4.1 Fast,xAI,2025-11-19,2025,Language,USA,Industry,API,,,,,,,False
+Gemini 3 Pro Image (Nano Banana Pro),Google DeepMind,2025-11-20,2025,Image generation,USA,Industry,API,,,,,,,False
+Olmo 3,Allen Institute for AI,2025-11-20,2025,Language,USA,Research collective,Open weights,32000000000.0,1.1e+24,,1344.0,NVIDIA H100 SXM5 80GB,,False
+Claude Opus 4.5,Anthropic,2025-11-24,2025,Multimodal,USA,Industry,API,,,,,,,False
+DeepSeekMath-V2,DeepSeek,2025-11-27,2025,Language,China,Industry,Open weights,685000000000.0,,,,,,False
+SIMA 2,Google DeepMind,2025-12-04,2025,3D modeling,USA,Industry,Unreleased,,,,,,,False
+GPT-5.2,OpenAI,2025-12-11,2025,,USA,Industry,API,,,,,,,False
+GPT-5.2 Pro,OpenAI,2025-12-11,2025,Multimodal,USA,Industry,API,,,,,,,False
+Nemotron 3-Nano-30B-A3B,Nvidia,2025-12-15,2025,Language,USA,Industry,Open weights,31600000000.0,4.8e+23,,,NVIDIA H100 SXM5 80GB,,False
+GPT Image 1.5,OpenAI,2025-12-16,2025,Image generation,USA,Industry,API,,,,,,,False
+GPT-5.2 Codex,OpenAI,2025-12-18,2025,Language,USA,Industry,API,,,,,,,False
+GLM-4.7,Z.ai (Zhipu AI),2025-12-22,2025,Language,China,Industry,Open weights,358000000000.0,4.42e+24,,,,,False
+MiniMax-M2.1,MiniMax,2025-12-23,2025,Language,China,Industry,Open weights,229000000000.0,,,,,,False
+HyperCLOVA X SEED 32B Think,NAVER,2025-12-29,2025,Multimodal,South Korea,Industry,Open weights,32000000000.0,,,,,,False
+A.X K1,SK Telecom,2025-12-30,2025,Language,South Korea,Industry,Open weights,519000000000.0,,9642947.0,1536.0,NVIDIA H200,,False
+VAETKI,NC AI,2025-12-30,2025,Language,South Korea,Industry,Open weights,100000000000.0,,,3238.0,Nvidia H100 80G,,False
+K-EXAONE,LG AI Research,2025-12-31,2025,Language,South Korea,Industry,Open weights,236000000000.0,1.52e+24,,3240.0,NVIDIA B200 GPUs,,False
+Solar Open 100B,Upstage,2025-12-31,2025,Language,South Korea,Industry,Open weights,102000000000.0,1.4e+24,,1572.0,,,False
+Qwen3-Max-Thinking,Alibaba,2026-01-25,2026,Language,China,Industry,API,,,,,,,False
+Qwen3-Coder-Next,Alibaba,2026-02-02,2026,Language,China,Industry,Open weights,80000000000.0,,,,,,False
+Kimi K2.5,Moonshot,2026-02-02,2026,Language,China,Industry,Open weights,1040000000000.0,5.8e+24,,,NVIDIA H800 SXM5,,False
+GPT-5.3 Codex,OpenAI,2026-02-05,2026,Language,USA,Industry,API,,,,,,,False
+GPT-5.3-Codex-Spark,OpenAI,2026-02-12,2026,Language,USA,Industry,Hosted,,,,,,,False
+Seedance 2.0,ByteDance,2026-02-12,2026,Image generation,China,Industry,Hosted,,,,,,,False
+GLM-5,Z.ai (Zhipu AI),2026-02-12,2026,Language,China,Industry,Open weights,744000000000.0,6.84e+24,,,Huawei Ascend 910C,,False
+Doubao-Seed-2.0 Pro,ByteDance,2026-02-14,2026,Multimodal,China,Industry,API,,,,,,,False
+Qwen3.5 397B-A17B,Alibaba,2026-02-15,2026,Multimodal,China,Industry,Open weights,397000000000.0,,,,,,False
+Grok 4.20,xAI,2026-02-17,2026,Language,USA,Industry,API,500000000000.0,,,,,,False
+Qwen3.5-35B-A3B,Alibaba,2026-02-24,2026,Language,China,Industry,Open weights,35000000000.0,,,,,,False
+Qwen3.5-122B-A10B,Alibaba,2026-02-24,2026,Language,China,Industry,Open weights,122000000000.0,,,,,,False
+SWE 1.6,Cognition,2026-03-01,2026,Language,USA,Industry,Hosted,,,,,NVIDIA GB200,,False
+Gemini 3.0 Flash-lite,Google DeepMind,2026-03-03,2026,Language,USA,Industry,API,,,,,,,False
+GPT-5.4,OpenAI,2026-03-05,2026,Multimodal,USA,Industry,API,,,,,,,False
+GPT-5.4 Pro,OpenAI,2026-03-05,2026,Multimodal,USA,Industry,API,,,,,,,False
+Nemotron 3 Super,Nvidia,2026-03-11,2026,Language,USA,Industry,Open weights,120000000000.0,,,,,,False
+MiMo-V2-Pro,Xiaomi Corp,2026-03-18,2026,Language,China,Industry,API,1020000000000.0,,,,,,False
+Composer 2,Cursor,2026-03-19,2026,Language,USA,Industry,API,1040000000000.0,2.32e+25,,,NVIDIA B300 (Blackwell Ultra),,False
+Qwen3.5-Omni-Plus,Alibaba,2026-03-29,2026,Multimodal,China,Industry,API,,,,,,,False
+Qwen3.5-Omni-Flash,Alibaba,2026-03-29,2026,Multimodal,China,Industry,API,,,,,,,False
+Qwen 3.6 Plus,Alibaba,2026-04-01,2026,Multimodal,China,Industry,API,,,,,,,False
+MolmoAct 2,"Allen Institute for AI,University of Washington,National University of Singapore,University of Pennsylvania,Johns Hopkins University,Amazon,Cortex AI",2026-04-05,2026,Multimodal,Multinational,Industry+Academia,Open weights,5485309424.0,1.1e+22,,2304.0,NVIDIA H100 SXM5 80GB,,False
+Claude Mythos Preview,Anthropic,2026-04-07,2026,Multimodal,USA,Industry,Limited,,,,,,,False
+GLM-5.1,Z.ai (Zhipu AI),2026-04-07,2026,Language,China,Industry,Open weights,754000000000.0,,,,,,False
+Muse Spark,Meta AI,2026-04-08,2026,Multimodal,USA,Industry,API,,,,,,,False
+EXAONE 4.5,LG AI Research,2026-04-09,2026,Multimodal,South Korea,Industry,Open weights,33200000000.0,3.85e+24,,,,,False
+GPT-5.4-Cyber,OpenAI,2026-04-14,2026,Cybersecurity,USA,Industry,Limited,,,,,,,False
+Gemini Flash 3.1 TTS,Google DeepMind,2026-04-15,2026,Audio,USA,Industry,API,,,,,,,False
+Claude Opus 4.7,Anthropic,2026-04-16,2026,Language,USA,Industry,API,,,,,,,False
+Kimi K2.6,Moonshot,2026-04-20,2026,Language,China,Industry,Open weights,1040000000000.0,,,,,,False
+GPT Image 2,OpenAI,2026-04-21,2026,Image generation,USA,Industry,API,,,,,,,False
+MiMo-V2.5,Xiaomi Corp,2026-04-22,2026,Multimodal,China,Industry,Open weights,310000000000.0,4.32e+24,,,,,False
+Tencent Hy3 preview,Tencent,2026-04-23,2026,Language,China,Industry,Open weights,295000000000.0,,,,,,False
+MiMo-V2.5-Pro,Xiaomi Corp,2026-04-23,2026,Language,China,Industry,Open weights,1020000000000.0,6.804e+24,,,,,False
+GPT-5.5,OpenAI,2026-04-23,2026,Multimodal,USA,Industry,API,,,,,NVIDIA GB200,,False
+GPT-5.5 Pro,OpenAI,2026-04-23,2026,Multimodal,USA,Industry,API,,,,,,,False
+DeepSeek-V4-Pro,DeepSeek,2026-04-24,2026,Language,China,Industry,Open weights,1600000000000.0,9.702e+24,,,,,False
+DeepSeek-V4-Flash,DeepSeek,2026-04-24,2026,Language,China,Industry,Open weights,284000000000.0,2.496e+24,,,,,False
+Mistral Medium 3.5,Mistral AI,2026-04-29,2026,Multimodal,France,Industry,Open weights,128000000000.0,,,,,,False
+GPT-5.5 Instant,OpenAI,2026-05-05,2026,Multimodal,USA,Industry,API,,,,,,,False
+GPT-5.5 Cyber,OpenAI,2026-05-07,2026,Cybersecurity,USA,Industry,Unreleased,,,,,,,False
+TML-Interaction-Small,Thinking Machines,2026-05-11,2026,Multimodal,USA,Industry,Unreleased,276000000000.0,,,,,,False
+Composer 2.5,Cursor,2026-05-18,2026,Language,USA,Industry,API,1040000000000.0,3.87e+25,,,NVIDIA B300 (Blackwell Ultra),,False
+Gemini 3.5 Flash,Google DeepMind,2026-05-19,2026,Multimodal,USA,Industry,API,,,,,,,False
+Claude Opus 4.8,Anthropic,2026-05-28,2026,Language,USA,Industry,API,,,,,,,False
+MiniMax-M3,MiniMax,2026-06-01,2026,Multimodal,China,Industry,Open weights,428000000000.0,,,,,,False
+MAI-Code-1-Flash,Microsoft,2026-06-02,2026,Language,USA,Industry,API,,,,,,,False
+MAI-Image-2.5,Microsoft,2026-06-02,2026,Image generation,USA,Industry,API,,,,,,,False
+MAI-Image-2.5-Flash,Microsoft,2026-06-02,2026,Image generation,USA,Industry,API,,,,,,,False
+Qwen3.7-Plus,Alibaba,2026-06-03,2026,Multimodal,China,Industry,API,,,,,,,False
+Nemotron 3 Ultra,Nvidia,2026-06-04,2026,Language,USA,Industry,Open weights,550000000000.0,6.6e+24,,,,,False
+Claude Mythos 5,Anthropic,2026-06-09,2026,Multimodal,USA,Industry,Unreleased,,,,,,,False
+Claude Fable 5,Anthropic,2026-06-09,2026,Multimodal,USA,Industry,API,,,,,,,False
+Solar Open2 250B,Upstage,2026-06-28,2026,Language,South Korea,Industry,Open weights,250300000000.0,1.05e+24,,1900.0,NVIDIA B200,,False
+LongCat-2.0,Meituan Inc,2026-06-29,2026,Language,China,Industry,Open weights,1600000000000.0,1.008e+25,,,,,False
+Tencent Hy3,Tencent,2026-07-06,2026,Language,China,Industry,Open weights,295000000000.0,,,,,,False
+Inkling,Thinking Machines,2026-07-15,2026,Multimodal,USA,Industry,Open weights,975000000000.0,1.1e+25,,,NVIDIA GB300 (Blackwell Ultra),,False
+Kimi K3,Moonshot,2026-07-16,2026,Multimodal,China,Industry,Open weights,2800000000000.0,2.0001e+25,,,,,False
+Qwen 3.8 Max,Alibaba,2026-07-19,2026,Multimodal,China,Industry,API,2400000000000.0,,,,,,False
+Claude Opus 5,Anthropic,2026-07-24,2026,Multimodal,USA,Industry,API,,,,,,,False
+A.X K2,SK Telecom,2026-07-29,2026,Language,South Korea,Industry,Open weights,688000000000.0,1.8e+24,12400000.0,1680.0,,,False
+K-EXAONE 2.0,LG AI Research,2026-07-31,2026,Language,South Korea,Industry,Open weights,750000000000.0,3.55e+24,,,,,False
+Muse Spark 1.2,Meta AI,2026-08-05,2026,Language,USA,Industry,API,,,,,,,False
+SeedRealtime,ByteDance,2026-08-05,2026,Multimodal,China,Industry,Hosted,,,,,,,False
+Motif-3,Motif Technologies,2026-08-07,2026,Language,South Korea,Industry,Open weights,314000000000.0,1.1e+24,,2400.0,NVIDIA B200,,False
+Qwen3.8-2.4T-A95B,Alibaba,2026-08-08,2026,Language,China,Industry,Open weights,2400000000000.0,,,,,,False
+GPT-5.6 Cyber,OpenAI,2026-08-11,2026,Cybersecurity,USA,Industry,API,,,,,,,False
+GLM-5.3,Z.ai (Zhipu AI),2026-08-14,2026,Language,China,Industry,Open weights,744000000000.0,,,,,,False
+GEN-1.5,Generalist,2026-08-19,2026,Multimodal,USA,Industry,Unreleased,,,,5760.0,,,False
+GLM-5.3-Flash,Z.ai (Zhipu AI),2026-08-20,2026,Multimodal,China,Industry,Open weights,320000000000.0,3.24e+24,,,,,False
+Tencent Hy4 preview,Tencent,2026-08-28,2026,Language,China,Industry,Open weights,770000000000.0,,,,,,False
+Claude Fable 5.1,Anthropic,2026-09-01,2026,Multimodal,USA,Industry,API,,,,,,,False
+Gemini 3.8 Flash,Google DeepMind,2026-09-02,2026,Multimodal,USA,Industry,API,,,,,,,False
+Muse Spark 1.3,Meta AI,2026-09-02,2026,Language,USA,Industry,API,,,,,,,False
+GPT-6 Astra,OpenAI,2026-09-03,2026,Multimodal,USA,Industry,API,,9.4e+26,,,NVIDIA GB200,,True
+OpenEvidence Darwin,OpenEvidence,2026-09-03,2026,Language,,,API,,,,,,,False
+WeatherNext 3,"Google DeepMind,Google Research",2026-09-03,2026,Earth science,USA,Industry,Hosted,,2.0725198384e+23,,,,,False
+ChatGPT Images 2.5,OpenAI,2026-09-08,2026,Image generation,USA,Industry,Hosted,,,,,,,False
+GPT-Image-2.5 Sunburst,OpenAI,2026-09-08,2026,Image generation,USA,Industry,API,,,,,,,False
+Mercury 2.5,Inception Labs,2026-09-08,2026,Language,USA,Industry,API,,,,,,,False
+GPT-Image-2.5 Flare,OpenAI,2026-09-08,2026,Image generation,USA,Industry,API,,,,,,,False
+DeepSeek V4.1 Flash,DeepSeek,2026-09-09,2026,Multimodal,China,Industry,Open weights,552000000000.0,4.32e+24,,,,,False
+Step 5 Preview,StepFun,2026-09-18,2026,Multimodal,China,Industry,API,600000000000.0,,,,,,False
+Grok 4.7,xAI,2026-09-21,2026,Language,USA,Industry,API,2100000000000.0,,,,,,False
+GPT-6 Sol,OpenAI,2026-09-22,2026,Multimodal,USA,Industry,API,,,,,,,False
+MiMo-V2.6 Pro,Xiaomi Corp,2026-09-22,2026,Language,China,Industry,Open weights,1020000000000.0,,,,,,False
+GPT-6 Luna Decisions,OpenAI,2026-09-22,2026,Multimodal,USA,Industry,API,,,,,,,False
+Claude Opus 5.5,Anthropic,2026-09-22,2026,Language,USA,Industry,API,,,,,,,False
+GPT-6 Luna,OpenAI,2026-09-22,2026,Multimodal,USA,Industry,API,,,,,,,False
+Claude Sonnet 5.5,Anthropic,2026-09-28,2026,Multimodal,USA,Industry,API,,,,,,,False
+GPT-6.1 Sol,OpenAI,2026-09-29,2026,Multimodal,USA,Industry,API,,,,,,,False
+Mistral Large 4,Mistral AI,2026-10-06,2026,Multimodal,France,Industry,Open weights,1050000000000.0,1.24e+25,,1080.0,NVIDIA GB200,,False
+Muse Wonder,Meta AI,2026-10-12,2026,Multimodal,USA,Industry,API,,,,,,,False
+Muse Wonder Full,Meta AI,2026-10-12,2026,Multimodal,USA,Industry,API,,,,,,,False
+Gemini 4 Argon,Google DeepMind,2026-10-13,2026,Multimodal,USA,Industry,API,,,,,,,False
+Grok Voice 3.0,xAI,2026-10-14,2026,Language,USA,Industry,API,,,,,,,False
+MAI-Base-2,Microsoft,2026-10-15,2026,Multimodal,USA,Industry,Unreleased,2800000000000.0,2.4e+25,,912.0,NVIDIA GB200,,False
+Ripple-65B Preview,Ricursive Intelligence,2026-11-04,2026,Language,,Industry,Open weights,65000000000.0,4.83717e+24,,,,,False
+Inkling 2 Small,Thinking Machines,2026-11-05,2026,Multimodal,USA,Industry,Open weights,594000000000.0,2.13418e+23,,,NVIDIA GB300 (Blackwell Ultra),,False
+Claude Fable 5.2,Anthropic,2026-11-09,2026,Multimodal,USA,Industry,API,,,,,,,False
+Claude Mythos 5.2,Anthropic,2026-11-09,2026,Multimodal,USA,Industry,Limited,,,,,,,False
+Gemini 4 Carbon,Google DeepMind,2026-11-10,2026,Multimodal,USA,Industry,API,,,,,,,False

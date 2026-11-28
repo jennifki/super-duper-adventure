@@ -1,0 +1,154 @@
+{
+ "0.1": {
+  "h": [
+   "ed906cd44a71b8048087"
+  ],
+  "hints": [
+   "s.median() — медиана (пропуски не считаются).",
+   "s = s.fillna(s.median())"
+  ]
+ },
+ "0.2": {
+  "h": [
+   "15bcf97d3d38091b0775",
+   "828a879ea058dac1c062"
+  ],
+  "hints": [
+   "text.split('/') режет строку на части",
+   "Не забудь вариант без дроби: return float(text)"
+  ]
+ },
+ "0.3": {
+  "h": [
+   "9c3942af089af993f2a6"
+  ],
+  "hints": [
+   ".isna().sum()"
+  ]
+ },
+ "1.1": {
+  "h": [
+   "25c4e578e3ed30425eba"
+  ],
+  "hints": [
+   "1e9 — это миллиард: df['parameters'] / 1e9"
+  ]
+ },
+ "1.2": {
+  "h": [
+   "c16d9e08069fc803e753"
+  ],
+  "hints": [
+   "df['year'] // 10 * 10"
+  ]
+ },
+ "1.3": {
+  "h": [
+   "859159f6407de9828b8b"
+  ],
+  "hints": [
+   "df['date'].dt.month — номер месяца"
+  ]
+ },
+ "1.4": {
+  "h": [
+   "9c6e17f6692c3111dc48"
+  ],
+  "hints": [
+   "df['date'].dt.day_of_week",
+   "Суббота = 5, воскресенье = 6: (df['weekday'] >= 5).sum()"
+  ]
+ },
+ "1.5": {
+  "h": [
+   "ccf2805aa6301f7e7a74"
+  ],
+  "hints": [
+   "(df['month'] - 1) // 3 + 1 — месяцы 1–3 дают 1, 4–6 дают 2…"
+  ]
+ },
+ "1.6": {
+  "h": [
+   "8abf319c87af55e00443"
+  ],
+  "hints": [
+   "Условия проверяются сверху вниз — каждое следующее «ловит» только оставшиеся годы.",
+   "(df['era'] == 'эпоха ChatGPT').sum()"
+  ]
+ },
+ "1.7": {
+  "h": [
+   "91a7dcd23ba6c8f6464f"
+  ],
+  "hints": [
+   "Посмотри пример с toy выше: pd.cut(столбец, bins=[...], labels=[...], right=False)"
+  ]
+ },
+ "1.8": {
+  "h": [
+   "280dd199522cef0a202a"
+  ],
+  "hints": [
+   "big = row['params_b'] >= 10",
+   "Начни с if big and is_open: return 'большая открытая'"
+  ]
+ },
+ "1.9": {
+  "h": [
+   "2bab4a2e3052631496c3"
+  ],
+  "hints": [
+   "df[df['size_access'] == 'большая открытая']['country'].value_counts()"
+  ]
+ },
+ "2.1": {
+  "h": [
+   "4f87a42d578822b2d5e1"
+  ],
+  "hints": [
+   "pd.get_dummies(base[['year', 'parameters', 'domain']], columns=['domain'])"
+  ]
+ },
+ "2.2": {
+  "h": [
+   "dce9083c84918d87e634"
+  ],
+  "hints": [
+   "base.drop(columns=[...]) — возвращает новую таблицу без этих столбцов"
+  ]
+ },
+ "2.3": {
+  "h": [
+   "df998e31d4cce864dfe6"
+  ],
+  "hints": [
+   "Сравнение даёт столбец True/False. True считается как 1, False как 0 — поэтому mean() даёт долю."
+  ]
+ },
+ "2.4": {
+  "h": [
+   "444d8a7b757853d57e63"
+  ],
+  "hints": [
+   "known['open'] = known['accessibility'] == 'Open weights'",
+   "known.groupby('country')['open'].mean()"
+  ]
+ },
+ "2.5": {
+  "h": [
+   "4efbd17aaf1d3d5dd645"
+  ],
+  "hints": [
+   "Столбец1.corr(столбец2) — одно число от -1 до 1."
+  ]
+ },
+ "2.6": {
+  "h": [
+   "eaa3777278eb95def84b"
+  ],
+  "hints": [
+   "np.log10(1000) = 3 — число нулей",
+   "base['year'].corr(base['log_compute'])"
+  ]
+ }
+}

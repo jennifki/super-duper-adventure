@@ -1,0 +1,150 @@
+{
+ "0.1": {
+  "h": [
+   "ed4881f6fa60a3cc3474"
+  ],
+  "hints": [
+   "clean.groupby('domain')['parameters'].median()",
+   "…и в конце ['Language']"
+  ]
+ },
+ "0.2": {
+  "h": [
+   "cdbaee49223be4226cbb"
+  ],
+  "hints": [
+   "normalize=True превращает количества в доли.",
+   "Достань нужную долю квадратными скобками: [...]"
+  ]
+ },
+ "0.3": {
+  "h": [
+   "2f021861c50200413857"
+  ],
+  "hints": [
+   "clean.pivot_table(index='country', columns='accessibility', values='model', aggfunc='count')",
+   "Значение на пересечении: t.loc['China', 'Open weights']"
+  ]
+ },
+ "1.1": {
+  "h": [
+   "548650ef0775ade0b2f8"
+  ],
+  "hints": [
+   "df.isna() — таблица из True/False. .sum() считает True в каждом столбце.",
+   "Первый .sum() даёт столбец с числами, второй складывает их в одно число: df.isna().sum().sum()"
+  ]
+ },
+ "1.2": {
+  "h": [
+   "c52dec4aa212437e51fa"
+  ],
+  "hints": [
+   "df.isna().sum() — пропуски по каждому столбцу.",
+   ".sort_values(ascending=False) поставит самый «дырявый» наверх."
+  ]
+ },
+ "1.3": {
+  "h": [
+   "ad7ac01f795c2a2eb052"
+  ],
+  "hints": [
+   "df.duplicated() — столбец True/False: True, если такая строка уже встречалась выше."
+  ]
+ },
+ "1.4": {
+  "h": [
+   "098e2801f8ed20960bda"
+  ],
+  "hints": [
+   ".str.contains(',') ищет запятую в каждой ячейке. na=False — пустые считать «нет».",
+   "df['Country (of organization)'].str.contains(',', na=False).sum()"
+  ]
+ },
+ "2.1": {
+  "h": [
+   "85ca5b70b7a8ad6fa1c6"
+  ],
+  "hints": [
+   "df['date'].str[:4] — первые 4 символа каждой даты",
+   ".astype(int) — текст в целое число"
+  ]
+ },
+ "3.1": {
+  "h": [
+   "cccfc98c36a72b39d6aa"
+  ],
+  "hints": [
+   "df['frontier'].fillna(False).astype(bool)",
+   "Сумма True — это количество."
+  ]
+ },
+ "4.1": {
+  "h": [
+   "14ac13aadc73e8c16bfa"
+  ],
+  "hints": [
+   "bad = df['parameters'].fillna(-1)",
+   "df['parameters'].median() / bad.median()"
+  ]
+ },
+ "5.1": {
+  "h": [
+   "3155c0e16aa8fc03dd01"
+  ],
+  "hints": [
+   "if part not in result:",
+   "result.append(part)"
+  ]
+ },
+ "5.2": {
+  "h": [
+   "2bccd3476c32d1cb8ba0"
+  ],
+  "hints": [
+   "df['country'].str.replace('United States of America', 'USA')"
+  ]
+ },
+ "6.1": {
+  "h": [
+   "f4e9a1491b49c9cc9db0"
+  ],
+  "hints": [
+   "df['accessibility'].map(ACCESS)"
+  ]
+ },
+ "7.1": {
+  "h": [
+   "fc9f4e1efac78e4e2880"
+  ],
+  "hints": [
+   "Возьми за основу unique_countries из шага 5.",
+   "В конце: ','.join(sorted(parts))"
+  ]
+ },
+ "8.1": {
+  "h": [
+   "206971d9238548b0c1bd"
+  ],
+  "hints": [
+   "pd.to_numeric(df['dataset_size'], errors='coerce')",
+   "errors='coerce' — «не получается превратить в число — ставь NaN»"
+  ]
+ },
+ "9.1": {
+  "h": [
+   "dbf2e32e6e797529bee4"
+  ],
+  "hints": [
+   "Посчитай пропуски в нужном столбце ai_df: .isna().sum()"
+  ]
+ },
+ "9.2": {
+  "h": [
+   "b8d4ea9ea0bb650e4edd"
+  ],
+  "hints": [
+   "Шаблон: ai_df['столбец'] = ai_df['столбец'].fillna(значение)"
+  ]
+ }
+}
